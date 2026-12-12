@@ -2,6 +2,10 @@
 
 Created by **Candlestick (yandleyick)**. [Setup instructions](SETUP.md)
 
+The [Real-ESRGAN 0.3.0 release](https://github.com/xinntao/Real-ESRGAN/releases/tag/v0.3.0) uses weights published in earlier releases. The general and weak-denoise x4v3 weights come from v0.2.5.0. The x4plus weights come from v0.1.0. See [filenames, URLs and SHA-256 values](../catalog/restoration-downloads.json).
+
+On Windows, add `--models` when running the toolkit installer to save those files and the pinned SRVGG source in the active release's `models` folder. This downloads assets only. Neural inference requires a compatible runtime and model implementation. The frame recovery command below works independently.
+
 The local workflows have used Real-ESRGAN, NAFNet, Restormer, RIFE (Vulkan and PyTorch variants), OpenCV, and FFmpeg. The tool catalog links to their owning projects. Their source/model licenses remain separate. Download model weights into a local `models/` directory, not Git.
 
 Start with short representative samples: skin, hair, fast hands, text, dark regions, motion blur, compression, and cut boundaries. Compare the untreated source, the earlier acceptable baseline, and each proposed change. Preserve a softer baseline. Stronger sharpening or restoration is not inherently better; reject waxy skin, invented texture, halos, smeared motion, and temporal flicker.

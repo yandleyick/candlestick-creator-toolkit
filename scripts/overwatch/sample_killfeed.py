@@ -4,7 +4,6 @@ Keeps actual decoded PTS and logs coverage. No keyframe-only decode, synthetic
 fps timestamps, or source modification. Run a calibration window first.
 """
 import argparse
-import os
 import json
 from pathlib import Path
 import queue
@@ -17,10 +16,14 @@ import time
 import cv2
 import numpy as np
 
-FFMPEG = os.environ.get('FFMPEG', 'ffmpeg')
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from toolkit_runtime import batch_mode, executable, failure
+
+FFMPEG = executable('ffmpeg')
 
 
 def main():
+    batch_mode()
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument('video', type=Path)
     p.add_argument('--out', type=Path, required=True)
@@ -56,13 +59,13 @@ def main():
         selected += f',crop={a.crop}'
         pipe_w, pipe_h = cw, ch
     selected += ',showinfo'
-    cmd = [a.ffmpeg, '-hide_banner', '-loglevel', 'info', '-threads', '2', '-filter_threads', '1']
+    cmd = [a.ffmpeg, '-nostdin', '-hide_banner', '-loglevel', 'info', '-threads', '2', '-filter_threads', '1']
     if a.start:
         cmd += ['-ss', str(a.start)]
     cmd += ['-i', str(a.video), '-an', '-sn']
     if a.duration is not None:
         cmd += ['-t', str(a.duration)]
-    cmd += ['-vf', selected, '-fps_mode', 'passthrough', '-f', 'rawvideo', '-pix_fmt', 'bgr24', 'pipe:1']
+    cmd += ['-vf', selected, '-fps_mode', 'passthrough', '-f', 'rawvideo', '-threads:v', '1', '-pix_fmt', 'bgr24', 'pipe:1']
     config = {**vars(a), 'video': str(a.video.resolve()), 'out': str(a.out.resolve()), 'method': 'Normal sequential decode; actual selected decoded-frame PTS; visual evidence only', 'command': cmd}
     (a.out / 'config.json').write_text(json.dumps(config, indent=2), encoding='utf-8')
     pts_q = queue.Queue()
@@ -128,6 +131,8 @@ def main():
     finally:
         rc = proc.wait()
         stderr_thread.join(timeout=10)
+        if rc and error is None:
+            error = failure(a.ffmpeg, rc)
         final = {'phase': 'sampled' if rc == 0 and error is None else 'failed', 'samples': count, 'first_source_seconds': first, 'last_source_seconds': last, 'max_actual_gap_seconds': maximum_gap, 'ffmpeg_exit': rc, 'error': error, 'elapsed_seconds': round(time.monotonic()-started, 2), 'limitation': 'Sampling alone cannot establish final blows, deaths, or exhaustive coverage. Review attribution and interval gaps.'}
         (a.out / 'progress.json').write_text(json.dumps(final, indent=2), encoding='utf-8')
         print(json.dumps(final), flush=True)

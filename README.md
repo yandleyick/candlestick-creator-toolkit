@@ -2,7 +2,11 @@
 
 a compilation of softwares and tools I use to create
 
-Many entries were discovered through [FMHY](https://fmhy.net/). The [catalog](catalog/tools.json) records the sources. The [package list](catalog/fmhy-package-lock.json) records versions and checksums collected in October 2026.
+Many entries were discovered through [FMHY](https://fmhy.net/). The [catalog](catalog/tools.json) links to the original projects.
+
+**Windows x64 · December 12, 2026** · [Install or update the toolkit](docs/SETUP.md) · [Package versions and checksums](catalog/fmhy-package-lock.json)
+
+This update refreshes 23 of the 29 portable packages, including FFmpeg, ffprobe and ffplay 9.1. The installer checks each download and tests a short video before switching versions. [Real-ESRGAN model files](docs/RESTORATION.md) are optional. The other links in this directory cover websites and separately installed software.
 
 ## Windows
 

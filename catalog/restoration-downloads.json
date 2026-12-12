@@ -15,6 +15,12 @@
     "Name": "srvgg_arch.py",
     "Bytes": 2722,
     "SHA256": "7419a75e789ca09295266563d74a6d7c08d6c24502af6b0a919b1811d0a0be59",
-    "Source": "https://raw.githubusercontent.com/xinntao/Real-ESRGAN/master/realesrgan/archs/srvgg_arch.py"
+    "Source": "https://raw.githubusercontent.com/xinntao/Real-ESRGAN/a4abfb2979a7bbff3f69f58f58ae324608821e27/realesrgan/archs/srvgg_arch.py"
+  },
+  {
+    "Name": "RealESRGAN_x4plus.pth",
+    "Bytes": 67040989,
+    "SHA256": "4fa0d38905f75ac06eb49a7951b426670021be3018265fd191d2125df9d682f1",
+    "Source": "https://github.com/xinntao/Real-ESRGAN/releases/download/v0.1.0/RealESRGAN_x4plus.pth"
   }
 ]

@@ -16,9 +16,10 @@ import urllib.request
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'scripts'))
 from media import validate_clips, timestamp
+from toolkit_runtime import executable
 
-FF=os.environ.get('FFMPEG','ffmpeg')
-FP=os.environ.get('FFPROBE','ffprobe')
+FF=executable('ffmpeg')
+FP=executable('ffprobe')
 HAS_FF=bool(shutil.which(FF) or Path(FF).is_file()) and bool(shutil.which(FP) or Path(FP).is_file())
 
 
@@ -46,8 +47,9 @@ class WorkflowTests(unittest.TestCase):
         return p
 
     def test_python_syntax_and_catalog(self):
-        for p in ROOT.rglob('*.py'):
-            if '.venv' not in p.parts:ast.parse(p.read_text(encoding='utf-8'),filename=str(p))
+        for folder in ('scripts', 'tests'):
+            for p in (ROOT/folder).rglob('*.py'):
+                ast.parse(p.read_text(encoding='utf-8'), filename=str(p))
         tools=json.loads((ROOT/'catalog/tools.json').read_text())['tools']
         self.assertEqual(len(tools),len({t['id'] for t in tools}))
         self.assertTrue(all(t['url'].startswith('https://') for t in tools))

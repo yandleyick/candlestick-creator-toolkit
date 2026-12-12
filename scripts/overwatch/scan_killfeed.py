@@ -5,7 +5,6 @@ sample; only own-name observations and sparse context frames become JPEGs.
 Review candidate groups for hero attribution, entities, replay and life bounds.
 """
 import argparse
-import os
 import base64
 from difflib import SequenceMatcher
 import json
@@ -21,6 +20,7 @@ import unicodedata
 import cv2
 import numpy as np
 from sample_killfeed import FFMPEG
+from toolkit_runtime import batch_mode, executable, failure as native_failure, run
 
 TOOLS = Path(__file__).resolve().parent
 
@@ -51,6 +51,7 @@ def white_glyph_mask(image):
 
 
 def main():
+    batch_mode()
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument('video', type=Path)
     p.add_argument('--out', type=Path, required=True)
@@ -62,7 +63,7 @@ def main():
     p.add_argument('--interval', type=float, default=0.5)
     p.add_argument('--context-interval', type=float, default=15)
     p.add_argument('--ffmpeg', default=FFMPEG)
-    p.add_argument('--ffprobe', default=os.environ.get('FFPROBE', 'ffprobe'))
+    p.add_argument('--ffprobe', default=executable('ffprobe'))
     p.add_argument('--cuda', action='store_true', help='Use NVDEC/CUDA for decode/scale; verify calibration first')
     p.add_argument('--decode-threads', type=int, default=2)
     p.add_argument('--decode-policy', default=str(TOOLS / 'decode_launch_policy.json'),
@@ -93,7 +94,7 @@ def main():
     if (a.out / 'samples.jsonl').exists(): p.error('choose a fresh output directory; existing evidence is never overwritten')
     for directory in ('evidence', 'context'):
         (a.out / directory).mkdir(exist_ok=True)
-    probe=subprocess.run([a.ffprobe,'-v','error','-select_streams','v:0','-show_entries','stream=start_time,duration,r_frame_rate','-of','json',str(a.video)],capture_output=True,text=True,check=True)
+    probe=run([a.ffprobe,'-v','error','-select_streams','v:0','-show_entries','stream=start_time,duration,r_frame_rate','-of','json',str(a.video)], timeout=120)
     stream=json.loads(probe.stdout)['streams'][0]
     video_end=float(stream.get('start_time',0))+float(stream['duration'])
     expected_end=a.source_offset+min(video_end,a.start+a.duration if a.duration else video_end)
@@ -121,7 +122,7 @@ def main():
     ocr = subprocess.Popen(['powershell.exe', '-NoProfile', '-ExecutionPolicy', 'Bypass', '-File', str(TOOLS / 'ocr_server.ps1')], stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=ocr_err, text=True, encoding='utf-8', bufsize=1)
     greeting = ocr.stdout.readline()
     if not greeting or not json.loads(greeting).get('ready'): raise RuntimeError('OCR server failed to initialize')
-    cmd = [a.ffmpeg, '-hide_banner', '-loglevel', 'info', '-xerror', '-threads', str(a.decode_threads), '-filter_threads', '1']
+    cmd = [a.ffmpeg, '-nostdin', '-hide_banner', '-loglevel', 'info', '-xerror', '-threads', str(a.decode_threads), '-filter_threads', '1']
     if a.cuda: cmd += ['-hwaccel','cuda','-hwaccel_output_format','cuda']
     if a.start: cmd += ['-ss', str(a.start)]
     cmd += ['-i', str(a.video), '-an', '-sn']
@@ -130,7 +131,7 @@ def main():
     # Preserve input-relative timestamps through dynamic stream reconfiguration.
     # STARTPTS resets on filter reinit and vfr may silently drop those frames.
     trim_filter=f'trim=duration={a.duration},' if a.duration else ''
-    cmd += ['-vf', f"{trim_filter}select='isnan(prev_selected_t)+gte(t-prev_selected_t,{a.interval-0.00001:.8f})',{scale_filter},showinfo", '-fps_mode', 'passthrough', '-f', 'rawvideo', '-pix_fmt', 'bgr24', 'pipe:1']
+    cmd += ['-vf', f"{trim_filter}select='isnan(prev_selected_t)+gte(t-prev_selected_t,{a.interval-0.00001:.8f})',{scale_filter},showinfo", '-fps_mode', 'passthrough', '-f', 'rawvideo', '-threads:v', '1', '-pix_fmt', 'bgr24', 'pipe:1']
     config = {**vars(a), 'video': str(a.video.resolve()), 'out': str(a.out.resolve()), 'name_template':str(name_template_path), 'command': cmd,
               'method': 'Normal sequential decode and actual selected PTS. Every-frame OCR, or (with fast-name-gate) dense calibrated name-glyph CV plus OCR on glyph matches and 5s heartbeat; every OCR result retained. Own large killer name + first hero portrait is a candidate final blow; victim name is a death boundary. No assists counted from small portraits.',
               'limitations': ['All groups require visual review.', 'OCR misses, displaced/occluded feed, deployables and replay/POTG remain review risks.', 'Sampled timestamps are observation times, not exact event frames.'],
@@ -330,7 +331,7 @@ def main():
         try: ocr.stdin.close()
         except Exception: pass
         ocr.wait(timeout=15);ocr_err.close()
-        if rc and failure is None: failure=f'FFmpeg exited {rc}'
+        if rc and failure is None: failure=native_failure(a.ffmpeg, rc)
         decode_text=(a.out/'decode.log').read_text(encoding='utf-8',errors='replace')
         timing_audit['filter_reconfig_count']=decode_text.count('Reconfiguring filter graph')
         timing_audit['logged_selected_frames']=len(re.findall(r'Parsed_showinfo.*? n:\s*\d+.*?pts_time:([-+\d.eE]+)',decode_text))

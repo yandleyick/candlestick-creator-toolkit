@@ -1,5 +1,5 @@
 {
-  "updated_on": "2026-11-20",
+  "updated_on": "2026-12-12",
   "scope": "Third-party tools and resources, followed by original creator workflows.",
   "tools": [
     {
@@ -8,7 +8,8 @@
       "category": "Files",
       "purpose": "Archive manager with bundled 7-Zip command line tools",
       "url": "https://github.com/peazip/PeaZip",
-      "discovery_source": "https://fmhy.net/file-tools"
+      "discovery_source": "https://fmhy.net/file-tools",
+      "version": "11.5.0"
     },
     {
       "id": "imagemagick",
@@ -16,7 +17,8 @@
       "category": "Images",
       "purpose": "Batch image conversion, resizing and contact sheets",
       "url": "https://github.com/ImageMagick/ImageMagick",
-      "discovery_source": "https://fmhy.net/image-tools"
+      "discovery_source": "https://fmhy.net/image-tools",
+      "version": "7.1.2-37"
     },
     {
       "id": "audacity",
@@ -24,7 +26,8 @@
       "category": "Audio",
       "purpose": "Waveform editing, recording and audio cleanup",
       "url": "https://github.com/audacity/audacity",
-      "discovery_source": "https://fmhy.net/audio"
+      "discovery_source": "https://fmhy.net/audio",
+      "version": "Audacity-4.0.2"
     },
     {
       "id": "localsend",
@@ -32,21 +35,24 @@
       "category": "Files",
       "purpose": "Transfer files between devices on a local network",
       "url": "https://github.com/localsend/localsend",
-      "discovery_source": "https://fmhy.net/file-tools"
+      "discovery_source": "https://fmhy.net/file-tools",
+      "version": "v1.19.1"
     },
     {
       "id": "jq",
       "name": "jq",
       "category": "Developer",
       "purpose": "Read, filter and transform JSON",
-      "url": "https://github.com/jqlang/jq"
+      "url": "https://github.com/jqlang/jq",
+      "version": "jq-1.8.2"
     },
     {
       "id": "fd",
       "name": "fd",
       "category": "Developer",
       "purpose": "Fast file discovery",
-      "url": "https://github.com/sharkdp/fd"
+      "url": "https://github.com/sharkdp/fd",
+      "version": "v10.5.2"
     },
     {
       "id": "uv",
@@ -54,7 +60,8 @@
       "category": "Developer",
       "purpose": "Manage isolated Python project environments",
       "url": "https://github.com/astral-sh/uv",
-      "discovery_source": "https://fmhy.net/developer-tools"
+      "discovery_source": "https://fmhy.net/developer-tools",
+      "version": "0.13.15"
     },
     {
       "id": "czkawka",
@@ -62,7 +69,8 @@
       "category": "Files",
       "purpose": "Find duplicate files",
       "url": "https://github.com/qarmin/czkawka",
-      "discovery_source": "https://fmhy.net/image-tools"
+      "discovery_source": "https://fmhy.net/image-tools",
+      "version": "12.0.2"
     },
     {
       "id": "aria2",
@@ -70,7 +78,8 @@
       "category": "Internet",
       "purpose": "Resumable command line downloads",
       "url": "https://github.com/aria2/aria2",
-      "discovery_source": "https://fmhy.net/file-tools"
+      "discovery_source": "https://fmhy.net/file-tools",
+      "version": "release-1.37.0"
     },
     {
       "id": "losslesscut",
@@ -78,7 +87,8 @@
       "category": "Video",
       "purpose": "Fast trimming and remuxing without re-encoding",
       "url": "https://github.com/mifi/lossless-cut",
-      "discovery_source": "https://fmhy.net/video-tools"
+      "discovery_source": "https://fmhy.net/video-tools",
+      "version": "v3.70.2"
     },
     {
       "id": "croc",
@@ -86,7 +96,8 @@
       "category": "Internet",
       "purpose": "Transfer files using a short code",
       "url": "https://github.com/schollz/croc",
-      "discovery_source": "https://fmhy.net/file-tools"
+      "discovery_source": "https://fmhy.net/file-tools",
+      "version": "v11.7.2"
     },
     {
       "id": "ytdlp",
@@ -94,14 +105,16 @@
       "category": "Video",
       "purpose": "Download video and audio",
       "url": "https://github.com/yt-dlp/yt-dlp",
-      "discovery_source": "https://fmhy.net/video-tools"
+      "discovery_source": "https://fmhy.net/video-tools",
+      "version": "2026.12.06"
     },
     {
       "id": "subtitleedit",
       "name": "Subtitle Edit",
       "category": "Video",
       "purpose": "Create, align and repair subtitles",
-      "url": "https://github.com/SubtitleEdit/subtitleedit"
+      "url": "https://github.com/SubtitleEdit/subtitleedit",
+      "version": "v5.4.0"
     },
     {
       "id": "qalculate",
@@ -109,7 +122,8 @@
       "category": "Education",
       "purpose": "Local calculator, unit conversion and equations",
       "url": "https://github.com/Qalculate/qalculate-gtk",
-      "discovery_source": "https://fmhy.net/educational"
+      "discovery_source": "https://fmhy.net/educational",
+      "version": "5.13.2"
     },
     {
       "id": "rclone",
@@ -117,7 +131,8 @@
       "category": "Files",
       "purpose": "Copy, sync, and verify files across cloud storage providers",
       "url": "https://github.com/rclone/rclone",
-      "discovery_source": "https://fmhy.net/file-tools"
+      "discovery_source": "https://fmhy.net/file-tools",
+      "version": "v1.76.1"
     },
     {
       "id": "freac",
@@ -125,14 +140,16 @@
       "category": "Audio",
       "purpose": "Batch audio conversion and tagging",
       "url": "https://github.com/enzo1982/freac",
-      "discovery_source": "https://fmhy.net/audio"
+      "discovery_source": "https://fmhy.net/audio",
+      "version": "v1.1.7"
     },
     {
       "id": "deno",
       "name": "Deno",
       "category": "Developer",
       "purpose": "JavaScript runtime used by yt-dlp and standalone tools",
-      "url": "https://github.com/denoland/deno"
+      "url": "https://github.com/denoland/deno",
+      "version": "v2.9.9"
     },
     {
       "id": "everything",
@@ -140,7 +157,8 @@
       "category": "Files",
       "purpose": "Search Windows files and folders by name",
       "url": "https://www.voidtools.com/downloads/",
-      "discovery_source": "https://fmhy.net/file-tools"
+      "discovery_source": "https://fmhy.net/file-tools",
+      "version": "1.4.1.1032"
     },
     {
       "id": "krita",
@@ -148,7 +166,8 @@
       "category": "Images",
       "purpose": "Layered image editing, painting, masks and animation",
       "url": "https://krita.org/en/download/",
-      "discovery_source": "https://fmhy.net/image-tools"
+      "discovery_source": "https://fmhy.net/image-tools",
+      "version": "5.3.5"
     },
     {
       "id": "inkscape",
@@ -156,14 +175,16 @@
       "category": "Images",
       "purpose": "Vector graphics, SVG artwork, titles and logos",
       "url": "https://inkscape.org/",
-      "discovery_source": "https://fmhy.net/image-tools"
+      "discovery_source": "https://fmhy.net/image-tools",
+      "version": "1.4.4"
     },
     {
       "id": "presentmon",
       "name": "PresentMon",
       "category": "Gaming",
       "purpose": "Measure game frame times",
-      "url": "https://github.com/GameTechDev/PresentMon"
+      "url": "https://github.com/GameTechDev/PresentMon",
+      "version": "v2.6.1"
     },
     {
       "id": "mediainfo",
@@ -171,14 +192,16 @@
       "category": "Video",
       "purpose": "Detailed media metadata and technical inspection",
       "url": "https://mediaarea.net/en/MediaInfo",
-      "discovery_source": "https://fmhy.net/file-tools"
+      "discovery_source": "https://fmhy.net/file-tools",
+      "version": "26.10"
     },
     {
       "id": "dotnet-desktop",
       "name": ".NET Desktop Runtime",
       "category": "Dependency",
       "purpose": "Run Windows desktop applications built on .NET",
-      "url": "https://dotnet.microsoft.com/download/dotnet/10.0"
+      "url": "https://dotnet.microsoft.com/download/dotnet/10.0",
+      "version": "10.0.16"
     },
     {
       "id": "vscode",
@@ -186,7 +209,8 @@
       "category": "Developer",
       "purpose": "Portable code editor with isolated settings and extensions",
       "url": "https://code.visualstudio.com/",
-      "discovery_source": "https://fmhy.net/developer-tools"
+      "discovery_source": "https://fmhy.net/developer-tools",
+      "version": "1.150.0"
     },
     {
       "id": "exiftool",
@@ -194,7 +218,8 @@
       "category": "Images",
       "purpose": "Read and edit file metadata",
       "url": "https://exiftool.org/",
-      "discovery_source": "https://fmhy.net/image-tools"
+      "discovery_source": "https://fmhy.net/image-tools",
+      "version": "13.68"
     },
     {
       "id": "ffmpeg",
@@ -202,7 +227,8 @@
       "category": "Video",
       "purpose": "Windows builds for converting, inspecting, and playing media",
       "url": "https://www.gyan.dev/ffmpeg/builds/",
-      "discovery_source": "https://fmhy.net/video-tools"
+      "discovery_source": "https://fmhy.net/video-tools",
+      "version": "9.1"
     },
     {
       "id": "capframex",
@@ -210,21 +236,24 @@
       "category": "Gaming",
       "purpose": "Capture and analyze game performance",
       "url": "https://www.capframex.com/download",
-      "discovery_source": "https://fmhy.net/gaming-tools"
+      "discovery_source": "https://fmhy.net/gaming-tools",
+      "version": "v1.9.2"
     },
     {
       "id": "qpdf",
       "name": "qpdf",
       "category": "Files",
       "purpose": "Inspect, merge, split, and repair PDFs",
-      "url": "https://github.com/qpdf/qpdf"
+      "url": "https://github.com/qpdf/qpdf",
+      "version": "v12.4.3"
     },
     {
       "id": "dotnet-core",
       "name": ".NET Runtime",
       "category": "Dependency",
       "purpose": "Host and runtime for .NET applications",
-      "url": "https://dotnetcli.blob.core.windows.net/dotnet/release-metadata/10.0/releases.json"
+      "url": "https://dotnetcli.blob.core.windows.net/dotnet/release-metadata/10.0/releases.json",
+      "version": "10.0.16"
     },
     {
       "id": "resolve",
@@ -308,7 +337,8 @@
       "name": "RIFE ncnn Vulkan",
       "category": "Video",
       "purpose": "Interpolate video frames with the Vulkan implementation of RIFE",
-      "url": "https://github.com/nihui/rife-ncnn-vulkan"
+      "url": "https://github.com/nihui/rife-ncnn-vulkan",
+      "version": "20221029"
     },
     {
       "id": "audiosep-python",
@@ -593,42 +623,50 @@
       "name": "Real-ESRGAN",
       "category": "Restoration",
       "purpose": "Upscale and restore images",
-      "url": "https://github.com/xinntao/Real-ESRGAN"
+      "url": "https://github.com/xinntao/Real-ESRGAN",
+      "version": "0.3.0",
+      "release_url": "https://github.com/xinntao/Real-ESRGAN/releases/tag/v0.3.0"
     },
     {
       "id": "rife-pytorch",
       "name": "RIFE PyTorch",
       "category": "Restoration",
       "purpose": "Interpolate video frames with the PyTorch implementation of RIFE",
-      "url": "https://github.com/hzwer/ECCV2022-RIFE"
+      "url": "https://github.com/hzwer/ECCV2022-RIFE",
+      "version": "4.26",
+      "model_url": "https://github.com/hzwer/Practical-RIFE#model-list"
     },
     {
       "id": "faster-whisper",
       "name": "faster-whisper",
       "category": "Transcription",
       "purpose": "Transcribe speech with word timestamps",
-      "url": "https://github.com/SYSTRAN/faster-whisper"
+      "url": "https://github.com/SYSTRAN/faster-whisper",
+      "version": "1.2.1"
     },
     {
       "id": "opencv",
       "name": "OpenCV",
       "category": "Analysis",
       "purpose": "Process images and video with computer vision",
-      "url": "https://opencv.org/"
+      "url": "https://opencv.org/",
+      "version": "5.1.0.95"
     },
     {
       "id": "numpy",
       "name": "NumPy",
       "category": "Analysis",
       "purpose": "Audio arrays, image arrays and numerical processing",
-      "url": "https://numpy.org/"
+      "url": "https://numpy.org/",
+      "version": "2.5.5"
     },
     {
       "id": "pillow",
       "name": "Pillow",
       "category": "Analysis",
       "purpose": "Poster images and contact sheets",
-      "url": "https://python-pillow.github.io/"
+      "url": "https://python-pillow.github.io/",
+      "version": "13.0.0"
     },
     {
       "id": "windows-ocr",
@@ -656,7 +694,8 @@
       "name": "ffprobe",
       "category": "Analysis",
       "purpose": "Stream metadata, duration, frame counts and color metadata",
-      "url": "https://ffmpeg.org/ffprobe.html"
+      "url": "https://ffmpeg.org/ffprobe.html",
+      "version": "9.1"
     },
     {
       "id": "winutil",
