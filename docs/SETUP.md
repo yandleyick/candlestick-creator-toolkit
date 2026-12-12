@@ -23,7 +23,11 @@ Omit `--models` to skip the optional Real-ESRGAN files. The installer verifies t
 
 ### Updating an existing FMHY launcher
 
-For a previous installation with `toolkit.ps1`, `catalog.json` and `evidence/tool-paths.json`, open [Update-Toolkit.cmd](../Update-Toolkit.cmd) from the extracted repository. It defaults to `D:\Tools\FMHy_Toolkit` and includes the optional models. PowerShell 7 is recommended for the launcher and shortcut updates. You can also run the command below with your own installation path.
+For a previous installation with `toolkit.ps1`, `catalog.json` and `evidence/tool-paths.json`, run [Update-Toolkit.cmd](../Update-Toolkit.cmd). It defaults to `D:\Tools\FMHy_Toolkit` and includes the optional models. PowerShell 7 is recommended for the launcher and shortcut updates.
+
+The launcher normally uses the scripts beside it. If you saved just the CMD to Downloads, it can also find an offline installation under `D:\CODEX\YYYY-MM-DD\<project>\TOOLKIT`. It checks the four installer scripts and two manifests against this release before using that copy. The offline path needs all 33 cached files. Keep the window open until it reports that FFmpeg 9.1 is active. For diagnostics, see `%TEMP%\Candlestick-Toolkit-Update.log`.
+
+Without a matching local copy, [download the full repository](https://github.com/yandleyick/candlestick-creator-toolkit/archive/refs/heads/main.zip), extract it, and run the enclosed CMD. You can also run the command below with your own installation path.
 
 ```powershell
 python scripts/update_fmhy.py --root "D:\Tools\FMHy_Toolkit" --models

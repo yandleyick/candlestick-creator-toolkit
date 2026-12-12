@@ -4,6 +4,7 @@ import hashlib
 import io
 import json
 from pathlib import Path
+import re
 import subprocess
 import sys
 import tempfile
@@ -17,6 +18,22 @@ import toolkit_runtime as runtime
 
 
 class ToolkitTests(unittest.TestCase):
+    def test_detached_launcher_matches_release(self):
+        launcher = (ROOT / 'Update-Toolkit.cmd').read_text(encoding='utf-8')
+        files = re.search(r'set "FILES=([^"]+)"', launcher)[1].split()
+        self.assertEqual(set(files), {
+            'scripts/update_fmhy.py', 'scripts/install_windows.py',
+            'scripts/toolkit_runtime.py', 'scripts/windows_shortcuts.ps1',
+            'catalog/fmhy-package-lock.json', 'catalog/restoration-downloads.json',
+        })
+        hashes = [hashlib.sha256((ROOT / f).read_bytes()).digest() for f in files]
+        digest = hashlib.sha256(b''.join(hashes)).hexdigest()
+        self.assertIn(f'set "DIGEST={digest}"', launcher)
+        packages = json.loads(install_windows.LOCK.read_text())['packages']
+        ffmpeg = next(r for r in packages if r['slug'] == 'ffmpeg')
+        self.assertIn(ffmpeg['filename'], launcher)
+        self.assertIn("ffmpeg version " + ffmpeg['version'] + "-", launcher)
+
     def test_package_records(self):
         lock = json.loads(install_windows.LOCK.read_text())
         tools = json.loads((ROOT / 'catalog/tools.json').read_text(encoding='utf-8'))['tools']
