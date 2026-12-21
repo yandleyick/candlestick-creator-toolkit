@@ -1,6 +1,8 @@
 # Candlestick Creator Toolkit
 
-a compilation of softwares and tools I use to create
+**[Open the interactive guide](https://yandleyick.com/creator-toolkit/)** · [Browse all 88 resources](https://yandleyick.com/creator-toolkit/#tools) · [More projects from ^jUjU software](https://github.com/yandleyick/jUjU-software)
+
+I use these tools to cut montages, restore old footage and edit freestyle recordings. Pick a task like [trimming video](https://yandleyick.com/creator-toolkit/#trim) or [extracting audio](https://yandleyick.com/creator-toolkit/#audio), enter your filenames and copy the command to run locally.
 
 Many entries were discovered through [FMHY](https://fmhy.net/). The [catalog](catalog/tools.json) links to the original projects.
 
