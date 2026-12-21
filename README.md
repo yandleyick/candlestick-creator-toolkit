@@ -1,8 +1,8 @@
-# Candlestick Creator Toolkit
+# candlestick Creator Toolkit
 
 **[Open the interactive guide](https://yandleyick.com/creator-toolkit/)** · [Browse all 88 resources](https://yandleyick.com/creator-toolkit/#tools) · [More projects from ^jUjU software](https://github.com/yandleyick/jUjU-software)
 
-I’m [Julian McLendon (Candlestick)](https://yandleyick.com/). I wrote the Windows installer and editing workflows at ^jUjU software. Each third-party tool belongs to its respective authors.
+I’m [Julian McLendon (candlestick)](https://yandleyick.com/). I wrote the Windows installer and editing workflows at ^jUjU software. Each third-party tool belongs to its respective authors.
 
 I use these tools to cut montages, restore old footage and edit freestyle recordings. Pick a task like [trimming video](https://yandleyick.com/creator-toolkit/#trim) or [extracting audio](https://yandleyick.com/creator-toolkit/#audio), enter your filenames and copy the command to run locally.
 
@@ -170,7 +170,7 @@ This update refreshes 23 of the 29 portable packages, including FFmpeg, ffprobe 
 | [VLC](https://www.videolan.org/vlc/) | Playback |
 | [yt-dlp](https://github.com/yt-dlp/yt-dlp) | Download video and audio |
 
-## Made by Candlestick (yandleyick)
+## Made by candlestick (yandleyick)
 
 I made these tools and workflows. [Windows setup](docs/SETUP.md)
 
