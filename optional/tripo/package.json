@@ -1,0 +1,8 @@
+{
+  "name": "candlestick-tripo",
+  "private": true,
+  "description": "Optional 3D command line tool for the Creator Toolkit",
+  "dependencies": {
+    "tripo-cli": "0.11.6"
+  }
+}

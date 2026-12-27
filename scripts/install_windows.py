@@ -6,9 +6,12 @@ import os
 from pathlib import Path
 import shutil
 import subprocess
+import tarfile
 import tempfile
 from urllib.request import Request, urlopen
 import zipfile
+
+import tool_list
 
 REPO = Path(__file__).resolve().parents[1]
 LOCK = REPO / 'catalog' / 'fmhy-package-lock.json'
@@ -54,6 +57,16 @@ def unpack(record, archive, folder, paths):
     elif archive.suffix == '.zip':
         with zipfile.ZipFile(archive) as z:
             z.extractall(folder)
+    elif archive.name.endswith('.tar.xz') and record['slug'] == 'gifski':
+        # The publisher ships multiple platforms together. Copy just the CLI.
+        dest = folder / 'win' / 'gifski.exe'
+        dest.parent.mkdir()
+        with tarfile.open(archive, 'r:xz') as tar:
+            member = tar.getmember('win/gifski.exe')
+            if not member.isfile() or member.size > 100 * 1024 * 1024:
+                raise ValueError('Unexpected Gifski archive')
+            with tar.extractfile(member) as src, dest.open('xb') as out:
+                shutil.copyfileobj(src, out)
     elif archive.suffix == '.7z':
         # PeaZip is the first verified ZIP in the lock.
         subprocess.run([paths['7z'], 'x', archive, '-o' + str(folder), '-y', '-bso0'], check=True)
@@ -82,6 +95,17 @@ def smoke_test(paths, versions, folder):
                             ('dotnet-desktop', 'Microsoft.WindowsDesktop.App')]:
         if f'{framework} {versions[slug]} ' not in dotnet:
             raise RuntimeError(f'Missing {framework}')
+    if 'capframex' in paths:
+        config = Path(paths['capframex']).with_suffix('.runtimeconfig.json')
+        for runtime in json.loads(config.read_text(encoding='utf-8-sig'))['runtimeOptions']['frameworks']:
+            line = '.'.join(runtime['version'].split('.')[:2])
+            if f"{runtime['name']} {line}." not in dotnet:
+                raise RuntimeError(f"CapFrameX needs {runtime['name']} {line}")
+    for name, args in [('oxipng', ['--version']), ('gifski', ['--version']),
+                       ('handbrake', ['--version']), ('mkvmerge', ['--version']),
+                       ('rg', ['--version']), ('git', ['--version']), ('node', ['--version'])]:
+        if name in paths:
+            output(name, *args)
     for tool in ('ffmpeg', 'ffprobe'):
         if not output(tool, '-version').startswith(f"{tool} version {versions['ffmpeg']}-"):
             raise RuntimeError(f'Unexpected {tool} build')
@@ -93,6 +117,12 @@ def smoke_test(paths, versions, folder):
                         'stream=nb_read_frames', '-of', 'csv=p=0', clip)
         if frames.strip() != '30':
             raise RuntimeError('FFmpeg round trip failed')
+        if 'mkvmerge' in paths:
+            mkv = Path(tmp) / 'remux.mkv'
+            output('mkvmerge', '-o', mkv, clip)
+            info = json.loads(output('mkvmerge', '-J', mkv))
+            if not any(track['type'] == 'video' for track in info['tracks']):
+                raise RuntimeError('MKVToolNix round trip failed')
 
 
 def publish(root, folder, paths, lock):
@@ -104,12 +134,40 @@ def publish(root, folder, paths, lock):
         merged = json.loads(mapping.read_text(encoding='utf-8-sig'))
         shutil.copyfile(mapping, folder / 'previous-tool-paths.json')
     merged.update(paths)
+    html = tool_list.page(lock, merged)
+    start = folder / 'Start Here.html'
+    start.write_text(html, encoding='utf-8')
     (folder / 'packages.json').write_text(json.dumps(lock, indent=2), encoding='utf-8')
     pending = folder / 'pending.json'
     pending.write_text(json.dumps(merged, indent=2), encoding='utf-8')
     # The launcher sees either the previous complete map or the new complete map.
     pending.replace(mapping)
+    if not (root / 'toolkit.ps1').exists():
+        launch = folder / 'start.pending'
+        shutil.copyfile(start, launch)
+        launch.replace(root / 'Start Here.html')
     print(f'Active tools: {mapping}')
+
+
+def install_tripo(folder, paths, cache, offline):
+    """Optional npm tool. Use the pinned private Node and disable lifecycle scripts."""
+    node = Path(paths['node'])
+    npm = node.parent / 'node_modules/npm/bin/npm-cli.js'
+    base = folder / 'tripo'
+    base.mkdir()
+    for name in ('package.json', 'package-lock.json'):
+        shutil.copyfile(REPO / 'optional/tripo' / name, base / name)
+    args = [node, npm, 'ci', '--ignore-scripts', '--no-fund', '--no-audit',
+            '--no-update-notifier', '--cache', cache / 'npm']
+    if offline:
+        args.append('--offline')
+    subprocess.run(args, cwd=base, check=True, timeout=180)
+    cli = base / 'node_modules/tripo-cli/dist/cli.js'
+    expected = json.loads((base / 'package.json').read_text())['dependencies']['tripo-cli']
+    version = subprocess.check_output([node, cli, '--version'], text=True, timeout=30).strip()
+    if version != expected:
+        raise ValueError('Unexpected Tripo CLI build')
+    paths['tripo'] = str(cli)
 
 
 def main():
@@ -118,6 +176,7 @@ def main():
     p.add_argument('--cache', type=Path, help='Directory of verified or downloadable archives')
     p.add_argument('--offline', action='store_true', help='Use only cached downloads')
     p.add_argument('--models', action='store_true', help='Include the optional Real-ESRGAN files')
+    p.add_argument('--tripo', action='store_true', help='Install the optional Tripo CLI from its npm lock')
     a = p.parse_args()
     if os.name != 'nt':
         p.error('These binaries require 64-bit Windows')
@@ -151,6 +210,8 @@ def main():
         for src in models:
             shutil.copyfile(src, folder / 'models' / src.name)
     smoke_test(paths, versions, folder)
+    if a.tripo:
+        install_tripo(folder, paths, cache, a.offline)
     publish(root, folder, paths, lock)
 
 

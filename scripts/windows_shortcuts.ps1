@@ -6,23 +6,46 @@ $links = [ordered]@{
     'Subtitle Edit'='subtitleedit'; 'PeaZip'='peazip'; 'LocalSend'='localsend'
     'Qalculate'='qalculate'; 'fre-ac'='freac'; 'Everything'='everything'
     'Visual Studio Code'='vscode'; 'CapFrameX'='capframex'
+    'ScreenToGif'='screentogif'; 'ImageGlass'='imageglass'
+    'MKVToolNix'='mkvtoolnix'; 'VLC'='vlc'
+}
+$external = [ordered]@{
+    'Blender'='blender'; 'Unreal Editor'='ue'; 'Ableton Live'='ableton'
+    'Adobe Premiere Pro'='premiere'; 'Adobe After Effects'='ae'; 'Shure MOTIV Mix'='motiv-mix'
+    'Mosh-Pro'='mosh-pro'; 'Antigravity'='antigravity'
+}
+foreach ($label in $external.Keys) {
+    $id = $external[$label]
+    if ($tools.$id -and (Test-Path -LiteralPath $tools.$id -PathType Leaf)) { $links[$label] = $id }
 }
 $shell = New-Object -ComObject WScript.Shell
 foreach ($name in $links.Keys) {
     $key = $links[$name]
+    if (-not $tools.$key) { throw "Missing toolkit command $key" }
     $exe = $tools.$key
     $path = Join-Path $Destination ($name + '.lnk')
     $link = $shell.CreateShortcut($path)
     $link.TargetPath = $exe
-    $link.WorkingDirectory = Split-Path -Parent $exe
+    $appDir = Split-Path -Parent $exe
     if ($key -eq 'capframex') {
+        $assembly = Join-Path $appDir 'CapFrameX.dll'
+        if (-not (Test-Path -LiteralPath $assembly -PathType Leaf)) {
+            throw 'Missing CapFrameX assembly'
+        }
         $link.TargetPath = $tools.dotnet
-        $link.Arguments = '"' + (Join-Path $link.WorkingDirectory 'CapFrameX.dll') + '"'
+        $link.Arguments = '"' + $assembly + '"'
     }
+    # Changing TargetPath can reset WorkingDirectory to the runtime folder.
+    $link.WorkingDirectory = $appDir
     $link.IconLocation = $exe + ',0'
     $link.Description = "$name - Candlestick Creator Toolkit"
     $link.Save()
-    if (-not (Test-Path -LiteralPath ($shell.CreateShortcut($path).TargetPath))) {
+    $saved = $shell.CreateShortcut($path)
+    if (-not (Test-Path -LiteralPath $saved.TargetPath -PathType Leaf)) {
         throw "Invalid shortcut for $name"
+    }
+    if ($key -eq 'capframex' -and ($saved.Arguments.Trim('"') -ne $assembly -or
+        $saved.WorkingDirectory -ne $appDir -or $saved.TargetPath -ne $tools.dotnet)) {
+        throw 'Invalid CapFrameX command'
     }
 }

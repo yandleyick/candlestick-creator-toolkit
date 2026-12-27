@@ -1,709 +1,1085 @@
 {
-  "updated_on": "2026-12-12",
-  "scope": "Third-party tools and resources, followed by original creator workflows.",
+  "updated_on": "2026-12-27",
+  "scope": "Third-party software, websites and references, followed by original workflows and related projects.",
   "tools": [
     {
-      "id": "peazip",
-      "name": "PeaZip",
-      "category": "Files",
-      "purpose": "Archive manager with bundled 7-Zip command line tools",
-      "url": "https://github.com/peazip/PeaZip",
-      "discovery_source": "https://fmhy.net/file-tools",
-      "version": "11.5.0"
-    },
-    {
-      "id": "imagemagick",
-      "name": "ImageMagick",
-      "category": "Images",
-      "purpose": "Batch image conversion, resizing and contact sheets",
-      "url": "https://github.com/ImageMagick/ImageMagick",
-      "discovery_source": "https://fmhy.net/image-tools",
-      "version": "7.1.2-37"
-    },
-    {
-      "id": "audacity",
-      "name": "Audacity",
-      "category": "Audio",
-      "purpose": "Waveform editing, recording and audio cleanup",
-      "url": "https://github.com/audacity/audacity",
-      "discovery_source": "https://fmhy.net/audio",
-      "version": "Audacity-4.0.2"
-    },
-    {
-      "id": "localsend",
-      "name": "LocalSend",
-      "category": "Files",
-      "purpose": "Transfer files between devices on a local network",
-      "url": "https://github.com/localsend/localsend",
-      "discovery_source": "https://fmhy.net/file-tools",
-      "version": "v1.19.1"
-    },
-    {
-      "id": "jq",
-      "name": "jq",
-      "category": "Developer",
-      "purpose": "Read, filter and transform JSON",
-      "url": "https://github.com/jqlang/jq",
-      "version": "jq-1.8.2"
-    },
-    {
-      "id": "fd",
-      "name": "fd",
-      "category": "Developer",
-      "purpose": "Fast file discovery",
-      "url": "https://github.com/sharkdp/fd",
-      "version": "v10.5.2"
-    },
-    {
-      "id": "uv",
-      "name": "uv",
-      "category": "Developer",
-      "purpose": "Manage isolated Python project environments",
-      "url": "https://github.com/astral-sh/uv",
-      "discovery_source": "https://fmhy.net/developer-tools",
-      "version": "0.13.15"
-    },
-    {
-      "id": "czkawka",
-      "name": "Czkawka CLI",
-      "category": "Files",
-      "purpose": "Find duplicate files",
-      "url": "https://github.com/qarmin/czkawka",
-      "discovery_source": "https://fmhy.net/image-tools",
-      "version": "12.0.2"
-    },
-    {
-      "id": "aria2",
-      "name": "aria2",
-      "category": "Internet",
-      "purpose": "Resumable command line downloads",
-      "url": "https://github.com/aria2/aria2",
-      "discovery_source": "https://fmhy.net/file-tools",
-      "version": "release-1.37.0"
-    },
-    {
-      "id": "losslesscut",
-      "name": "LosslessCut",
+      "id": "ae",
+      "name": "Adobe After Effects",
       "category": "Video",
-      "purpose": "Fast trimming and remuxing without re-encoding",
-      "url": "https://github.com/mifi/lossless-cut",
-      "discovery_source": "https://fmhy.net/video-tools",
-      "version": "v3.70.2"
-    },
-    {
-      "id": "croc",
-      "name": "croc",
-      "category": "Internet",
-      "purpose": "Transfer files using a short code",
-      "url": "https://github.com/schollz/croc",
-      "discovery_source": "https://fmhy.net/file-tools",
-      "version": "v11.7.2"
-    },
-    {
-      "id": "ytdlp",
-      "name": "yt-dlp",
-      "category": "Video",
-      "purpose": "Download video and audio",
-      "url": "https://github.com/yt-dlp/yt-dlp",
-      "discovery_source": "https://fmhy.net/video-tools",
-      "version": "2026.12.06"
-    },
-    {
-      "id": "subtitleedit",
-      "name": "Subtitle Edit",
-      "category": "Video",
-      "purpose": "Create, align and repair subtitles",
-      "url": "https://github.com/SubtitleEdit/subtitleedit",
-      "version": "v5.4.0"
-    },
-    {
-      "id": "qalculate",
-      "name": "Qalculate",
-      "category": "Education",
-      "purpose": "Local calculator, unit conversion and equations",
-      "url": "https://github.com/Qalculate/qalculate-gtk",
-      "discovery_source": "https://fmhy.net/educational",
-      "version": "5.13.2"
-    },
-    {
-      "id": "rclone",
-      "name": "rclone",
-      "category": "Files",
-      "purpose": "Copy, sync, and verify files across cloud storage providers",
-      "url": "https://github.com/rclone/rclone",
-      "discovery_source": "https://fmhy.net/file-tools",
-      "version": "v1.76.1"
-    },
-    {
-      "id": "freac",
-      "name": "fre:ac",
-      "category": "Audio",
-      "purpose": "Batch audio conversion and tagging",
-      "url": "https://github.com/enzo1982/freac",
-      "discovery_source": "https://fmhy.net/audio",
-      "version": "v1.1.7"
-    },
-    {
-      "id": "deno",
-      "name": "Deno",
-      "category": "Developer",
-      "purpose": "JavaScript runtime used by yt-dlp and standalone tools",
-      "url": "https://github.com/denoland/deno",
-      "version": "v2.9.9"
-    },
-    {
-      "id": "everything",
-      "name": "Everything",
-      "category": "Files",
-      "purpose": "Search Windows files and folders by name",
-      "url": "https://www.voidtools.com/downloads/",
-      "discovery_source": "https://fmhy.net/file-tools",
-      "version": "1.4.1.1032"
-    },
-    {
-      "id": "krita",
-      "name": "Krita",
-      "category": "Images",
-      "purpose": "Layered image editing, painting, masks and animation",
-      "url": "https://krita.org/en/download/",
-      "discovery_source": "https://fmhy.net/image-tools",
-      "version": "5.3.5"
-    },
-    {
-      "id": "inkscape",
-      "name": "Inkscape",
-      "category": "Images",
-      "purpose": "Vector graphics, SVG artwork, titles and logos",
-      "url": "https://inkscape.org/",
-      "discovery_source": "https://fmhy.net/image-tools",
-      "version": "1.4.4"
-    },
-    {
-      "id": "presentmon",
-      "name": "PresentMon",
-      "category": "Gaming",
-      "purpose": "Measure game frame times",
-      "url": "https://github.com/GameTechDev/PresentMon",
-      "version": "v2.6.1"
-    },
-    {
-      "id": "mediainfo",
-      "name": "MediaInfo CLI",
-      "category": "Video",
-      "purpose": "Detailed media metadata and technical inspection",
-      "url": "https://mediaarea.net/en/MediaInfo",
-      "discovery_source": "https://fmhy.net/file-tools",
-      "version": "26.10"
-    },
-    {
-      "id": "dotnet-desktop",
-      "name": ".NET Desktop Runtime",
-      "category": "Dependency",
-      "purpose": "Run Windows desktop applications built on .NET",
-      "url": "https://dotnet.microsoft.com/download/dotnet/10.0",
-      "version": "10.0.16"
-    },
-    {
-      "id": "vscode",
-      "name": "Visual Studio Code",
-      "category": "Developer",
-      "purpose": "Portable code editor with isolated settings and extensions",
-      "url": "https://code.visualstudio.com/",
-      "discovery_source": "https://fmhy.net/developer-tools",
-      "version": "1.150.0"
-    },
-    {
-      "id": "exiftool",
-      "name": "ExifTool",
-      "category": "Images",
-      "purpose": "Read and edit file metadata",
-      "url": "https://exiftool.org/",
-      "discovery_source": "https://fmhy.net/image-tools",
-      "version": "13.68"
-    },
-    {
-      "id": "ffmpeg",
-      "name": "FFmpeg Windows builds (gyan.dev)",
-      "category": "Video",
-      "purpose": "Windows builds for converting, inspecting, and playing media",
-      "url": "https://www.gyan.dev/ffmpeg/builds/",
-      "discovery_source": "https://fmhy.net/video-tools",
-      "version": "9.1"
-    },
-    {
-      "id": "capframex",
-      "name": "CapFrameX",
-      "category": "Gaming",
-      "purpose": "Capture and analyze game performance",
-      "url": "https://www.capframex.com/download",
-      "discovery_source": "https://fmhy.net/gaming-tools",
-      "version": "v1.9.2"
-    },
-    {
-      "id": "qpdf",
-      "name": "qpdf",
-      "category": "Files",
-      "purpose": "Inspect, merge, split, and repair PDFs",
-      "url": "https://github.com/qpdf/qpdf",
-      "version": "v12.4.3"
-    },
-    {
-      "id": "dotnet-core",
-      "name": ".NET Runtime",
-      "category": "Dependency",
-      "purpose": "Host and runtime for .NET applications",
-      "url": "https://dotnetcli.blob.core.windows.net/dotnet/release-metadata/10.0/releases.json",
-      "version": "10.0.16"
-    },
-    {
-      "id": "resolve",
-      "name": "DaVinci Resolve",
-      "category": "Video",
-      "purpose": "Timeline editing and finishing",
-      "url": "https://www.blackmagicdesign.com/products/davinciresolve"
-    },
-    {
-      "id": "obs",
-      "name": "OBS Studio",
-      "category": "Video",
-      "purpose": "Record video and stream live",
-      "url": "https://obsproject.com/"
-    },
-    {
-      "id": "vlc",
-      "name": "VLC",
-      "category": "Video",
-      "purpose": "Playback",
-      "url": "https://www.videolan.org/vlc/"
-    },
-    {
-      "id": "equalizerapo",
-      "name": "Equalizer APO",
-      "category": "Audio",
-      "purpose": "Apply system-wide audio equalization on Windows",
-      "url": "https://sourceforge.net/projects/equalizerapo/"
-    },
-    {
-      "id": "afterburner",
-      "name": "MSI Afterburner",
-      "category": "Gaming",
-      "purpose": "Monitor and tune graphics cards",
-      "url": "https://www.msi.com/Landing/afterburner/graphics-cards"
-    },
-    {
-      "id": "hwmonitor",
-      "name": "HWMonitor",
-      "category": "Gaming",
-      "purpose": "Read hardware temperatures, voltages, and fan speeds",
-      "url": "https://www.cpuid.com/softwares/hwmonitor.html"
-    },
-    {
-      "id": "git",
-      "name": "Git",
-      "category": "Developer",
-      "purpose": "Track file changes and collaborate on code",
-      "url": "https://git-scm.com/"
-    },
-    {
-      "id": "node",
-      "name": "Node.js",
-      "category": "Developer",
-      "purpose": "Run JavaScript outside the browser",
-      "url": "https://nodejs.org/"
-    },
-    {
-      "id": "python",
-      "name": "Python",
-      "category": "Developer",
-      "purpose": "Run Python programs",
-      "url": "https://www.python.org/"
-    },
-    {
-      "id": "curl",
-      "name": "curl",
-      "category": "Internet",
-      "purpose": "Transfer data from the command line",
-      "url": "https://curl.se/"
-    },
-    {
-      "id": "ssh",
-      "name": "OpenSSH",
-      "category": "Internet",
-      "purpose": "Connect to remote machines over SSH",
-      "url": "https://github.com/PowerShell/Win32-OpenSSH"
-    },
-    {
-      "id": "rife",
-      "name": "RIFE ncnn Vulkan",
-      "category": "Video",
-      "purpose": "Interpolate video frames with the Vulkan implementation of RIFE",
-      "url": "https://github.com/nihui/rife-ncnn-vulkan",
-      "version": "20221029"
-    },
-    {
-      "id": "audiosep-python",
-      "name": "AudioSep",
-      "category": "Audio",
-      "purpose": "Separate sounds from a recording using text descriptions",
-      "url": "https://github.com/Audio-AGI/AudioSep"
-    },
-    {
-      "id": "ffmpeg-legacy",
-      "name": "FFmpeg",
-      "category": "Video",
-      "purpose": "Upstream multimedia tools and source code",
-      "url": "https://ffmpeg.org/"
-    },
-    {
-      "id": "photopea",
-      "name": "Photopea",
-      "category": "Images",
-      "purpose": "Browser image editor for layered files and quick edits",
-      "url": "https://www.photopea.com/",
-      "discovery_source": "https://fmhy.net/image-tools"
-    },
-    {
-      "id": "squoosh",
-      "name": "Squoosh",
-      "category": "Images",
-      "purpose": "Interactive image compression and format comparison",
-      "url": "https://squoosh.app/",
-      "discovery_source": "https://fmhy.net/image-tools"
-    },
-    {
-      "id": "coolors",
-      "name": "Coolors",
-      "category": "Images",
-      "purpose": "Palette exploration",
-      "url": "https://coolors.co/",
-      "discovery_source": "https://fmhy.net/image-tools"
-    },
-    {
-      "id": "excalidraw",
-      "name": "Excalidraw",
-      "category": "Images",
-      "purpose": "Sketch diagrams and plans",
-      "url": "https://excalidraw.com/"
-    },
-    {
-      "id": "backloggd",
-      "name": "Backloggd",
-      "category": "Gaming",
-      "purpose": "Game backlog and personal tracking",
-      "url": "https://www.backloggd.com/",
-      "discovery_source": "https://fmhy.net/gaming-tools"
-    },
-    {
-      "id": "opencritic",
-      "name": "OpenCritic",
-      "category": "Gaming",
-      "purpose": "Game review aggregation",
-      "url": "https://opencritic.com/",
-      "discovery_source": "https://fmhy.net/gaming-tools"
-    },
-    {
-      "id": "igdb",
-      "name": "IGDB",
-      "category": "Gaming",
-      "purpose": "Game metadata lookup",
-      "url": "https://www.igdb.com/",
-      "discovery_source": "https://fmhy.net/gaming-tools"
-    },
-    {
-      "id": "steamdb-ratings",
-      "name": "SteamDB Ratings",
-      "category": "Gaming",
-      "purpose": "Steam rating and game lookup",
-      "url": "https://steamdb.info/stats/gameratings/",
-      "discovery_source": "https://fmhy.net/gaming-tools"
-    },
-    {
-      "id": "doesitplay",
-      "name": "DoesItPlay?",
-      "category": "Gaming",
-      "purpose": "Offline play and preservation compatibility lookup",
-      "url": "https://www.doesitplay.org/",
-      "discovery_source": "https://fmhy.net/gaming-tools"
-    },
-    {
-      "id": "tunebat",
-      "name": "Tunebat",
-      "category": "Audio",
-      "purpose": "Look up song tempo and key",
-      "url": "https://tunebat.com/",
-      "discovery_source": "https://fmhy.net/audio"
-    },
-    {
-      "id": "tone-generator",
-      "name": "Tone Generator",
-      "category": "Audio",
-      "purpose": "Browser test tone generator",
-      "url": "https://www.szynalski.com/tone-generator/",
-      "discovery_source": "https://fmhy.net/audio"
-    },
-    {
-      "id": "musickit",
-      "name": "MusicKit",
-      "category": "Audio",
-      "purpose": "Browser metronome and musician utilities",
-      "url": "https://musickit.jull.dev/",
-      "discovery_source": "https://fmhy.net/audio"
-    },
-    {
-      "id": "hydrogenaudio-knowledgebase",
-      "name": "Hydrogenaudio Knowledgebase",
-      "category": "Audio",
-      "purpose": "Audio format and encoding reference",
-      "url": "https://wiki.hydrogenaudio.org/",
-      "discovery_source": "https://fmhy.net/audio"
-    },
-    {
-      "id": "desmos",
-      "name": "Desmos",
-      "category": "Education",
-      "purpose": "Interactive graphing",
-      "url": "https://www.desmos.com/",
-      "discovery_source": "https://fmhy.net/educational"
-    },
-    {
-      "id": "geogebra",
-      "name": "GeoGebra",
-      "category": "Education",
-      "purpose": "Geometry and math visualization",
-      "url": "https://www.geogebra.org/",
-      "discovery_source": "https://fmhy.net/educational"
-    },
-    {
-      "id": "wolfram-alpha",
-      "name": "Wolfram Alpha",
-      "category": "Education",
-      "purpose": "Computational reference",
-      "url": "https://www.wolframalpha.com/",
-      "discovery_source": "https://fmhy.net/educational"
-    },
-    {
-      "id": "zoterobib",
-      "name": "ZoteroBib",
-      "category": "Education",
-      "purpose": "Generate bibliographies from source details",
-      "url": "https://zbib.org/",
-      "discovery_source": "https://fmhy.net/educational"
-    },
-    {
-      "id": "researchrabbit",
-      "name": "ResearchRabbit",
-      "category": "Education",
-      "purpose": "Explore related research papers",
-      "url": "https://www.researchrabbit.ai/",
-      "discovery_source": "https://fmhy.net/educational"
-    },
-    {
-      "id": "wiktionary",
-      "name": "Wiktionary",
-      "category": "Education",
-      "purpose": "Dictionary and language reference",
-      "url": "https://www.wiktionary.org/",
-      "discovery_source": "https://fmhy.net/educational"
-    },
-    {
-      "id": "devdocs",
-      "name": "DevDocs",
-      "category": "Developer",
-      "purpose": "Searchable programming documentation",
-      "url": "https://devdocs.io/",
-      "discovery_source": "https://fmhy.net/developer-tools"
-    },
-    {
-      "id": "can-i-use",
-      "name": "Can I Use?",
-      "category": "Developer",
-      "purpose": "Browser feature compatibility",
-      "url": "https://caniuse.com/",
-      "discovery_source": "https://fmhy.net/developer-tools"
-    },
-    {
-      "id": "regex101",
-      "name": "regex101",
-      "category": "Developer",
-      "purpose": "Regular expression testing",
-      "url": "https://regex101.com/",
-      "discovery_source": "https://fmhy.net/developer-tools"
-    },
-    {
-      "id": "codepen",
-      "name": "CodePen",
-      "category": "Developer",
-      "purpose": "Browser code experiments",
-      "url": "https://codepen.io/",
-      "discovery_source": "https://fmhy.net/developer-tools"
-    },
-    {
-      "id": "cyberchef",
-      "name": "CyberChef",
-      "category": "Developer",
-      "purpose": "Data encoding and transformation workbench",
-      "url": "https://gchq.github.io/CyberChef/"
-    },
-    {
-      "id": "cloudflare-speed-test",
-      "name": "Cloudflare Speed Test",
-      "category": "Internet",
-      "purpose": "Interactive connection measurements",
-      "url": "https://speed.cloudflare.com/",
-      "discovery_source": "https://fmhy.net/internet-tools"
-    },
-    {
-      "id": "fast",
-      "name": "fast",
-      "category": "Internet",
-      "purpose": "Quick connection speed check",
-      "url": "https://fast.com/",
-      "discovery_source": "https://fmhy.net/internet-tools"
-    },
-    {
-      "id": "globalping",
-      "name": "GlobalPing",
-      "category": "Internet",
-      "purpose": "Network reachability checks",
-      "url": "https://globalping.io/",
-      "discovery_source": "https://fmhy.net/internet-tools"
-    },
-    {
-      "id": "mxtoolbox",
-      "name": "MxToolbox",
-      "category": "Internet",
-      "purpose": "DNS and mail diagnostics",
-      "url": "https://mxtoolbox.com/",
-      "discovery_source": "https://fmhy.net/developer-tools"
-    },
-    {
-      "id": "ableton",
-      "name": "Ableton Live",
-      "category": "Audio",
-      "purpose": "Record, arrange, and mix music",
-      "url": "https://www.ableton.com/live/"
+      "purpose": "Composite footage, animate titles and build motion graphics.",
+      "url": "https://www.adobe.com/products/aftereffects.html",
+      "access": "separate"
     },
     {
       "id": "premiere",
       "name": "Adobe Premiere Pro",
       "category": "Video",
-      "purpose": "Edit and finish video timelines",
-      "url": "https://www.adobe.com/products/premiere.html"
+      "purpose": "Edit and finish video timelines.",
+      "url": "https://www.adobe.com/products/premiere.html",
+      "access": "separate"
     },
     {
-      "id": "motiv-mix",
-      "name": "Shure MOTIV Mix",
-      "category": "Audio",
-      "purpose": "Microphone recording and input setup",
-      "url": "https://www.shure.com/en-US/products/software/motiv-mix"
+      "id": "resolve",
+      "name": "DaVinci Resolve",
+      "category": "Video",
+      "purpose": "Timeline editing and finishing.",
+      "url": "https://www.blackmagicdesign.com/products/davinciresolve",
+      "access": "separate"
+    },
+    {
+      "id": "ffmpeg-legacy",
+      "name": "FFmpeg documentation",
+      "category": "Video",
+      "purpose": "Look up filters, codecs and command options.",
+      "url": "https://ffmpeg.org/documentation.html",
+      "access": "web"
+    },
+    {
+      "id": "ffmpeg",
+      "name": "FFmpeg for Windows",
+      "category": "Video",
+      "purpose": "Convert media, cut clips, mix tracks and encode final exports.",
+      "url": "https://www.gyan.dev/ffmpeg/builds/",
+      "discovery_source": "https://fmhy.net/video-tools",
+      "version": "9.1",
+      "access": "package"
+    },
+    {
+      "id": "ffplay",
+      "name": "ffplay",
+      "category": "Video",
+      "purpose": "Preview a local file or check a filter before encoding.",
+      "url": "https://ffmpeg.org/ffplay.html",
+      "version": "9.1",
+      "access": "included",
+      "package": "ffmpeg"
+    },
+    {
+      "id": "handbrake",
+      "name": "HandBrake CLI",
+      "category": "Video",
+      "purpose": "Encode review copies with a named preset or a target quality.",
+      "url": "https://handbrake.fr/",
+      "discovery_source": "https://fmhy.net/video-tools",
+      "version": "1.12.0",
+      "access": "package"
+    },
+    {
+      "id": "losslesscut",
+      "name": "LosslessCut",
+      "category": "Video",
+      "purpose": "Fast trimming and remuxing without re-encoding.",
+      "url": "https://github.com/mifi/lossless-cut",
+      "discovery_source": "https://fmhy.net/video-tools",
+      "version": "v3.70.2",
+      "access": "package"
+    },
+    {
+      "id": "mediainfo",
+      "name": "MediaInfo CLI",
+      "category": "Video",
+      "purpose": "Detailed media metadata and technical inspection.",
+      "url": "https://mediaarea.net/en/MediaInfo",
+      "discovery_source": "https://fmhy.net/file-tools",
+      "version": "26.12",
+      "access": "package"
+    },
+    {
+      "id": "mkvtoolnix",
+      "name": "MKVToolNix",
+      "category": "Video",
+      "purpose": "Add, extract or replace audio, subtitles and chapters without re-encoding the video.",
+      "url": "https://mkvtoolnix.download/",
+      "discovery_source": "https://fmhy.net/video-tools",
+      "version": "104.0",
+      "access": "package"
     },
     {
       "id": "mosh-pro",
       "name": "Mosh-Pro",
       "category": "Video",
-      "purpose": "Glitch and datamosh effects",
-      "url": "https://moshpro.app/"
+      "purpose": "Glitch and datamosh effects.",
+      "url": "https://moshpro.app/",
+      "access": "separate"
+    },
+    {
+      "id": "mpv",
+      "name": "mpv",
+      "category": "Video",
+      "purpose": "Review local video and embed playback through libmpv.",
+      "url": "https://mpv.io/",
+      "discovery_source": "https://fmhy.net/video-tools",
+      "access": "separate"
+    },
+    {
+      "id": "obs",
+      "name": "OBS Studio",
+      "category": "Video",
+      "purpose": "Capture gameplay, record the desktop and stream live.",
+      "url": "https://obsproject.com/",
+      "access": "separate"
+    },
+    {
+      "id": "pyav",
+      "name": "PyAV",
+      "category": "Video",
+      "purpose": "Decode media from Python for timed transcription and frame analysis.",
+      "url": "https://pyav.org/",
+      "access": "python",
+      "version": "18.1.1"
+    },
+    {
+      "id": "rife",
+      "name": "RIFE ncnn Vulkan",
+      "category": "Video",
+      "purpose": "Interpolate video frames with the Vulkan implementation of RIFE.",
+      "url": "https://github.com/nihui/rife-ncnn-vulkan",
+      "version": "20221029",
+      "access": "separate"
+    },
+    {
+      "id": "shutter",
+      "name": "Shutter Encoder",
+      "category": "Video",
+      "purpose": "Prepare proxies and transcode footage for an editing timeline.",
+      "url": "https://www.shutterencoder.com/",
+      "discovery_source": "https://fmhy.net/video-tools",
+      "access": "separate"
+    },
+    {
+      "id": "subtitleedit",
+      "name": "Subtitle Edit",
+      "category": "Video",
+      "purpose": "Create, align and repair subtitles.",
+      "url": "https://github.com/SubtitleEdit/subtitleedit",
+      "version": "v5.5.0",
+      "access": "package"
+    },
+    {
+      "id": "vidcompare",
+      "name": "Video Compare",
+      "category": "Video",
+      "purpose": "Wipe between a source and a render. Step through both one frame at a time.",
+      "url": "https://github.com/pixop/video-compare",
+      "discovery_source": "https://fmhy.net/video-tools",
+      "version": "20261224",
+      "access": "package"
+    },
+    {
+      "id": "vlc",
+      "name": "VLC",
+      "category": "Video",
+      "purpose": "Play local video and check alternate audio and subtitle tracks.",
+      "url": "https://www.videolan.org/vlc/",
+      "version": "3.0.24",
+      "access": "package"
+    },
+    {
+      "id": "ytdlp",
+      "name": "yt-dlp",
+      "category": "Video",
+      "purpose": "Download video and audio.",
+      "url": "https://github.com/yt-dlp/yt-dlp",
+      "discovery_source": "https://fmhy.net/video-tools",
+      "version": "2026.12.12",
+      "access": "package"
+    },
+    {
+      "id": "coolors",
+      "name": "Coolors",
+      "category": "Images",
+      "purpose": "Palette exploration.",
+      "url": "https://coolors.co/",
+      "discovery_source": "https://fmhy.net/image-tools",
+      "access": "web"
+    },
+    {
+      "id": "excalidraw",
+      "name": "Excalidraw",
+      "category": "Images",
+      "purpose": "Sketch diagrams and plans.",
+      "url": "https://excalidraw.com/",
+      "access": "web"
+    },
+    {
+      "id": "exiftool",
+      "name": "ExifTool",
+      "category": "Images",
+      "purpose": "Read and edit file metadata.",
+      "url": "https://exiftool.org/",
+      "discovery_source": "https://fmhy.net/image-tools",
+      "version": "13.71",
+      "access": "package"
+    },
+    {
+      "id": "gifski",
+      "name": "Gifski",
+      "category": "Images",
+      "purpose": "Encode a sequence of PNG frames as an animated GIF.",
+      "url": "https://gif.ski/",
+      "discovery_source": "https://fmhy.net/image-tools",
+      "version": "1.34.0",
+      "access": "package"
+    },
+    {
+      "id": "imageglass",
+      "name": "ImageGlass",
+      "category": "Images",
+      "purpose": "Flip through stills, frame exports and contact sheets.",
+      "url": "https://imageglass.org/",
+      "discovery_source": "https://fmhy.net/image-tools",
+      "version": "10.1.0.1221",
+      "access": "package"
+    },
+    {
+      "id": "imagemagick",
+      "name": "ImageMagick",
+      "category": "Images",
+      "purpose": "Batch image conversion, resizing and contact sheets.",
+      "url": "https://github.com/ImageMagick/ImageMagick",
+      "discovery_source": "https://fmhy.net/image-tools",
+      "version": "7.1.2-39",
+      "access": "package"
+    },
+    {
+      "id": "inkscape",
+      "name": "Inkscape",
+      "category": "Images",
+      "purpose": "Vector graphics, SVG artwork, titles and logos.",
+      "url": "https://inkscape.org/",
+      "discovery_source": "https://fmhy.net/image-tools",
+      "version": "1.4.4",
+      "access": "package"
+    },
+    {
+      "id": "krita",
+      "name": "Krita",
+      "category": "Images",
+      "purpose": "Layered image editing, painting, masks and animation.",
+      "url": "https://krita.org/en/download/",
+      "discovery_source": "https://fmhy.net/image-tools",
+      "version": "5.3.5",
+      "access": "package"
+    },
+    {
+      "id": "oxipng",
+      "name": "Oxipng",
+      "category": "Images",
+      "purpose": "Reduce PNG file size without changing the pixels.",
+      "url": "https://github.com/oxipng/oxipng",
+      "discovery_source": "https://fmhy.net/image-tools",
+      "version": "v10.2.1",
+      "access": "package"
+    },
+    {
+      "id": "photopea",
+      "name": "Photopea",
+      "category": "Images",
+      "purpose": "Browser image editor for layered files and quick edits.",
+      "url": "https://www.photopea.com/",
+      "discovery_source": "https://fmhy.net/image-tools",
+      "access": "web"
+    },
+    {
+      "id": "rembg",
+      "name": "rembg",
+      "category": "Images",
+      "purpose": "Remove a background locally and save the subject with transparency.",
+      "url": "https://github.com/danielgatis/rembg",
+      "discovery_source": "https://fmhy.net/image-tools",
+      "access": "separate"
+    },
+    {
+      "id": "screentogif",
+      "name": "ScreenToGif",
+      "category": "Images",
+      "purpose": "Capture a screen region and trim individual frames before export.",
+      "url": "https://www.screentogif.com/",
+      "discovery_source": "https://fmhy.net/image-tools",
+      "version": "2.43.2",
+      "access": "package"
+    },
+    {
+      "id": "squoosh",
+      "name": "Squoosh",
+      "category": "Images",
+      "purpose": "Interactive image compression and format comparison.",
+      "url": "https://squoosh.app/",
+      "discovery_source": "https://fmhy.net/image-tools",
+      "access": "web"
+    },
+    {
+      "id": "ableton",
+      "name": "Ableton Live",
+      "category": "Audio",
+      "purpose": "Record, arrange, and mix music.",
+      "url": "https://www.ableton.com/live/",
+      "access": "separate"
+    },
+    {
+      "id": "audacity",
+      "name": "Audacity",
+      "category": "Audio",
+      "purpose": "Waveform editing, recording and audio cleanup.",
+      "url": "https://github.com/audacity/audacity",
+      "discovery_source": "https://fmhy.net/audio",
+      "version": "Audacity-4.0.2",
+      "access": "package"
+    },
+    {
+      "id": "audiosep-python",
+      "name": "AudioSep",
+      "category": "Audio",
+      "purpose": "Separate sounds from a recording using text descriptions.",
+      "url": "https://github.com/Audio-AGI/AudioSep",
+      "access": "separate"
+    },
+    {
+      "id": "bandlab",
+      "name": "BandLab",
+      "category": "Audio",
+      "purpose": "Record vocal takes and compare mixes in a browser.",
+      "url": "https://www.bandlab.com/",
+      "access": "web"
+    },
+    {
+      "id": "equalizerapo",
+      "name": "Equalizer APO",
+      "category": "Audio",
+      "purpose": "Apply system-wide audio equalization on Windows.",
+      "url": "https://sourceforge.net/projects/equalizerapo/",
+      "access": "separate"
+    },
+    {
+      "id": "freac",
+      "name": "fre:ac",
+      "category": "Audio",
+      "purpose": "Batch audio conversion and tagging.",
+      "url": "https://github.com/enzo1982/freac",
+      "discovery_source": "https://fmhy.net/audio",
+      "version": "v1.1.7",
+      "access": "package"
+    },
+    {
+      "id": "hydrogenaudio-knowledgebase",
+      "name": "Hydrogenaudio Knowledgebase",
+      "category": "Audio",
+      "purpose": "Audio format and encoding reference.",
+      "url": "https://wiki.hydrogenaudio.org/",
+      "discovery_source": "https://fmhy.net/audio",
+      "access": "web"
+    },
+    {
+      "id": "librosa",
+      "name": "librosa",
+      "category": "Audio",
+      "purpose": "Measure onsets, tempo and spectral features in recordings.",
+      "url": "https://librosa.org/",
+      "access": "separate"
+    },
+    {
+      "id": "musickit",
+      "name": "MusicKit",
+      "category": "Audio",
+      "purpose": "Browser metronome and musician utilities.",
+      "url": "https://musickit.jull.dev/",
+      "discovery_source": "https://fmhy.net/audio",
+      "access": "web"
+    },
+    {
+      "id": "rnnoise",
+      "name": "RNNoise",
+      "category": "Audio",
+      "purpose": "Suppress background noise in live speech.",
+      "url": "https://github.com/xiph/rnnoise",
+      "access": "separate"
+    },
+    {
+      "id": "motiv-mix",
+      "name": "Shure MOTIV Mix",
+      "category": "Audio",
+      "purpose": "Microphone recording and input setup.",
+      "url": "https://www.shure.com/en-US/products/software/motiv-mix",
+      "access": "separate"
+    },
+    {
+      "id": "soundfile",
+      "name": "SoundFile",
+      "category": "Audio",
+      "purpose": "Read and write WAV and FLAC samples from Python.",
+      "url": "https://python-soundfile.readthedocs.io/",
+      "access": "separate"
+    },
+    {
+      "id": "tone-generator",
+      "name": "Tone Generator",
+      "category": "Audio",
+      "purpose": "Browser test tone generator.",
+      "url": "https://www.szynalski.com/tone-generator/",
+      "discovery_source": "https://fmhy.net/audio",
+      "access": "web"
+    },
+    {
+      "id": "tunebat",
+      "name": "Tunebat",
+      "category": "Audio",
+      "purpose": "Look up song tempo and key.",
+      "url": "https://tunebat.com/",
+      "discovery_source": "https://fmhy.net/audio",
+      "access": "web"
     },
     {
       "id": "nafnet",
       "name": "NAFNet",
       "category": "Restoration",
-      "purpose": "Remove image blur and noise",
-      "url": "https://github.com/megvii-research/NAFNet"
+      "purpose": "Remove image blur and noise.",
+      "url": "https://github.com/megvii-research/NAFNet",
+      "access": "separate"
     },
     {
-      "id": "restormer",
-      "name": "Restormer",
+      "id": "trt",
+      "name": "NVIDIA TensorRT",
       "category": "Restoration",
-      "purpose": "Restore images affected by blur, rain, or noise",
-      "url": "https://github.com/swz30/Restormer"
+      "purpose": "Optimize inference on NVIDIA GPUs.",
+      "url": "https://developer.nvidia.com/tensorrt",
+      "access": "separate"
+    },
+    {
+      "id": "onnx",
+      "name": "ONNX Runtime",
+      "category": "Restoration",
+      "purpose": "Run exported models and compare inference results.",
+      "url": "https://onnxruntime.ai/",
+      "access": "separate"
+    },
+    {
+      "id": "openmodeldb",
+      "name": "OpenModelDB",
+      "category": "Restoration",
+      "purpose": "Find upscaling models by subject, scale and architecture.",
+      "url": "https://openmodeldb.info/",
+      "discovery_source": "https://fmhy.net/image-tools",
+      "access": "web"
+    },
+    {
+      "id": "torch",
+      "name": "PyTorch",
+      "category": "Restoration",
+      "purpose": "Train restoration models and run them on frames.",
+      "url": "https://pytorch.org/",
+      "access": "separate"
     },
     {
       "id": "realesrgan",
       "name": "Real-ESRGAN",
       "category": "Restoration",
-      "purpose": "Upscale and restore images",
+      "purpose": "Upscale and restore images.",
       "url": "https://github.com/xinntao/Real-ESRGAN",
       "version": "0.3.0",
-      "release_url": "https://github.com/xinntao/Real-ESRGAN/releases/tag/v0.3.0"
+      "release_url": "https://github.com/xinntao/Real-ESRGAN/releases/tag/v0.3.0",
+      "access": "separate"
+    },
+    {
+      "id": "restormer",
+      "name": "Restormer",
+      "category": "Restoration",
+      "purpose": "Restore images affected by blur, rain, or noise.",
+      "url": "https://github.com/swz30/Restormer",
+      "access": "separate"
     },
     {
       "id": "rife-pytorch",
       "name": "RIFE PyTorch",
       "category": "Restoration",
-      "purpose": "Interpolate video frames with the PyTorch implementation of RIFE",
-      "url": "https://github.com/hzwer/ECCV2022-RIFE",
+      "purpose": "Interpolate video frames with the PyTorch implementation of RIFE.",
+      "url": "https://github.com/hzwer/Practical-RIFE",
       "version": "4.26",
-      "model_url": "https://github.com/hzwer/Practical-RIFE#model-list"
+      "model_url": "https://github.com/hzwer/Practical-RIFE#model-list",
+      "access": "separate"
+    },
+    {
+      "id": "upscayl",
+      "name": "Upscayl",
+      "category": "Restoration",
+      "purpose": "Test an upscaling model on a still or a folder of images.",
+      "url": "https://upscayl.org/",
+      "discovery_source": "https://fmhy.net/image-tools",
+      "access": "separate"
     },
     {
       "id": "faster-whisper",
       "name": "faster-whisper",
       "category": "Transcription",
-      "purpose": "Transcribe speech with word timestamps",
+      "purpose": "Transcribe speech with word timestamps.",
       "url": "https://github.com/SYSTRAN/faster-whisper",
-      "version": "1.2.1"
-    },
-    {
-      "id": "opencv",
-      "name": "OpenCV",
-      "category": "Analysis",
-      "purpose": "Process images and video with computer vision",
-      "url": "https://opencv.org/",
-      "version": "5.1.0.95"
-    },
-    {
-      "id": "numpy",
-      "name": "NumPy",
-      "category": "Analysis",
-      "purpose": "Audio arrays, image arrays and numerical processing",
-      "url": "https://numpy.org/",
-      "version": "2.5.5"
-    },
-    {
-      "id": "pillow",
-      "name": "Pillow",
-      "category": "Analysis",
-      "purpose": "Poster images and contact sheets",
-      "url": "https://python-pillow.github.io/",
-      "version": "13.0.0"
-    },
-    {
-      "id": "windows-ocr",
-      "name": "Windows OCR",
-      "category": "Analysis",
-      "purpose": "Recognize text in images with the Windows OCR API",
-      "url": "https://learn.microsoft.com/en-us/uwp/api/windows.media.ocr.ocrengine"
-    },
-    {
-      "id": "tripo",
-      "name": "Tripo CLI",
-      "category": "3D",
-      "purpose": "Generate 3D assets",
-      "url": "https://www.tripo3d.ai/"
-    },
-    {
-      "id": "ripgrep",
-      "name": "ripgrep",
-      "category": "Developer",
-      "purpose": "Search text across files",
-      "url": "https://github.com/BurntSushi/ripgrep"
+      "version": "1.2.1",
+      "access": "python"
     },
     {
       "id": "ffprobe",
       "name": "ffprobe",
       "category": "Analysis",
-      "purpose": "Stream metadata, duration, frame counts and color metadata",
+      "purpose": "Check resolution, codecs, frame rate, duration and color metadata.",
       "url": "https://ffmpeg.org/ffprobe.html",
-      "version": "9.1"
+      "version": "9.1",
+      "access": "included",
+      "package": "ffmpeg"
+    },
+    {
+      "id": "numpy",
+      "name": "NumPy",
+      "category": "Analysis",
+      "purpose": "Work with audio samples and arrays of image pixels.",
+      "url": "https://numpy.org/",
+      "version": "2.5.5",
+      "access": "python"
+    },
+    {
+      "id": "icat",
+      "name": "NVIDIA ICAT",
+      "category": "Analysis",
+      "purpose": "Align images or videos and compare the same detail at high magnification.",
+      "url": "https://www.nvidia.com/en-us/geforce/technologies/icat/",
+      "discovery_source": "https://fmhy.net/video-tools",
+      "access": "separate"
+    },
+    {
+      "id": "opencv",
+      "name": "OpenCV",
+      "category": "Analysis",
+      "purpose": "Process images and video with computer vision.",
+      "url": "https://opencv.org/",
+      "version": "5.1.0.95",
+      "access": "python"
+    },
+    {
+      "id": "pillow",
+      "name": "Pillow",
+      "category": "Analysis",
+      "purpose": "Poster images and contact sheets.",
+      "url": "https://python-pillow.github.io/",
+      "version": "13.0.0",
+      "access": "python"
+    },
+    {
+      "id": "scipy",
+      "name": "SciPy",
+      "category": "Analysis",
+      "purpose": "Filter audio, resample signals and compare measurements.",
+      "url": "https://scipy.org/",
+      "access": "separate"
+    },
+    {
+      "id": "windows-ocr",
+      "name": "Windows OCR",
+      "category": "Analysis",
+      "purpose": "Recognize text in images with the Windows OCR API.",
+      "url": "https://learn.microsoft.com/en-us/uwp/api/windows.media.ocr.ocrengine",
+      "access": "separate"
+    },
+    {
+      "id": "blender",
+      "name": "Blender",
+      "category": "3D",
+      "purpose": "Model, light and render scenes and preview 3D assets.",
+      "url": "https://www.blender.org/",
+      "discovery_source": "https://fmhy.net/image-tools",
+      "access": "separate"
+    },
+    {
+      "id": "tripo",
+      "name": "Tripo CLI",
+      "category": "3D",
+      "purpose": "Generate 3D assets from a prompt or image with a Tripo account.",
+      "url": "https://studio.tripo3d.ai/cli",
+      "version": "0.11.6",
+      "guide": "optional/tripo/README.md",
+      "access": "separate"
+    },
+    {
+      "id": "ue",
+      "name": "Unreal Engine",
+      "category": "3D",
+      "purpose": "Build gameplay, stage practice duels and capture in-engine footage.",
+      "url": "https://www.unrealengine.com/",
+      "access": "separate"
+    },
+    {
+      "id": "backloggd",
+      "name": "Backloggd",
+      "category": "Gaming",
+      "purpose": "Game backlog and personal tracking.",
+      "url": "https://www.backloggd.com/",
+      "discovery_source": "https://fmhy.net/gaming-tools",
+      "access": "web"
+    },
+    {
+      "id": "capframex",
+      "name": "CapFrameX",
+      "category": "Gaming",
+      "purpose": "Capture and analyze game performance.",
+      "url": "https://www.capframex.com/download",
+      "discovery_source": "https://fmhy.net/gaming-tools",
+      "version": "v1.9.3",
+      "access": "package"
+    },
+    {
+      "id": "doesitplay",
+      "name": "DoesItPlay?",
+      "category": "Gaming",
+      "purpose": "Offline play and preservation compatibility lookup.",
+      "url": "https://www.doesitplay.org/",
+      "discovery_source": "https://fmhy.net/gaming-tools",
+      "access": "web"
+    },
+    {
+      "id": "hwmonitor",
+      "name": "HWMonitor",
+      "category": "Gaming",
+      "purpose": "Read hardware temperatures, voltages, and fan speeds.",
+      "url": "https://www.cpuid.com/softwares/hwmonitor.html",
+      "access": "separate"
+    },
+    {
+      "id": "igdb",
+      "name": "IGDB",
+      "category": "Gaming",
+      "purpose": "Game metadata lookup.",
+      "url": "https://www.igdb.com/",
+      "discovery_source": "https://fmhy.net/gaming-tools",
+      "access": "web"
+    },
+    {
+      "id": "afterburner",
+      "name": "MSI Afterburner",
+      "category": "Gaming",
+      "purpose": "Monitor and tune graphics cards.",
+      "url": "https://www.msi.com/Landing/afterburner/graphics-cards",
+      "access": "separate"
+    },
+    {
+      "id": "opencritic",
+      "name": "OpenCritic",
+      "category": "Gaming",
+      "purpose": "Game review aggregation.",
+      "url": "https://opencritic.com/",
+      "discovery_source": "https://fmhy.net/gaming-tools",
+      "access": "web"
+    },
+    {
+      "id": "presentmon",
+      "name": "PresentMon",
+      "category": "Gaming",
+      "purpose": "Measure game frame times.",
+      "url": "https://github.com/GameTechDev/PresentMon",
+      "version": "v2.6.1",
+      "access": "package"
+    },
+    {
+      "id": "steamdb-ratings",
+      "name": "SteamDB Ratings",
+      "category": "Gaming",
+      "purpose": "Steam rating and game lookup.",
+      "url": "https://steamdb.info/stats/gameratings/",
+      "discovery_source": "https://fmhy.net/gaming-tools",
+      "access": "web"
+    },
+    {
+      "id": "czkawka",
+      "name": "Czkawka CLI",
+      "category": "Files",
+      "purpose": "Find duplicate files.",
+      "url": "https://github.com/qarmin/czkawka",
+      "discovery_source": "https://fmhy.net/image-tools",
+      "version": "12.0.2",
+      "access": "package"
+    },
+    {
+      "id": "everything",
+      "name": "Everything",
+      "category": "Files",
+      "purpose": "Search Windows files and folders by name.",
+      "url": "https://www.voidtools.com/downloads/",
+      "discovery_source": "https://fmhy.net/file-tools",
+      "version": "1.4.1.1032",
+      "access": "package"
+    },
+    {
+      "id": "localsend",
+      "name": "LocalSend",
+      "category": "Files",
+      "purpose": "Transfer files between devices on a local network.",
+      "url": "https://github.com/localsend/localsend",
+      "discovery_source": "https://fmhy.net/file-tools",
+      "version": "v1.19.1",
+      "access": "package"
+    },
+    {
+      "id": "peazip",
+      "name": "PeaZip",
+      "category": "Files",
+      "purpose": "Archive manager with bundled 7-Zip command line tools.",
+      "url": "https://github.com/peazip/PeaZip",
+      "discovery_source": "https://fmhy.net/file-tools",
+      "version": "11.5.0",
+      "access": "package"
+    },
+    {
+      "id": "qpdf",
+      "name": "qpdf",
+      "category": "Files",
+      "purpose": "Inspect, merge, split, and repair PDFs.",
+      "url": "https://github.com/qpdf/qpdf",
+      "version": "v12.4.4",
+      "access": "package"
+    },
+    {
+      "id": "rclone",
+      "name": "rclone",
+      "category": "Files",
+      "purpose": "Copy, sync, and verify files across cloud storage providers.",
+      "url": "https://github.com/rclone/rclone",
+      "discovery_source": "https://fmhy.net/file-tools",
+      "version": "v1.76.1",
+      "access": "package"
+    },
+    {
+      "id": "can-i-use",
+      "name": "Can I Use?",
+      "category": "Developer",
+      "purpose": "Browser feature compatibility.",
+      "url": "https://caniuse.com/",
+      "discovery_source": "https://fmhy.net/developer-tools",
+      "access": "web"
+    },
+    {
+      "id": "claude",
+      "name": "Claude",
+      "category": "Developer",
+      "purpose": "Review project material and iterate on code.",
+      "url": "https://claude.ai/",
+      "access": "web"
+    },
+    {
+      "id": "codepen",
+      "name": "CodePen",
+      "category": "Developer",
+      "purpose": "Browser code experiments.",
+      "url": "https://codepen.io/",
+      "discovery_source": "https://fmhy.net/developer-tools",
+      "access": "web"
+    },
+    {
+      "id": "codex",
+      "name": "Codex",
+      "category": "Developer",
+      "purpose": "Edit project files, run builds and test changes.",
+      "url": "https://openai.com/codex/",
+      "access": "separate"
+    },
+    {
+      "id": "cyberchef",
+      "name": "CyberChef",
+      "category": "Developer",
+      "purpose": "Data encoding and transformation workbench.",
+      "url": "https://gchq.github.io/CyberChef/",
+      "access": "web"
+    },
+    {
+      "id": "deno",
+      "name": "Deno",
+      "category": "Developer",
+      "purpose": "JavaScript runtime used by yt-dlp and standalone tools.",
+      "url": "https://github.com/denoland/deno",
+      "version": "v2.9.10",
+      "access": "package"
+    },
+    {
+      "id": "devdocs",
+      "name": "DevDocs",
+      "category": "Developer",
+      "purpose": "Searchable programming documentation.",
+      "url": "https://devdocs.io/",
+      "discovery_source": "https://fmhy.net/developer-tools",
+      "access": "web"
+    },
+    {
+      "id": "fd",
+      "name": "fd",
+      "category": "Developer",
+      "purpose": "Fast file discovery.",
+      "url": "https://github.com/sharkdp/fd",
+      "version": "v10.5.2",
+      "access": "package"
+    },
+    {
+      "id": "git",
+      "name": "Git for Windows (MinGit)",
+      "category": "Developer",
+      "purpose": "Track revisions and work with remote repositories from the command line.",
+      "url": "https://git-scm.com/",
+      "version": "v2.56.1.windows.2",
+      "access": "package"
+    },
+    {
+      "id": "github",
+      "name": "GitHub",
+      "category": "Developer",
+      "purpose": "Publish source, track revisions and share releases.",
+      "url": "https://github.com/",
+      "access": "web"
+    },
+    {
+      "id": "antigravity",
+      "name": "Google Antigravity",
+      "category": "Developer",
+      "purpose": "Develop and test local projects with coding agents.",
+      "url": "https://antigravity.google/",
+      "access": "separate"
+    },
+    {
+      "id": "colab",
+      "name": "Google Colab",
+      "category": "Developer",
+      "purpose": "Run training notebooks on hosted GPUs.",
+      "url": "https://colab.research.google.com/",
+      "access": "web"
+    },
+    {
+      "id": "colab-cli",
+      "name": "Google Colab CLI",
+      "category": "Developer",
+      "purpose": "Manage remote notebook sessions from the command line.",
+      "url": "https://github.com/googlecolab/google-colab-cli",
+      "access": "separate",
+      "version": "0.8.1"
+    },
+    {
+      "id": "jq",
+      "name": "jq",
+      "category": "Developer",
+      "purpose": "Read, filter and transform JSON.",
+      "url": "https://github.com/jqlang/jq",
+      "version": "jq-1.8.2",
+      "access": "package"
+    },
+    {
+      "id": "node",
+      "name": "Node.js LTS",
+      "category": "Developer",
+      "purpose": "Run JavaScript tools and build websites.",
+      "url": "https://nodejs.org/",
+      "version": "v26.15.1",
+      "access": "package"
+    },
+    {
+      "id": "python",
+      "name": "Python",
+      "category": "Developer",
+      "purpose": "Run Python programs.",
+      "url": "https://www.python.org/",
+      "access": "separate"
+    },
+    {
+      "id": "regex101",
+      "name": "regex101",
+      "category": "Developer",
+      "purpose": "Regular expression testing.",
+      "url": "https://regex101.com/",
+      "discovery_source": "https://fmhy.net/developer-tools",
+      "access": "web"
+    },
+    {
+      "id": "ripgrep",
+      "name": "ripgrep",
+      "category": "Developer",
+      "purpose": "Search text across files.",
+      "url": "https://github.com/BurntSushi/ripgrep",
+      "version": "16.0.0",
+      "access": "package"
+    },
+    {
+      "id": "uv",
+      "name": "uv",
+      "category": "Developer",
+      "purpose": "Manage isolated Python project environments.",
+      "url": "https://github.com/astral-sh/uv",
+      "discovery_source": "https://fmhy.net/developer-tools",
+      "version": "0.14.0",
+      "access": "package"
+    },
+    {
+      "id": "vscode",
+      "name": "Visual Studio Code",
+      "category": "Developer",
+      "purpose": "Portable code editor with isolated settings and extensions.",
+      "url": "https://code.visualstudio.com/",
+      "discovery_source": "https://fmhy.net/developer-tools",
+      "version": "1.151.1",
+      "access": "package"
     },
     {
       "id": "winutil",
-      "name": "Chris Titus Tech’s Windows Utility (WinUtil)",
+      "name": "WinUtil",
       "category": "Windows",
-      "purpose": "Remove unwanted Windows apps and choose privacy and system tweaks",
+      "purpose": "Review and apply Windows settings with Chris Titus Tech’s utility.",
       "url": "https://github.com/ChrisTitusTech/winutil",
-      "documentation": "https://winutil.christitus.com/"
+      "documentation": "https://winutil.christitus.com/",
+      "access": "separate"
+    },
+    {
+      "id": "aria2",
+      "name": "aria2",
+      "category": "Internet",
+      "purpose": "Resumable command line downloads.",
+      "url": "https://github.com/aria2/aria2",
+      "discovery_source": "https://fmhy.net/file-tools",
+      "version": "release-1.37.0",
+      "access": "package"
+    },
+    {
+      "id": "cloudflare-speed-test",
+      "name": "Cloudflare Speed Test",
+      "category": "Internet",
+      "purpose": "Interactive connection measurements.",
+      "url": "https://speed.cloudflare.com/",
+      "discovery_source": "https://fmhy.net/internet-tools",
+      "access": "web"
+    },
+    {
+      "id": "croc",
+      "name": "croc",
+      "category": "Internet",
+      "purpose": "Transfer files using a short code.",
+      "url": "https://github.com/schollz/croc",
+      "discovery_source": "https://fmhy.net/file-tools",
+      "version": "v11.7.5",
+      "access": "package"
+    },
+    {
+      "id": "curl",
+      "name": "curl",
+      "category": "Internet",
+      "purpose": "Transfer data from the command line.",
+      "url": "https://curl.se/",
+      "access": "separate"
+    },
+    {
+      "id": "fast",
+      "name": "FAST.com",
+      "category": "Internet",
+      "purpose": "Quick connection speed check.",
+      "url": "https://fast.com/",
+      "discovery_source": "https://fmhy.net/internet-tools",
+      "access": "web"
+    },
+    {
+      "id": "globalping",
+      "name": "GlobalPing",
+      "category": "Internet",
+      "purpose": "Network reachability checks.",
+      "url": "https://globalping.io/",
+      "discovery_source": "https://fmhy.net/internet-tools",
+      "access": "web"
+    },
+    {
+      "id": "mxtoolbox",
+      "name": "MxToolbox",
+      "category": "Internet",
+      "purpose": "DNS and mail diagnostics.",
+      "url": "https://mxtoolbox.com/",
+      "discovery_source": "https://fmhy.net/developer-tools",
+      "access": "web"
+    },
+    {
+      "id": "ssh",
+      "name": "OpenSSH",
+      "category": "Internet",
+      "purpose": "Connect to remote machines over SSH.",
+      "url": "https://github.com/PowerShell/Win32-OpenSSH",
+      "access": "separate"
+    },
+    {
+      "id": "desmos",
+      "name": "Desmos",
+      "category": "Education",
+      "purpose": "Interactive graphing.",
+      "url": "https://www.desmos.com/",
+      "discovery_source": "https://fmhy.net/educational",
+      "access": "web"
+    },
+    {
+      "id": "geogebra",
+      "name": "GeoGebra",
+      "category": "Education",
+      "purpose": "Geometry and math visualization.",
+      "url": "https://www.geogebra.org/",
+      "discovery_source": "https://fmhy.net/educational",
+      "access": "web"
+    },
+    {
+      "id": "qalculate",
+      "name": "Qalculate",
+      "category": "Education",
+      "purpose": "Local calculator, unit conversion and equations.",
+      "url": "https://github.com/Qalculate/qalculate-gtk",
+      "discovery_source": "https://fmhy.net/educational",
+      "version": "5.13.2",
+      "access": "package"
+    },
+    {
+      "id": "researchrabbit",
+      "name": "ResearchRabbit",
+      "category": "Education",
+      "purpose": "Explore related research papers.",
+      "url": "https://www.researchrabbit.ai/",
+      "discovery_source": "https://fmhy.net/educational",
+      "access": "web"
+    },
+    {
+      "id": "wiktionary",
+      "name": "Wiktionary",
+      "category": "Education",
+      "purpose": "Dictionary and language reference.",
+      "url": "https://www.wiktionary.org/",
+      "discovery_source": "https://fmhy.net/educational",
+      "access": "web"
+    },
+    {
+      "id": "wolfram-alpha",
+      "name": "Wolfram Alpha",
+      "category": "Education",
+      "purpose": "Computational reference.",
+      "url": "https://www.wolframalpha.com/",
+      "discovery_source": "https://fmhy.net/educational",
+      "access": "web"
+    },
+    {
+      "id": "zoterobib",
+      "name": "ZoteroBib",
+      "category": "Education",
+      "purpose": "Generate bibliographies from source details.",
+      "url": "https://zbib.org/",
+      "discovery_source": "https://fmhy.net/educational",
+      "access": "web"
+    },
+    {
+      "id": "dotnet-desktop",
+      "name": ".NET Desktop Runtime",
+      "category": "Dependency",
+      "purpose": "Supply the Windows desktop libraries used by CapFrameX.",
+      "url": "https://dotnet.microsoft.com/en-us/download/dotnet/11.0",
+      "version": "11.0.1",
+      "access": "package"
+    },
+    {
+      "id": "dotnet-core",
+      "name": ".NET Runtime",
+      "category": "Dependency",
+      "purpose": "Run the copy of .NET used by CapFrameX.",
+      "url": "https://dotnet.microsoft.com/en-us/download/dotnet/11.0",
+      "version": "11.0.1",
+      "access": "package"
     }
   ],
   "original_workflows": [
@@ -754,6 +1130,28 @@
       "guide": "docs/RESTORATION.md",
       "source": "scripts/restore_frames.py",
       "purpose": "Recovers fine brightness detail in 8-bit and 16-bit PNG frames while preserving their dimensions and bit depth."
+    }
+  ],
+  "related_projects": [
+    {
+      "name": "OW-Synth V4",
+      "purpose": "Restore compression damage in gameplay and compare original frames with the result.",
+      "url": "https://yandleyick.com/OWSynthNetv4"
+    },
+    {
+      "name": "FRAME & movie night",
+      "purpose": "Review a local video or watch in sync with someone else.",
+      "url": "https://yandleyick.com/movie-night/"
+    },
+    {
+      "name": "Harmony",
+      "purpose": "Share a screen and talk through a cut.",
+      "url": "https://yandleyick.com/harmony/"
+    },
+    {
+      "name": "AIM GOD",
+      "purpose": "Practice aim and record first-person gameplay.",
+      "url": "https://yandleyick.com/aimgod/"
     }
   ]
 }

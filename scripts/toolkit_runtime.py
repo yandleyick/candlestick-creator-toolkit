@@ -70,6 +70,8 @@ def main():
         raise SystemExit(f'Unknown tool {name}. Run with list to see available tools.')
     cmd = [paths[name]]
     env = os.environ.copy()
+    if name == 'tripo' and Path(paths[name]).suffix == '.js':
+        cmd = [paths['node'], paths[name]]
     if name == 'capframex':
         cmd = [paths['dotnet'], Path(paths[name]).with_suffix('.dll')]
         env['DOTNET_ROOT'] = env['DOTNET_ROOT_X64'] = str(Path(paths['dotnet']).parent)

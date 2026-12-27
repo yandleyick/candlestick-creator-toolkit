@@ -30,8 +30,8 @@ rem A browser can save the CMD alone. Only accept the exact verified release
 rem helpers and manifests when discovering a local copy outside this folder.
 echo Locating the verified offline installer on D: ...
 set "KIT="
-set "FILES=scripts/update_fmhy.py scripts/install_windows.py scripts/toolkit_runtime.py scripts/windows_shortcuts.ps1 catalog/fmhy-package-lock.json catalog/restoration-downloads.json"
-set "DIGEST=bccf334346a197dbd7ee87f563d5313a9ff65e0ede102dcf24efc151f1339872"
+set "FILES=scripts/update_fmhy.py scripts/install_windows.py scripts/toolkit_runtime.py scripts/windows_shortcuts.ps1 catalog/fmhy-package-lock.json catalog/restoration-downloads.json scripts/tool_list.py catalog/tools.json optional/tripo/package.json optional/tripo/package-lock.json"
+set "DIGEST=a5194680b9d02118d5d7ecb42f7802ccf0dbf0e587dddc7c60af0f0b4fd8f38e"
 for /d %%D in ("D:\CODEX\????-??-??") do (
     for /d %%W in ("%%~fD\*") do (
         if not defined KIT if exist "%%~fW\TOOLKIT\downloads\windows\ffmpeg-9.1-full_build.7z" (

@@ -1,40 +1,42 @@
-# Set up the creator workflows on Windows
+# Creator Toolkit for Windows
 
-Use Python 3.11 or 3.12. From the repository root on Windows, create an environment and install the dependencies.
+[Download the ZIP](https://github.com/yandleyick/candlestick-creator-toolkit/archive/refs/heads/main.zip) and extract it to a short path on 64-bit Windows. Open PowerShell in the extracted folder. Use Python 3.12 for the full set of workflows. Python 3.11 also works with the installer.
+
+## First installation
+
+```powershell
+python scripts/install_windows.py
+python scripts/toolkit_runtime.py list
+python scripts/toolkit_runtime.py ffmpeg -version
+```
+
+Open `apps\Start Here.html` for the searchable list. Expand a version number to see the local command and path. Keep the folder in place because the launcher uses absolute paths.
+
+The [40 portable packages](../catalog/fmhy-package-lock.json) total 2.13 GB before extraction. Allow room for both the downloads and the installed programs. Each file is checked against its recorded size and hash. Setup checks the two private .NET runtimes, runs a 30-frame FFmpeg test and checks the new command-line tools before changing the active map in `apps\evidence\tool-paths.json`.
+
+Add `--models` for the optional [Real-ESRGAN files](RESTORATION.md) (77 MB). Add `--tripo` for the [optional Tripo CLI](../optional/tripo/README.md). To reuse an offline cache, include `--cache "C:\path\to\archives" --offline`. It must contain the 40 base files, the four restoration downloads if selected and the npm cache if using Tripo.
+
+## Update an existing FMHY launcher
+
+For an existing folder with `toolkit.ps1`, `catalog.json` and `evidence\tool-paths.json`, run [Update-Toolkit.cmd](../Update-Toolkit.cmd). Its default location is `D:\Tools\FMHy_Toolkit`. This shortcut includes the restoration files. Use PowerShell 7 for the shortcut refresh. For a different folder or to request Tripo explicitly, use the updater directly.
+
+```powershell
+python scripts/update_fmhy.py --root "D:\Tools\FMHy_Toolkit" --models --tripo
+$env:CREATOR_TOOLKIT_ROOT = "D:\Tools\FMHy_Toolkit"
+python scripts/toolkit_runtime.py ffmpeg -version
+```
+
+The CMD normally uses the scripts beside it. A detached CMD can locate an exact copy at `D:\CODEX\YYYY-MM-DD\<project>\TOOLKIT`. It checks ten installer files against a release digest and uses the archives in `downloads\windows`. If no verified local copy exists, extract the full ZIP and use the enclosed CMD. Diagnostics go to `%TEMP%\Candlestick-Toolkit-Update.log`.
+
+The Windows updater refreshes the list, launcher, catalog and shortcuts. It keeps previous application folders and writes a backup under the new release’s `previous` folder. Restart any open apps to use the new versions. To roll back, restore the contents of `previous` over the toolkit root with the same relative paths. Review `files-added.json` for newly added shortcuts.
+
+## Python workflows
 
 ```powershell
 py -3.12 -m venv .venv
 .\.venv\Scripts\Activate.ps1
 python -m pip install -r requirements.txt
 ```
-
-## Portable tools
-
-To install the 29 [pinned Windows x64 packages](../catalog/fmhy-package-lock.json), run the following from the repository root. The download is about 1.6 GB. Use a short local folder path with room for the extracted applications.
-
-```powershell
-python scripts/install_windows.py --models
-python scripts/toolkit_runtime.py list
-python scripts/toolkit_runtime.py ffmpeg -version
-python scripts/toolkit_runtime.py ytdlp --version
-```
-
-Omit `--models` to skip the optional Real-ESRGAN files. The installer verifies the downloads before extraction, tests both private .NET runtimes and checks a 30-frame FFmpeg round trip. It writes a new versioned directory under `apps/releases` and switches `apps/evidence/tool-paths.json` last. The old applications stay in place. To reuse cached downloads, add `--cache C:\path\to\archives --offline`. Keep the folder in place after installation because the map uses absolute paths.
-
-### Updating an existing FMHY launcher
-
-For a previous installation with `toolkit.ps1`, `catalog.json` and `evidence/tool-paths.json`, run [Update-Toolkit.cmd](../Update-Toolkit.cmd). It defaults to `D:\Tools\FMHy_Toolkit` and includes the optional models. PowerShell 7 is recommended for the launcher and shortcut updates.
-
-The launcher normally uses the scripts beside it. If you saved just the CMD to Downloads, it can also find an offline installation under `D:\CODEX\YYYY-MM-DD\<project>\TOOLKIT`. It checks the four installer scripts and two manifests against this release before using that copy. The offline path needs all 33 cached files. Keep the window open until it reports that FFmpeg 9.1 is active. For diagnostics, see `%TEMP%\Candlestick-Toolkit-Update.log`.
-
-Without a matching local copy, [download the full repository](https://github.com/yandleyick/candlestick-creator-toolkit/archive/refs/heads/main.zip), extract it, and run the enclosed CMD. You can also run the command below with your own installation path.
-
-```powershell
-python scripts/update_fmhy.py --root "D:\Tools\FMHy_Toolkit" --models
-$env:CREATOR_TOOLKIT_ROOT = "D:\Tools\FMHy_Toolkit"
-```
-
-The updater refreshes the tool map, catalog, PowerShell launcher and 12 application shortcuts. It retains the original application folders and backs up the changed files under the new release's `previous` folder. To roll back, copy the contents of that folder over the toolkit root, preserving subdirectories. Programs already open keep using their current version until restarted. Scripts with hardcoded paths to old versions must use the launcher or change their paths.
 
 ## Media workflows
 
