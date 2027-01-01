@@ -12,13 +12,33 @@ python scripts/toolkit_runtime.py ffmpeg -version
 
 Open `apps\Start Here.html` for the searchable list. Expand a version number to see the local command and path. Keep the folder in place because the launcher uses absolute paths.
 
-The [40 portable packages](../catalog/fmhy-package-lock.json) total 2.13 GB before extraction. Allow room for both the downloads and the installed programs. Each file is checked against its recorded size and hash. Setup checks the two private .NET runtimes, runs a 30-frame FFmpeg test and checks the new command-line tools before changing the active map in `apps\evidence\tool-paths.json`.
+The [150 package files](../catalog/fmhy-package-lock.json) total 6.46 GB. Setup also fetches a 45 MB Real-ESRGAN distribution and keeps the ten required Vulkan model files. Allow 25 GB for the downloads and a fresh installation. The 150 Windows tools include ffplay and ffprobe from the FFmpeg archive. The two .NET runtime packages support CapFrameX and are excluded from the tool count. Open `apps\Launch` for desktop shortcuts. Each file is checked against its recorded size and hash. Setup checks the two private .NET runtimes, runs a 30-frame FFmpeg test and checks the new command-line tools before changing the active map in `apps\evidence\tool-paths.json`.
 
-Add `--models` for the optional [Real-ESRGAN files](RESTORATION.md) (77 MB). Add `--tripo` for the [optional Tripo CLI](../optional/tripo/README.md). To reuse an offline cache, include `--cache "C:\path\to\archives" --offline`. It must contain the 40 base files, the four restoration downloads if selected and the npm cache if using Tripo.
+Add `--models` for the optional [Real-ESRGAN files](RESTORATION.md) (77 MB). Add `--tripo` for the [optional Tripo CLI](../optional/tripo/README.md). To reuse an offline cache, include `--cache "C:\path\to\archives" --offline`. It must contain the 150 base files, the `ncnn` folder, the four restoration downloads if selected and the npm cache if using Tripo.
+
+## Build an offline ZIP
+
+On a connected Windows x64 PC, extract a clean installer ZIP to a short path. Use Python 3.12 and run this from the extracted folder.
+
+```powershell
+python scripts/build_offline.py
+```
+
+The builder verifies the [source files](../catalog/offline-source.json), packages, [Python runtime, wheels and speech model](../catalog/offline-runtime.json). It prepares a fresh Tripo CLI cache with install scripts disabled. The ZIP and matching SHA-256 file appear next to the installer. Allow at least 18 GB to build the ZIP. To reuse a standard installation cache, append `--cache apps\downloads\2027-01-01`. Use `--out` to choose a new ZIP filename.
+
+On the destination PC, keep about 35 GB free for the ZIP, extracted files and installed apps. Extract to a short path such as `D:\TOOLKIT` and double-click `Install Offline.cmd`. No system Python is needed. For local commands use the bundled interpreter.
+
+```powershell
+.\python\python.exe scripts/toolkit_runtime.py list
+.\python\python.exe scripts/toolkit_runtime.py blender --version
+.\python\python.exe scripts/media.py transcribe clip.mp4 --out words.json
+```
+
+Supply your own clip for transcription. The default Small model is local in the full ZIP. Web services, downloads, streaming and cloud generation still need a connection. Keep current GPU drivers for Vulkan and install any required [Visual C++ runtimes](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist) before taking a fresh PC offline.
 
 ## Update an existing FMHY launcher
 
-For an existing folder with `toolkit.ps1`, `catalog.json` and `evidence\tool-paths.json`, run [Update-Toolkit.cmd](../Update-Toolkit.cmd). Its default location is `D:\Tools\FMHy_Toolkit`. This shortcut includes the restoration files. Use PowerShell 7 for the shortcut refresh. For a different folder or to request Tripo explicitly, use the updater directly.
+For an existing folder with `toolkit.ps1`, `catalog.json` and `evidence\tool-paths.json`, run [Update-Toolkit.cmd](../Update-Toolkit.cmd). Its default location is `D:\Tools\FMHy_Toolkit`. This shortcut includes the restoration files. The installer uses Windows Shell links directly, so shortcut creation works without PowerShell 7. For a different folder or to request Tripo explicitly, use the updater directly.
 
 ```powershell
 python scripts/update_fmhy.py --root "D:\Tools\FMHy_Toolkit" --models --tripo
@@ -44,7 +64,7 @@ The [freestyle editor](FREESTYLE.md) and [Overwatch scanner](OVERWATCH.md) use F
 
 If Windows reports a memory access violation (0xC0000005), the media commands retry a probe, full decode, contact-sheet frame or clip encode once with a single thread. The encoder uses a fresh partial file and verifies the result before publishing it. Streaming scans record a failure and stop so they cannot silently duplicate frames. Keep the decode log and the failing input when reporting an error.
 
-For automatic transcription in the freestyle editor, run `python -m pip install -r requirements-transcription.txt` in the activated environment. The first transcription downloads the selected speech model unless you supply a local model directory. You can also start with a clip manifest and go straight to review and export.
+For automatic transcription in the freestyle editor, run `python -m pip install -r requirements-transcription.txt` in the activated environment. The full offline ZIP includes Small. With the source ZIP, the first transcription downloads the chosen speech model unless you supply a local model directory. You can also start with a clip manifest and go straight to review and export.
 
 The Overwatch scanner additionally needs Windows PowerShell 5.1 and the Windows English OCR language component. The [restoration workflow](RESTORATION.md) reads folders of PNG frames.
 

@@ -11,7 +11,7 @@ import subprocess
 import sys
 import tempfile
 
-from install_windows import LOCK, REPO
+from install_windows import LOCK, REPO, shortcuts
 
 
 def read(path):
@@ -25,7 +25,7 @@ def write(path, data):
 def catalog_files(root, pending, release, lock, paths, links=None):
     catalog = read(root / 'catalog.json')
     public = tool_list.directory()
-    tools = {item['id']: item for item in public['tools']}
+    tools = {item['id']: item for item in tool_list.all_entries(public)}
     packages = {item['slug']: item for item in lock['packages']}
     previous = {item['slug']: item for item in catalog['selected']}
     if not previous or not previous.keys() <= packages.keys():
@@ -86,7 +86,8 @@ def catalog_files(root, pending, release, lock, paths, links=None):
     stats.update(date=lock['recorded_on'], local_tools_added=len(packages)-deps,
                  dependency_packages=deps, existing_tools_linked=len(installed),
                  download_packages=len(packages), web_links_saved=len(bookmarks),
-                 tools_and_resources=len(tools), skipped_link_records=len(skipped),
+                 tools_and_resources=len(tools), windows_tools=len(public['tools']),
+                 other_resources=len(public['resources']), skipped_link_records=len(skipped),
                  publisher_checksums_matched=sum(
                      x['checksum_status'] == 'matched publisher checksum' for x in packages.values()),
                  disk_bytes_before_reports=sum(p.stat().st_size for p in release.rglob('*') if p.is_file()))
@@ -118,6 +119,7 @@ def catalog_files(root, pending, release, lock, paths, links=None):
     (pending / 'Start Here.html').write_text(tool_list.page(lock, paths, legacy=True), encoding='utf-8')
     note = (f"Candlestick Creator Toolkit | {lock['recorded_on']}\n\n"
             f"Active release: {release}\n"
+            f"{len(public['tools'])} Windows tools and {len(public['resources'])} other resources.\n"
             f"{len(packages)} Windows packages. See packages.json in that release for checksums.\n"
             "Open Start Here.html for the tool list, or Launch for application shortcuts.\n"
             "In PowerShell, use .\\toolkit.ps1 list to see the active commands.\n"
@@ -127,7 +129,7 @@ def catalog_files(root, pending, release, lock, paths, links=None):
 
 
 def merge_links(fresh, links, lock):
-    known = {t['id'] for t in tool_list.directory()['tools'] if t['access'] == 'separate'}
+    known = {t['id'] for t in tool_list.directory()['resources'] if t['access'] == 'separate'}
     protected = {k for r in lock['packages'] for k in r['commands']}
     for key, entry in links.items():
         path = Path(entry['path'])
@@ -142,6 +144,10 @@ def activate(root, release, lock, links=None):
     old = read(root / 'evidence/tool-paths.json')
     fresh = read(release.parent.parent / 'evidence/tool-paths.json')
     fresh.update({k: v for k, v in old.items() if k not in fresh})
+    # Keep direct access to pre-existing installations and their user profiles.
+    for key in ('obs', 'blender', 'rife'):
+        if key in old and key in fresh and not Path(old[key]).is_relative_to(root):
+            fresh.setdefault(key + '-system', old[key])
     merge_links(fresh, links or {}, lock)
     previous, pending = release / 'previous', release / 'pending'
     previous.mkdir()
@@ -160,16 +166,24 @@ def activate(root, release, lock, links=None):
             "    } elseif ($Tool -eq 'tripo' -and $toolPaths[$Tool] -like '*.js') {\n"
             "        & $toolPaths['node'] $toolPaths[$Tool] @ToolArguments\n"
             "    } elseif ($Tool -eq 'ytdlp') {")
+    if 'ALASS_FFMPEG_PATH' not in launcher:
+        launcher = launcher.replace("    if ($Tool -eq 'capframex') {",
+            "    if ($Tool -eq 'alass') {\n"
+            "        $oldFF, $oldProbe = $env:ALASS_FFMPEG_PATH, $env:ALASS_FFPROBE_PATH\n"
+            "        try {\n"
+            "            $env:ALASS_FFMPEG_PATH = $toolPaths['ffmpeg']\n"
+            "            $env:ALASS_FFPROBE_PATH = $toolPaths['ffprobe']\n"
+            "            & $toolPaths[$Tool] @ToolArguments\n"
+            "        } finally {\n"
+            "            $env:ALASS_FFMPEG_PATH, $env:ALASS_FFPROBE_PATH = $oldFF, $oldProbe\n"
+            "        }\n"
+            "    } elseif ($Tool -eq 'capframex') {")
     if 'ConvertFrom-Json -AsHashtable' in launcher:
         launcher = launcher.replace('$toolPaths = Get-Content', '$index = Get-Content').replace(
             'ConvertFrom-Json -AsHashtable',
             'ConvertFrom-Json\n$toolPaths = @{}\nforeach ($entry in $index.PSObject.Properties) { $toolPaths[$entry.Name] = $entry.Value }')
     (pending / 'toolkit.ps1').write_text(launcher, encoding='utf-8')
-    powershell = shutil.which('pwsh.exe') or (Path(os.environ['SystemRoot']) /
-                                             'System32/WindowsPowerShell/v1.0/powershell.exe')
-    subprocess.run([powershell, '-NoProfile', '-NonInteractive', '-File',
-                    REPO / 'scripts/windows_shortcuts.ps1', '-Mapping', mapping,
-                    '-Destination', pending / 'Launch'], check=True)
+    shortcuts(mapping, pending / 'Launch')
     files = [f for f in pending.rglob('*') if f.is_file() and f != mapping] + [mapping]
     write(release / 'files-added.json', [f.relative_to(pending).as_posix()
                                        for f in files if not (root / f.relative_to(pending)).exists()])
@@ -218,9 +232,14 @@ def main():
             and active.get('stats', {}).get('date') == lock['recorded_on']
             and all(str(item.get('version', '')) == str(links[item['slug']].get('version', ''))
                     for item in active.get('existing', []) if item['slug'] in links)
+            and all((root / 'Launch' / (r['shortcut']['name'] + '.lnk')).is_file()
+                    for r in lock['packages'] if 'shortcut' in r)
             and (not want_tripo or Path(current.get('tripo', '')).is_file())
             and (not a.models or all((existing.parent / 'models' / m['Name']).is_file()
                                      for m in read(REPO / 'catalog/restoration-downloads.json')))
+            and all((Path(current.get(next(iter(r['commands'])), '')).parent /
+                     'models' / f['filename']).is_file()
+                    for r in lock['packages'] if 'model_bundle' in r for f in r['model_bundle']['files'])
             and all(Path(current.get(key, '')).is_file()
                     for r in lock['packages'] for key in r['commands'])):
         print('This release is already active.')
@@ -228,7 +247,7 @@ def main():
     builds = root / 'releases'
     builds.mkdir(exist_ok=True)
     bundle = Path(tempfile.mkdtemp(prefix='kit-', dir=builds))
-    cmd = [sys.executable, REPO / 'scripts/install_windows.py', '--root', bundle]
+    cmd = [sys.executable, REPO / 'scripts/install_windows.py', '--root', bundle, '--stage']
     if a.cache:
         cmd += ['--cache', a.cache.resolve()]
     if a.offline:

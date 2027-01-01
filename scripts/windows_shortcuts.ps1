@@ -9,8 +9,20 @@ $links = [ordered]@{
     'ScreenToGif'='screentogif'; 'ImageGlass'='imageglass'
     'MKVToolNix'='mkvtoolnix'; 'VLC'='vlc'
 }
+$manifest = Get-Content -LiteralPath (Join-Path $PSScriptRoot '..\catalog\fmhy-package-lock.json') -Raw -Encoding UTF8 | ConvertFrom-Json
+foreach ($record in $manifest.packages) {
+    if ($record.shortcut) {
+        $key = $record.shortcut.command
+        $label = $record.shortcut.name
+        if ($label -ne [System.IO.Path]::GetFileName($label) -or -not $record.commands.PSObject.Properties[$key]) {
+            throw "Invalid shortcut for $key"
+        }
+        $links[$label] = $key
+    }
+}
 $external = [ordered]@{
-    'Blender'='blender'; 'Unreal Editor'='ue'; 'Ableton Live'='ableton'
+    'Blender (system)'='blender-system'; 'OBS Studio (system)'='obs-system'
+    'DaVinci Resolve'='resolve'; 'Unreal Editor'='ue'; 'Ableton Live'='ableton'
     'Adobe Premiere Pro'='premiere'; 'Adobe After Effects'='ae'; 'Shure MOTIV Mix'='motiv-mix'
     'Mosh-Pro'='mosh-pro'; 'Antigravity'='antigravity'
 }

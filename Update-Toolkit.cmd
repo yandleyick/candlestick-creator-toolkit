@@ -19,6 +19,10 @@ if exist "%RUNTIME%\native\powershell\pwsh.exe" set "PATH=%RUNTIME%\native\power
 set "PYTHON=python.exe"
 if exist "%RUNTIME%\python\python.exe" set "PYTHON=%RUNTIME%\python\python.exe"
 if exist "%KIT%scripts\update_fmhy.py" if exist "%KIT%.venv\Scripts\python.exe" set "PYTHON=%KIT%.venv\Scripts\python.exe"
+if exist "%KIT%scripts\update_fmhy.py" if exist "%KIT%python\python.exe" (
+    set "PYTHON=%KIT%python\python.exe"
+    set "OFFLINE=--offline"
+)
 "%PYTHON%" -I -c "import sys; sys.exit(sys.version_info < (3,11))" 2>> "%LOG%"
 if errorlevel 1 (
     echo Python 3.11 or newer is required. See docs\SETUP.md.
@@ -30,8 +34,8 @@ rem A browser can save the CMD alone. Only accept the exact verified release
 rem helpers and manifests when discovering a local copy outside this folder.
 echo Locating the verified offline installer on D: ...
 set "KIT="
-set "FILES=scripts/update_fmhy.py scripts/install_windows.py scripts/toolkit_runtime.py scripts/windows_shortcuts.ps1 catalog/fmhy-package-lock.json catalog/restoration-downloads.json scripts/tool_list.py catalog/tools.json optional/tripo/package.json optional/tripo/package-lock.json"
-set "DIGEST=1eafef7a0121968e73d0421d45176f20bb570235ea9bec7cfe5e88779d4a58cc"
+set "FILES=scripts/update_fmhy.py scripts/install_windows.py scripts/toolkit_runtime.py scripts/windows_shortcuts.py catalog/fmhy-package-lock.json catalog/restoration-downloads.json scripts/tool_list.py catalog/tools.json optional/tripo/package.json optional/tripo/package-lock.json"
+set "DIGEST=451953669a6cc0fa5e02c5cbed3863a77a2add9f5d885ae72f18837226d891c6"
 for /d %%D in ("D:\CODEX\????-??-??") do (
     for /d %%W in ("%%~fD\*") do (
         if not defined KIT if exist "%%~fW\TOOLKIT\downloads\windows\ffmpeg-9.1-full_build.7z" (

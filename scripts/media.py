@@ -128,6 +128,9 @@ def transcribe(a):
     from faster_whisper import WhisperModel
     if Path(a.out).exists():
         raise ValueError('Output already exists')
+    local = Path(__file__).resolve().parents[1] / 'models' / 'faster-whisper-small'
+    if a.model == 'small' and (local / 'model.bin').is_file():
+        a.model = str(local)
     model = WhisperModel(a.model, device=a.device, compute_type=a.compute_type)
     segments, info = model.transcribe(str(a.input), language=a.language,
         word_timestamps=True, vad_filter=a.vad, condition_on_previous_text=False, beam_size=5)

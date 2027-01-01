@@ -1,0 +1,38 @@
+candlestick Creator Toolkit   /   Windows x64   /   January 1, 2027
+
+FULL OFFLINE ZIP
+
+1. Extract the TOOLKIT folder to a short path such as D:\TOOLKIT. Keep
+   about 35 GB free for the ZIP, the extracted kit and the installed apps.
+2. Open Install Offline.cmd. Leave the window open while it checks every
+   package and tests a short video. Setup uses the included Python runtime.
+3. Open apps\Start Here.html to search the list. Choose Windows tools for
+   the 150 installed programs. Open apps\Launch for app shortcuts.
+4. To run a command, open PowerShell in TOOLKIT and try
+
+   .\python\python.exe scripts\toolkit_runtime.py list
+   .\python\python.exe scripts\toolkit_runtime.py ffmpeg -version
+   .\python\python.exe scripts\media.py transcribe clip.mp4 --out words.json
+
+The last example needs your own clip. The Small speech model is included.
+Keep TOOLKIT in place after setup. Rerun setup if you move the folder.
+
+EXISTING FMHY TOOLKIT
+
+Use Update-Toolkit.cmd to refresh an existing D:\Tools\FMHy_Toolkit.
+It backs up the launcher under the new release's previous folder.
+
+GITHUB INSTALLER ZIP
+
+The small GitHub ZIP contains the source and installer. In the extracted
+folder, run python scripts\install_windows.py for an online setup or
+python scripts\build_offline.py to make a full ZIP on a connected PC.
+See docs\SETUP.md for requirements and other options.
+
+WHAT NEEDS A CONNECTION
+
+The full ZIP installs all 150 Windows tools from disk. Cloud generation,
+web links, online downloads and live streaming still use a network.
+Vulkan tools require a compatible GPU and driver. Some desktop tools
+need Microsoft Visual C++ runtime components. See docs\RELEASE.md
+for versions, package sources and the extra resources.

@@ -25,7 +25,7 @@ class ToolkitTests(unittest.TestCase):
         files = re.search(r'set "FILES=([^"]+)"', launcher)[1].split()
         self.assertEqual(set(files), {
             'scripts/update_fmhy.py', 'scripts/install_windows.py',
-            'scripts/toolkit_runtime.py', 'scripts/windows_shortcuts.ps1',
+            'scripts/toolkit_runtime.py', 'scripts/windows_shortcuts.py',
             'catalog/fmhy-package-lock.json', 'catalog/restoration-downloads.json',
             'scripts/tool_list.py', 'catalog/tools.json',
             'optional/tripo/package.json', 'optional/tripo/package-lock.json',
@@ -40,18 +40,21 @@ class ToolkitTests(unittest.TestCase):
 
     def test_package_records(self):
         lock = json.loads(install_windows.LOCK.read_text())
-        tools = json.loads((ROOT / 'catalog/tools.json').read_text(encoding='utf-8'))['tools']
+        tools = tool_list.all_entries(tool_list.directory())
         versions = {t['id']: t.get('version') for t in tools}
-        self.assertEqual(len(lock['packages']), 40)
-        self.assertEqual(len({r['slug'] for r in lock['packages']}), 40)
+        self.assertEqual(len(lock['packages']), 150)
+        self.assertEqual(len({r['slug'] for r in lock['packages']}), 150)
         self.assertEqual(len(versions), len(tools))
-        self.assertEqual(len({r['filename'] for r in lock['packages']}), 40)
+        self.assertEqual(len({r['filename'] for r in lock['packages']}), 150)
         self.assertEqual(versions['dotnet-core'], versions['dotnet-desktop'])
         commands = set()
         for item in lock['packages']:
             self.assertEqual(versions[item['slug']], item['version'])
             self.assertTrue(item['url'].startswith('https://'))
-            self.assertNotIn('?', item['url'])
+            if item['slug'] == 'gmic-cli':
+                self.assertEqual(item['url'], 'https://gmic.eu/get_file.php?file=windows/' + item['filename'])
+            else:
+                self.assertNotIn('?', item['url'])
             self.assertEqual(Path(item['filename']).name, item['filename'])
             self.assertRegex(item['sha256'], r'^[a-f0-9]{64}$')
             if item.get('expected_sha256'):
@@ -72,22 +75,86 @@ class ToolkitTests(unittest.TestCase):
         data = tool_list.directory()
         lock = update_fmhy.read(install_windows.LOCK)
         names = {t['name'] for t in data['tools']}
-        self.assertEqual(len(names), 120)
-        self.assertEqual({t['id'] for t in data['tools'] if t['access'] == 'package'},
+        self.assertEqual(len(names), 150)
+        self.assertEqual({t['id'] for t in tool_list.all_entries(data) if t['access'] == 'package'},
                          {p['slug'] for p in lock['packages']})
         html = tool_list.page(lock, {'ffmpeg': r'C:\one&two\<unsafe>.exe'})
         self.assertIn('one&amp;two', html)
         self.assertNotIn('<unsafe>', html)
         self.assertNotIn('<img', html)
-        self.assertEqual(html.count('<li>'), len(names) + len(data['original_workflows']) +
+        self.assertEqual(html.count('<li>'), len(tool_list.all_entries(data)) + len(data['original_workflows']) +
                          len(data['related_projects']))
         dep = update_fmhy.read(ROOT / 'optional/tripo/package-lock.json')['packages']
-        version = next(t['version'] for t in data['tools'] if t['id'] == 'tripo')
+        version = next(t['version'] for t in data['resources'] if t['id'] == 'tripo')
         self.assertEqual(version, dep['node_modules/tripo-cli']['version'])
         for k, entry in dep.items():
             if k:
                 self.assertTrue(entry['resolved'].startswith('https://registry.npmjs.org/'))
                 self.assertTrue(entry['integrity'].startswith('sha512-'))
+
+    def test_150_distinct_windows_programs(self):
+        data = tool_list.directory()
+        packages = {r['slug']: r for r in update_fmhy.read(install_windows.LOCK)['packages']}
+        self.assertEqual(len(data['dependencies']), 2)
+        self.assertEqual(len(data['resources']), 74)
+        self.assertEqual(len(data['tools']), 150)
+        self.assertEqual({t['id'] for t in data['tools'] if t['access'] == 'included'}, {'ffprobe', 'ffplay'})
+        commands = set()
+        shortcuts = set()
+        for t in data['tools']:
+            self.assertIn(t['access'], ('package', 'included'))
+            if t['access'] == 'included':
+                key = t['id']
+                self.assertIn(key, packages['ffmpeg']['commands'])
+            else:
+                record = packages[t['id']]
+                key = next(iter(record['commands']))
+                self.assertTrue(record['commands'][key].endswith('.exe'))
+                if 'shortcut' in record:
+                    label = record['shortcut']['name'].casefold()
+                    self.assertNotIn(label, shortcuts)
+                    shortcuts.add(label)
+                    self.assertIn(record['shortcut']['command'], record['commands'])
+            self.assertNotIn(key, commands)
+            commands.add(key)
+        self.assertEqual(len(commands), 150)
+
+    def test_vulkan_weights_cache(self):
+        with tempfile.TemporaryDirectory() as d:
+            cache = Path(d)
+            model = cache / 'ncnn' / 'model.bin'
+            item = dict(filename=model.name, size_bytes=3, sha256=hashlib.sha256(b'abc').hexdigest())
+            with self.assertRaises(FileNotFoundError):
+                install_windows.vulkan_files({'files': [item]}, cache, True)
+            model.write_bytes(b'abc')
+            self.assertEqual(install_windows.vulkan_files({'files': [item]}, cache, True), [model])
+            model.write_bytes(b'bad')
+            with self.assertRaisesRegex(ValueError, 'sha256 mismatch'):
+                install_windows.vulkan_files({'files': [item]}, cache, True)
+
+    def test_offline_runtime(self):
+        lock = update_fmhy.read(ROOT / 'catalog/offline-runtime.json')
+        pins = {row['name'].lower(): row['version'] for row in lock['wheels']}
+        self.assertEqual(len(pins), 26)
+        self.assertEqual(pins['av'], '18.1.1')
+        self.assertIn('numpy==' + pins['numpy'], (ROOT / 'requirements.txt').read_text())
+        self.assertEqual({m['filename'] for m in lock['speech']},
+                         {'model.bin','config.json','vocabulary.txt','tokenizer.json','README.md'})
+        for item in [lock['python'], *lock['wheels'], *lock['speech']]:
+            self.assertTrue(item['url'].startswith('https://'))
+            self.assertEqual(Path(item['filename']).name, item['filename'])
+            self.assertRegex(item['sha256'], r'^[a-f0-9]{64}$')
+
+    def test_tar_paths_cannot_escape(self):
+        import tarfile
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            path = root / 'example.tar.gz'
+            with tarfile.open(path, 'w:gz') as tar:
+                tar.addfile(tarfile.TarInfo('../outside'))
+            with self.assertRaisesRegex(ValueError, 'Invalid archive path'):
+                install_windows.unpack({'slug': 'example'}, path, root / 'files', {})
+            self.assertFalse((root / 'outside').exists())
 
     def test_catalog_migrates_and_keeps_custom_data(self):
         with tempfile.TemporaryDirectory() as d:
@@ -104,8 +171,8 @@ class ToolkitTests(unittest.TestCase):
             paths = {k: str(root / v) for p in lock['packages'] for k,v in p['commands'].items()}
             update_fmhy.catalog_files(root, pending, root, lock, paths)
             result = update_fmhy.read(pending / 'catalog.json')
-            self.assertEqual(result['stats']['download_packages'], 40)
-            self.assertEqual(len(result['selected']), 40)
+            self.assertEqual(result['stats']['download_packages'], 150)
+            self.assertEqual(len(result['selected']), 150)
             self.assertIn('previous-tool', {t['slug'] for t in result['existing']})
             self.assertIn('Custom link', {t['name'] for t in result['bookmarks']})
             self.assertEqual(result['named_skips'], [])

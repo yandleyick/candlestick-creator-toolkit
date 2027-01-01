@@ -75,6 +75,10 @@ def main():
     if name == 'capframex':
         cmd = [paths['dotnet'], Path(paths[name]).with_suffix('.dll')]
         env['DOTNET_ROOT'] = env['DOTNET_ROOT_X64'] = str(Path(paths['dotnet']).parent)
+    if name in ('ab-av1', 'alass', 'r128gain'):
+        env['PATH'] = str(Path(paths['ffmpeg']).parent) + os.pathsep + env.get('PATH', '')
+    if name == 'alass':
+        env.update(ALASS_FFMPEG_PATH=paths['ffmpeg'], ALASS_FFPROBE_PATH=paths['ffprobe'])
     if name == 'ytdlp':
         cmd += ['--ffmpeg-location', str(Path(paths['ffmpeg']).parent), '--js-runtimes', 'deno:' + paths['deno']]
     if name in ('ffmpeg', 'ffprobe', 'ytdlp'):
