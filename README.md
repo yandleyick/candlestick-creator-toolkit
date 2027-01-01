@@ -1,12 +1,22 @@
 # candlestick Creator Toolkit
 
-[Browse the list](https://yandleyick.com/creator-toolkit/) · [Windows setup](docs/SETUP.md) · [Release notes](docs/RELEASE.md) · [Download the installer ZIP](https://github.com/yandleyick/candlestick-creator-toolkit/archive/refs/heads/main.zip)
+**[Search the index](https://yandleyick.com/creator-toolkit/#search)** · [Windows setup](docs/SETUP.md) · [Release notes](docs/RELEASE.md) · [Download the installer ZIP](https://github.com/yandleyick/candlestick-creator-toolkit/archive/refs/heads/main.zip)
 
 I’m [Julian McLendon (candlestick)](https://yandleyick.com/portfolio/). These are the tools and references I use for montages, audio, restoration and software projects, along with new finds from [FMHY](https://fmhy.net/). I wrote the installer and the workflows at [^jUjU software](https://github.com/yandleyick/jUjU-software). Each third-party tool belongs to its authors.
 
 **January 1, 2027** · [150 Windows tools](#windows-tools) · [74 other resources](#other-resources) · [7 original workflows](#made-by-candlestick-yandleyick)
 
 [Build an offline ZIP](docs/SETUP.md#build-an-offline-zip) · [Browse versions and checksums](catalog/fmhy-package-lock.json)
+
+## Find a tool
+
+Search by name, task, version or command. Try [screen recording](https://yandleyick.com/creator-toolkit/#search?q=screen+recorder), [slow motion](https://yandleyick.com/creator-toolkit/#search?q=slow+motion) or [background removal](https://yandleyick.com/creator-toolkit/#search?q=remove+background). Choose **Windows tools** to see only the 150 included programs. **Copy search link** shares the text and both filters.
+
+For offline search, extract either ZIP and open `index.html` in a browser. Press `/` or `Ctrl+K` to focus search and `Esc` to reset. After setup, `apps\Start Here.html` also shows local paths. You can search from PowerShell before installing the tools.
+
+```powershell
+python scripts/tool_list.py --windows "screen recorder"
+```
 
 ## Start with one clip
 

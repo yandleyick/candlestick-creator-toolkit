@@ -2,6 +2,12 @@
 
 [Download the ZIP](https://github.com/yandleyick/candlestick-creator-toolkit/archive/refs/heads/main.zip) and extract it to a short path on 64-bit Windows. Open PowerShell in the extracted folder. Use Python 3.12 for the full set of workflows. Python 3.11 also works with the installer.
 
+## Search the directory
+
+Open `index.html` directly from the extracted folder. No server or installation is required. Search by task, program, command or version. Press `/` or `Ctrl+K` to start a search. Select a category and **Windows tools** to narrow it to programs in the ZIP. Press `Esc` while searching to reset. The [online index](https://yandleyick.com/creator-toolkit/#search) also has a **Copy search link** button.
+
+To search from PowerShell in the extracted source folder, use `python scripts/tool_list.py --windows "screen recorder"`. In the full offline folder, use `.\python\python.exe scripts\tool_list.py "slow motion"`. Omit `--windows` to include other resources. The installed directory adds local paths when you expand a version.
+
 ## First installation
 
 ```powershell

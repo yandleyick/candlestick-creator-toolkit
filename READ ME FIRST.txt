@@ -1,5 +1,11 @@
 candlestick Creator Toolkit   /   Windows x64   /   January 1, 2027
 
+SEARCH BEFORE INSTALLING
+
+Open index.html from the extracted folder. Try screen recorder, slow motion,
+subtitles or webpmux. Choose Windows tools to limit results to the included
+programs. Press / or Ctrl+K to search and Esc to clear. No server is needed.
+
 FULL OFFLINE ZIP
 
 1. Extract the TOOLKIT folder to a short path such as D:\TOOLKIT. Keep
@@ -10,6 +16,7 @@ FULL OFFLINE ZIP
    the 150 installed programs. Open apps\Launch for app shortcuts.
 4. To run a command, open PowerShell in TOOLKIT and try
 
+   .\python\python.exe scripts\tool_list.py --windows "screen recorder"
    .\python\python.exe scripts\toolkit_runtime.py list
    .\python\python.exe scripts\toolkit_runtime.py ffmpeg -version
    .\python\python.exe scripts\media.py transcribe clip.mp4 --out words.json

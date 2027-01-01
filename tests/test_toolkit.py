@@ -119,6 +119,30 @@ class ToolkitTests(unittest.TestCase):
             commands.add(key)
         self.assertEqual(len(commands), 150)
 
+    def test_standalone_index(self):
+        page = tool_list.page(update_fmhy.read(install_windows.LOCK), {})
+        self.assertEqual((ROOT / 'index.html').read_text(encoding='utf-8'), page)
+        self.assertNotIn('fetch(', page)
+        self.assertNotIn('innerHTML', page)
+        self.assertNotIn('<script src=', page)
+        self.assertIn('aria-controls="results"', page)
+        self.assertIn('data-terms="obs ', page)
+        self.assertTrue(all(t.get('keywords') for t in tool_list.directory()['tools']))
+
+    def test_search(self):
+        examples = {
+            'screen recorder': 'obs', 'ObS64.EXE': 'obs', 'slow motion': 'rife',
+            'real esrgan': 'realesrgan-ncnn-vulkan', 'webpmux': 'libwebp',
+            'speech to text': 'faster-whisper', 'noise reduction': 'audacity',
+            'remove background': 'rembg', '2.43.4': 'screentogif', 'G.MIC': 'gmic-cli',
+        }
+        for phrase, expected in examples.items():
+            with self.subTest(phrase=phrase):
+                self.assertIn(expected, {x.get('id') for x in tool_list.search(phrase)})
+        self.assertEqual(len(list(tool_list.search('', windows=True))), 150)
+        self.assertFalse(list(tool_list.search('noSuchToolAbc99')))
+        self.assertFalse(any(t.get('id') == 'rembg' for t in tool_list.search('remove background', windows=True)))
+
     def test_vulkan_weights_cache(self):
         with tempfile.TemporaryDirectory() as d:
             cache = Path(d)

@@ -9,7 +9,8 @@
       "purpose": "Search for an encode quality setting that meets a target VMAF score.",
       "url": "https://github.com/alexheretic/ab-av1",
       "access": "package",
-      "version": "0.12.0"
+      "version": "0.12.0",
+      "keywords": "encode video compression quality testing batch av1 crf size bitrate"
     },
     {
       "id": "aegisub",
@@ -18,7 +19,8 @@
       "purpose": "Time dialogue against a waveform and style ASS subtitles.",
       "url": "https://github.com/TypesettingTools/Aegisub",
       "access": "package",
-      "version": "3.5.1"
+      "version": "3.5.1",
+      "keywords": "captions subtitles subtitle editor timing sync dialogue karaoke srt ass typesetting"
     },
     {
       "id": "alass",
@@ -27,7 +29,8 @@
       "purpose": "Realign a subtitle track with the audio or another subtitle file.",
       "url": "https://github.com/kaegi/alass",
       "access": "package",
-      "version": "2.0.0"
+      "version": "2.0.0",
+      "keywords": "captions subtitle sync resync realign timing fix delay offset srt"
     },
     {
       "id": "ccextractor",
@@ -36,7 +39,8 @@
       "purpose": "Recover closed captions embedded in a video stream.",
       "url": "https://github.com/CCExtractor/ccextractor",
       "access": "package",
-      "version": "0.96.6"
+      "version": "0.96.6",
+      "keywords": "subtitles closed captions extract cc broadcast srt"
     },
     {
       "id": "ffmpeg",
@@ -46,7 +50,8 @@
       "url": "https://www.gyan.dev/ffmpeg/builds/",
       "discovery_source": "https://fmhy.net/video-tools",
       "version": "9.1",
-      "access": "package"
+      "access": "package",
+      "keywords": "video editor editing cut clip clips trim split merge join crop convert converter encode transcode audio extract mux remux resize compress compression record screen capture slow motion speed timelapse stabilize silence loudness normalize contact sheet gif thumbnails watermark overlay filters mp4 mkv webm mov avi mp3 wav aac opus flac png h264 hevc h265 av1 nvenc 4k fps"
     },
     {
       "id": "ffmpegthumbnailer",
@@ -55,7 +60,8 @@
       "purpose": "Create a preview still at a chosen point in a video.",
       "url": "https://github.com/dirkvdb/ffmpegthumbnailer",
       "access": "package",
-      "version": "2.4.3"
+      "version": "2.4.3",
+      "keywords": "thumbnail thumbnails video preview stills grab frame screenshot contact"
     },
     {
       "id": "ffplay",
@@ -65,7 +71,8 @@
       "url": "https://ffmpeg.org/ffplay.html",
       "version": "9.1",
       "access": "included",
-      "package": "ffmpeg"
+      "package": "ffmpeg",
+      "keywords": "ffmpeg playback video audio player preview streaming"
     },
     {
       "id": "gridplayer",
@@ -74,7 +81,8 @@
       "purpose": "Loop several camera angles in a synchronized grid.",
       "url": "https://github.com/vzhd1701/gridplayer",
       "access": "package",
-      "version": "0.7.0"
+      "version": "0.7.0",
+      "keywords": "multiple synchronized videos compare multi angle player side by playback mosaic split screen"
     },
     {
       "id": "gyroflow",
@@ -84,7 +92,8 @@
       "url": "https://gyroflow.xyz/",
       "access": "package",
       "version": "1.7.1",
-      "discovery_source": "https://fmhy.net/video-tools"
+      "discovery_source": "https://fmhy.net/video-tools",
+      "keywords": "stabilize stabilise stabilization stabilisation footage shaky video action camera gopro motion correction lens distortion"
     },
     {
       "id": "handbrake",
@@ -94,7 +103,8 @@
       "url": "https://handbrake.fr/",
       "discovery_source": "https://fmhy.net/video-tools",
       "version": "1.12.0",
-      "access": "package"
+      "access": "package",
+      "keywords": "video convert converter compress compression transcode encode batch bitrate smaller file mp4 mkv av1 h264 h265 hevc nvenc"
     },
     {
       "id": "losslesscut",
@@ -104,7 +114,8 @@
       "url": "https://github.com/mifi/lossless-cut",
       "discovery_source": "https://fmhy.net/video-tools",
       "version": "v3.70.2",
-      "access": "package"
+      "access": "package",
+      "keywords": "video editing editor split trim cut clips merge lossless extract footage no reencode remux"
     },
     {
       "id": "mediainfo",
@@ -114,7 +125,8 @@
       "url": "https://mediaarea.net/en/MediaInfo",
       "discovery_source": "https://fmhy.net/file-tools",
       "version": "26.12",
-      "access": "package"
+      "access": "package",
+      "keywords": "media metadata file info video resolution bitrate codec details fps frame rate format audio channels"
     },
     {
       "id": "mkvtoolnix",
@@ -124,7 +136,8 @@
       "url": "https://mkvtoolnix.download/",
       "discovery_source": "https://fmhy.net/video-tools",
       "version": "104.0",
-      "access": "package"
+      "access": "package",
+      "keywords": "mkv mkvtoolnix gui merge split join remux mux tracks subtitles audio chapters matroska"
     },
     {
       "id": "mtn",
@@ -133,7 +146,8 @@
       "purpose": "Build a grid of timestamped frames for a folder of clips.",
       "url": "https://gitlab.com/movie_thumbnailer/mtn/-/wikis/home",
       "access": "package",
-      "version": "3.5.0-1"
+      "version": "3.5.0-1",
+      "keywords": "thumbnails preview sheet contact movie grid frames"
     },
     {
       "id": "mpc-hc-fork",
@@ -143,7 +157,8 @@
       "url": "https://github.com/clsid2/mpc-hc",
       "access": "package",
       "version": "2.8.7",
-      "discovery_source": "https://fmhy.net/video-tools"
+      "discovery_source": "https://fmhy.net/video-tools",
+      "keywords": "media player classic home cinema video playback movies mkv"
     },
     {
       "id": "mpv",
@@ -153,7 +168,8 @@
       "url": "https://mpv.io/",
       "access": "package",
       "version": "0.42.0",
-      "discovery_source": "https://fmhy.net/video-tools"
+      "discovery_source": "https://fmhy.net/video-tools",
+      "keywords": "media player video playback movies subtitles streaming"
     },
     {
       "id": "ntsc-rs",
@@ -162,7 +178,8 @@
       "purpose": "Simulate analog tape noise, color bleed and scan lines.",
       "url": "https://github.com/valadaptive/ntsc-rs",
       "access": "package",
-      "version": "0.9.7"
+      "version": "0.9.7",
+      "keywords": "analog analogue vhs crt glitch retro old tv tape effect video filter fx"
     },
     {
       "id": "obs",
@@ -172,7 +189,8 @@
       "url": "https://obsproject.com/",
       "access": "package",
       "version": "33.1.0",
-      "discovery_source": "https://fmhy.net/video-tools"
+      "discovery_source": "https://fmhy.net/video-tools",
+      "keywords": "open broadcaster software obs studio record recording screen recorder capture gameplay game microphone camera webcam replay buffer live stream streaming twitch youtube"
     },
     {
       "id": "shotcut",
@@ -182,7 +200,8 @@
       "url": "https://shotcut.org/",
       "access": "package",
       "version": "26.11.15",
-      "discovery_source": "https://fmhy.net/video-tools"
+      "discovery_source": "https://fmhy.net/video-tools",
+      "keywords": "video editor editing edit clips timeline cut trim montage transitions effects filters subtitles color grading"
     },
     {
       "id": "subtitleedit",
@@ -191,7 +210,8 @@
       "purpose": "Create, align and repair subtitles.",
       "url": "https://github.com/SubtitleEdit/subtitleedit",
       "version": "v5.5.0",
-      "access": "package"
+      "access": "package",
+      "keywords": "subtitle editor subtitles captions sub rip srt vtt speech transcription translate voice audio to text synchronization ocr"
     },
     {
       "id": "vidcompare",
@@ -201,7 +221,8 @@
       "url": "https://github.com/pixop/video-compare",
       "discovery_source": "https://fmhy.net/video-tools",
       "version": "20261224",
-      "access": "package"
+      "access": "package",
+      "keywords": "video comparison before after split screen side by frame quality restoration"
     },
     {
       "id": "vlc",
@@ -210,7 +231,8 @@
       "purpose": "Play local video and check alternate audio and subtitle tracks.",
       "url": "https://www.videolan.org/vlc/",
       "version": "3.0.24",
-      "access": "package"
+      "access": "package",
+      "keywords": "videolan music video media player playback movies preview streams subtitles"
     },
     {
       "id": "vmaf",
@@ -219,7 +241,8 @@
       "purpose": "Compare a decoded encode with its reference frames.",
       "url": "https://github.com/Netflix/vmaf",
       "access": "package",
-      "version": "3.2.1"
+      "version": "3.2.1",
+      "keywords": "perceptual video quality compare scoring compression netflix"
     },
     {
       "id": "x264",
@@ -228,7 +251,8 @@
       "purpose": "Encode raw or Y4M footage with detailed H.264 rate controls.",
       "url": "https://www.videolan.org/developers/x264.html",
       "access": "package",
-      "version": "3222"
+      "version": "3222",
+      "keywords": "encode encoder h264 avc video compression codec"
     },
     {
       "id": "ytdlp",
@@ -238,7 +262,8 @@
       "url": "https://github.com/yt-dlp/yt-dlp",
       "discovery_source": "https://fmhy.net/video-tools",
       "version": "2026.12.12",
-      "access": "package"
+      "access": "package",
+      "keywords": "yt-dlp video audio media download downloader archive subtitles playlist"
     },
     {
       "id": "agg",
@@ -247,7 +272,8 @@
       "purpose": "Turn an asciinema terminal recording into a GIF for a guide.",
       "url": "https://docs.asciinema.org/manual/agg/",
       "access": "package",
-      "version": "1.9.0"
+      "version": "1.9.0",
+      "keywords": "terminal asciinema animated gif convert capture demo"
     },
     {
       "id": "drawpen",
@@ -256,7 +282,8 @@
       "purpose": "Draw over a live desktop during a tutorial or review.",
       "url": "https://github.com/DmytroVasin/DrawPen",
       "access": "package",
-      "version": "0.0.65"
+      "version": "0.0.65",
+      "keywords": "screen draw drawing annotate presentation overlay highlight pen notes"
     },
     {
       "id": "ksnip",
@@ -266,7 +293,8 @@
       "url": "https://github.com/ksnip/ksnip",
       "access": "package",
       "version": "1.10.1",
-      "discovery_source": "https://fmhy.net/image-tools"
+      "discovery_source": "https://fmhy.net/image-tools",
+      "keywords": "screenshot screen capture still snip annotate markup crop"
     },
     {
       "id": "scrcpy",
@@ -275,7 +303,8 @@
       "purpose": "Mirror and record the screen of a connected Android device.",
       "url": "https://github.com/Genymobile/scrcpy",
       "access": "package",
-      "version": "5.2"
+      "version": "5.2",
+      "keywords": "android phone mirror display screen recording recorder usb capture casting"
     },
     {
       "id": "sharex",
@@ -285,7 +314,8 @@
       "url": "https://getsharex.com/",
       "access": "package",
       "version": "22.5.0",
-      "discovery_source": "https://fmhy.net/video-tools"
+      "discovery_source": "https://fmhy.net/video-tools",
+      "keywords": "screenshot screen capture recording recorder snip gif annotate scroll"
     },
     {
       "id": "libresprite",
@@ -294,7 +324,8 @@
       "purpose": "Edit indexed-color sprites, tiles and animated loops.",
       "url": "https://github.com/LibreSprite/LibreSprite",
       "access": "package",
-      "version": "1.3"
+      "version": "1.3",
+      "keywords": "pixel art animation animated sprite sheets sprites drawing retro"
     },
     {
       "id": "pencil2d",
@@ -304,7 +335,8 @@
       "url": "https://www.pencil2d.org",
       "access": "package",
       "version": "0.7.2",
-      "discovery_source": "https://fmhy.net/video-tools"
+      "discovery_source": "https://fmhy.net/video-tools",
+      "keywords": "2d animation drawing hand drawn sketch cartoon frame by"
     },
     {
       "id": "pixelorama",
@@ -314,7 +346,8 @@
       "url": "https://github.com/Orama-Interactive/Pixelorama",
       "access": "package",
       "version": "1.2.5",
-      "discovery_source": "https://fmhy.net/image-tools"
+      "discovery_source": "https://fmhy.net/image-tools",
+      "keywords": "pixel art 2d animation drawing animated sprites sprite sheet game assets"
     },
     {
       "id": "synfig-studio",
@@ -323,7 +356,8 @@
       "purpose": "Animate layered vector artwork with keyframes and bones.",
       "url": "https://www.synfig.org",
       "access": "package",
-      "version": "1.5.5"
+      "version": "1.5.5",
+      "keywords": "2d vector animation keyframe rigging tween cartoon"
     },
     {
       "id": "beeref",
@@ -333,7 +367,8 @@
       "url": "https://beeref.org",
       "access": "package",
       "version": "0.3.3",
-      "discovery_source": "https://fmhy.net/image-tools"
+      "discovery_source": "https://fmhy.net/image-tools",
+      "keywords": "reference board moodboard collage concept art inspiration"
     },
     {
       "id": "caesium-image-compressor",
@@ -343,7 +378,8 @@
       "url": "https://saerasoft.com/caesium",
       "access": "package",
       "version": "2.8.5",
-      "discovery_source": "https://fmhy.net/image-tools"
+      "discovery_source": "https://fmhy.net/image-tools",
+      "keywords": "image compress compression photo optimize jpeg png batch resize reduce size"
     },
     {
       "id": "chafa",
@@ -352,7 +388,8 @@
       "purpose": "Preview artwork in a terminal as colored symbols.",
       "url": "https://hpjansson.org/chafa/",
       "access": "package",
-      "version": "1.18.3"
+      "version": "1.18.3",
+      "keywords": "image terminal ascii art text preview"
     },
     {
       "id": "didder",
@@ -361,7 +398,8 @@
       "purpose": "Dither a still to a limited palette for a retro look.",
       "url": "https://github.com/makew0rld/didder",
       "access": "package",
-      "version": "1.3.0"
+      "version": "1.3.0",
+      "keywords": "image dithering pixel art palette retro quantize"
     },
     {
       "id": "drawpile",
@@ -370,7 +408,8 @@
       "purpose": "Sketch on a layered canvas alone or in a shared session.",
       "url": "https://drawpile.net/",
       "access": "package",
-      "version": "2.3.1"
+      "version": "2.3.1",
+      "keywords": "drawing collaborative shared whiteboard paint sketch multiplayer"
     },
     {
       "id": "exiftool",
@@ -380,7 +419,8 @@
       "url": "https://exiftool.org/",
       "discovery_source": "https://fmhy.net/image-tools",
       "version": "13.72",
-      "access": "package"
+      "access": "package",
+      "keywords": "photo metadata edit remove exif gps timestamp privacy camera tags batch"
     },
     {
       "id": "gifsicle",
@@ -390,7 +430,8 @@
       "url": "https://www.lcdf.org/gifsicle/",
       "access": "package",
       "version": "1.97",
-      "discovery_source": "https://fmhy.net/image-tools"
+      "discovery_source": "https://fmhy.net/image-tools",
+      "keywords": "animated gif optimize compress animation edit crop resize"
     },
     {
       "id": "gifski",
@@ -400,7 +441,8 @@
       "url": "https://gif.ski/",
       "discovery_source": "https://fmhy.net/image-tools",
       "version": "1.34.0",
-      "access": "package"
+      "access": "package",
+      "keywords": "animated gif encode convert frames animation png sequence"
     },
     {
       "id": "gmic-cli",
@@ -409,7 +451,8 @@
       "purpose": "Apply a chain of image filters to a folder of frames.",
       "url": "https://gmic.eu",
       "access": "package",
-      "version": "4.1.1"
+      "version": "4.1.1",
+      "keywords": "gmic g mic image filter effects denoise enhance artistic photo editing"
     },
     {
       "id": "imageglass",
@@ -419,7 +462,8 @@
       "url": "https://imageglass.org/",
       "discovery_source": "https://fmhy.net/image-tools",
       "version": "10.1.0.1221",
-      "access": "package"
+      "access": "package",
+      "keywords": "photo viewer image preview pictures slideshow"
     },
     {
       "id": "imagemagick",
@@ -429,7 +473,8 @@
       "url": "https://github.com/ImageMagick/ImageMagick",
       "discovery_source": "https://fmhy.net/image-tools",
       "version": "7.1.2-39",
-      "access": "package"
+      "access": "package",
+      "keywords": "magick image editor photo editing crop convert batch converter resize compress composite watermark montage strip metadata remove background png jpeg jpg webp gif transparency"
     },
     {
       "id": "inkscape",
@@ -439,7 +484,8 @@
       "url": "https://inkscape.org/",
       "discovery_source": "https://fmhy.net/image-tools",
       "version": "1.4.4",
-      "access": "package"
+      "access": "package",
+      "keywords": "drawing trace scalable vector graphics svg illustration logo design paths illustrator"
     },
     {
       "id": "libjxl",
@@ -448,7 +494,8 @@
       "purpose": "Convert stills to JPEG XL and inspect their color information.",
       "url": "https://github.com/libjxl/libjxl",
       "access": "package",
-      "version": "0.13.0"
+      "version": "0.13.0",
+      "keywords": "jpeg xl jxl image convert compression encode decode lossless"
     },
     {
       "id": "jpegoptim",
@@ -457,7 +504,8 @@
       "purpose": "Reduce JPEG sizes while controlling quality and metadata.",
       "url": "https://github.com/tjko/jpegoptim",
       "access": "package",
-      "version": "1.5.7"
+      "version": "1.5.7",
+      "keywords": "jpg jpeg compression optimize lossless strip metadata shrink photo"
     },
     {
       "id": "kmeans-colors",
@@ -466,7 +514,8 @@
       "purpose": "Extract dominant colors from a still for a matching title palette.",
       "url": "https://github.com/okaneco/kmeans-colors",
       "access": "package",
-      "version": "0.7.1"
+      "version": "0.7.1",
+      "keywords": "palette extract colors colours dominant color swatch image"
     },
     {
       "id": "krita",
@@ -476,7 +525,8 @@
       "url": "https://krita.org/en/download/",
       "discovery_source": "https://fmhy.net/image-tools",
       "version": "5.3.5",
-      "access": "package"
+      "access": "package",
+      "keywords": "digital art drawing paint illustration photo image editor animation concept brush"
     },
     {
       "id": "lazpaint",
@@ -485,7 +535,8 @@
       "purpose": "Paint masks and combine raster and vector layers.",
       "url": "https://lazpaint.github.io/",
       "access": "package",
-      "version": "7.4"
+      "version": "7.4",
+      "keywords": "graphics image photo editor layers editing paint transparency drawing"
     },
     {
       "id": "libavif",
@@ -494,7 +545,8 @@
       "purpose": "Encode AVIF thumbnails and decode them for inspection.",
       "url": "https://github.com/AOMediaCodec/libavif",
       "access": "package",
-      "version": "1.4.2"
+      "version": "1.4.2",
+      "keywords": "avif image photo compression converter encode decode"
     },
     {
       "id": "libvips",
@@ -503,7 +555,8 @@
       "purpose": "Resize very large images with low memory use.",
       "url": "https://www.libvips.org/",
       "access": "package",
-      "version": "8.19.0"
+      "version": "8.19.0",
+      "keywords": "image conversion resize crop thumbnail batch photo large images"
     },
     {
       "id": "lutgen",
@@ -512,7 +565,8 @@
       "purpose": "Create a color lookup table and apply a palette to stills.",
       "url": "https://github.com/ozwaldorf/lutgen-rs",
       "access": "package",
-      "version": "1.1.1"
+      "version": "1.1.1",
+      "keywords": "color colour grading lookup table lut apply generate palette remap"
     },
     {
       "id": "mozjpeg",
@@ -521,7 +575,8 @@
       "purpose": "Make compact JPEG previews and rotate them losslessly.",
       "url": "https://github.com/garyzyg/mozjpeg-windows",
       "access": "package",
-      "version": "4.1.5"
+      "version": "4.1.5",
+      "keywords": "jpg jpeg compress optimization encode image"
     },
     {
       "id": "nomacs",
@@ -531,7 +586,8 @@
       "url": "https://nomacs.org",
       "access": "package",
       "version": "3.22.6",
-      "discovery_source": "https://fmhy.net/image-tools"
+      "discovery_source": "https://fmhy.net/image-tools",
+      "keywords": "picture viewer photo preview images comparison compare"
     },
     {
       "id": "oxipng",
@@ -541,7 +597,8 @@
       "url": "https://github.com/oxipng/oxipng",
       "discovery_source": "https://fmhy.net/image-tools",
       "version": "v10.2.1",
-      "access": "package"
+      "access": "package",
+      "keywords": "png compress optimize shrink lossless optimization metadata"
     },
     {
       "id": "photodemon",
@@ -551,7 +608,8 @@
       "url": "https://photodemon.org",
       "access": "package",
       "version": "2025.12",
-      "discovery_source": "https://fmhy.net/image-tools"
+      "discovery_source": "https://fmhy.net/image-tools",
+      "keywords": "image photo editor editing batch layers retouch paint"
     },
     {
       "id": "pngquant",
@@ -560,7 +618,8 @@
       "purpose": "Quantize PNGs to a small palette while preserving transparency.",
       "url": "https://pngquant.org/",
       "access": "package",
-      "version": "2.17.0"
+      "version": "2.17.0",
+      "keywords": "png reduce colors compression palette transparency shrink optimize"
     },
     {
       "id": "potrace",
@@ -569,7 +628,8 @@
       "purpose": "Trace a high-contrast bitmap into scalable vector outlines.",
       "url": "https://potrace.sourceforge.net/",
       "access": "package",
-      "version": "1.16"
+      "version": "1.16",
+      "keywords": "trace bitmap raster to vector svg outline silhouette logo"
     },
     {
       "id": "resvg",
@@ -578,7 +638,8 @@
       "purpose": "Render SVG titles and icons to PNG at a fixed size.",
       "url": "https://github.com/linebender/resvg",
       "access": "package",
-      "version": "0.51.0"
+      "version": "0.51.0",
+      "keywords": "svg vector graphics render convert rasterize png"
     },
     {
       "id": "screentogif",
@@ -588,7 +649,8 @@
       "url": "https://www.screentogif.com/",
       "discovery_source": "https://fmhy.net/image-tools",
       "version": "2.43.4",
-      "access": "package"
+      "access": "package",
+      "keywords": "screen recorder recording capture animated gif animation webcam editor"
     },
     {
       "id": "tev",
@@ -597,7 +659,8 @@
       "purpose": "Inspect HDR and EXR channels and compare render differences.",
       "url": "https://github.com/Tom94/tev",
       "access": "package",
-      "version": "2.14.0"
+      "version": "2.14.0",
+      "keywords": "hdr exr viewer high dynamic range inspect compare renders image"
     },
     {
       "id": "libwebp",
@@ -606,7 +669,8 @@
       "purpose": "Encode transparent images and assemble animated WebP files.",
       "url": "https://developers.google.com/speed/webp",
       "access": "package",
-      "version": "1.6.0"
+      "version": "1.6.0",
+      "keywords": "webp images encode decode compress convert animation mux gif png"
     },
     {
       "id": "audacity",
@@ -616,7 +680,8 @@
       "url": "https://github.com/audacity/audacity",
       "discovery_source": "https://fmhy.net/audio",
       "version": "Audacity-4.0.2",
-      "access": "package"
+      "access": "package",
+      "keywords": "audio recorder recording mic microphone vocals edit editor music podcast voice remove noise cleanup reduction denoise mix effects normalize trim cut wav mp3"
     },
     {
       "id": "audiowaveform",
@@ -625,7 +690,8 @@
       "purpose": "Export waveform images and peak data for a clip reviewer.",
       "url": "https://codeberg.org/chrisn/audiowaveform",
       "access": "package",
-      "version": "1.11.0"
+      "version": "1.11.0",
+      "keywords": "waveform visualize visualizer sound audio peaks png timeline"
     },
     {
       "id": "chromaprint",
@@ -634,7 +700,8 @@
       "purpose": "Generate audio fingerprints to compare files in a library.",
       "url": "https://acoustid.org/chromaprint",
       "access": "package",
-      "version": "1.6.2"
+      "version": "1.6.2",
+      "keywords": "fingerprint identify song track music audio acoustid"
     },
     {
       "id": "famistudio",
@@ -643,7 +710,8 @@
       "purpose": "Arrange original chiptune parts with NES-style instruments.",
       "url": "https://github.com/BleuBleu/FamiStudio",
       "access": "package",
-      "version": "4.5.5"
+      "version": "4.5.5",
+      "keywords": "chiptune tracker nintendo nes 8 bit music composer sequencer"
     },
     {
       "id": "ft2-clone",
@@ -652,7 +720,8 @@
       "purpose": "Edit samples and sequence XM modules in a classic tracker.",
       "url": "https://16-bits.org/ft2.php",
       "access": "package",
-      "version": "2.33"
+      "version": "2.33",
+      "keywords": "tracker fasttracker 2 ii retro modules xm music samples"
     },
     {
       "id": "fluidsynth",
@@ -661,7 +730,8 @@
       "purpose": "Render MIDI with a SoundFont you supply.",
       "url": "https://www.fluidsynth.org",
       "access": "package",
-      "version": "2.6.4"
+      "version": "2.6.4",
+      "keywords": "synth soundfont sf2 midi render sound instruments"
     },
     {
       "id": "fooyin",
@@ -670,7 +740,8 @@
       "purpose": "Organize local audio and audition alternate mixes in playlists.",
       "url": "https://fooyin.org/",
       "access": "package",
-      "version": "0.16.2"
+      "version": "0.16.2",
+      "keywords": "music audio player library playlists playback"
     },
     {
       "id": "freac",
@@ -680,7 +751,8 @@
       "url": "https://github.com/enzo1982/freac",
       "discovery_source": "https://fmhy.net/audio",
       "version": "v1.1.7",
-      "access": "package"
+      "access": "package",
+      "keywords": "cd ripper rip audio music convert converter batch mp3 flac encode"
     },
     {
       "id": "lame",
@@ -689,7 +761,8 @@
       "purpose": "Encode a WAV as a small MP3 review copy.",
       "url": "https://lame.sourceforge.io/",
       "access": "package",
-      "version": "4.1"
+      "version": "4.1",
+      "keywords": "mp3 encode encoder audio sound compression"
     },
     {
       "id": "midicsv",
@@ -698,7 +771,8 @@
       "purpose": "Inspect timed MIDI events in CSV and convert edits back to MIDI.",
       "url": "https://www.fourmilab.ch/webtools/midicsv",
       "access": "package",
-      "version": "1.1"
+      "version": "1.1",
+      "keywords": "midi convert csv notes events text"
     },
     {
       "id": "milkytracker",
@@ -707,7 +781,8 @@
       "purpose": "Build instrument envelopes and edit MOD and XM patterns.",
       "url": "https://github.com/milkytracker/MilkyTracker",
       "access": "package",
-      "version": "1.05.01"
+      "version": "1.05.01",
+      "keywords": "music tracker chiptune retro samples module mod xm"
     },
     {
       "id": "mpg123",
@@ -716,7 +791,8 @@
       "purpose": "Play or decode MPEG audio from the command line.",
       "url": "https://www.mpg123.org",
       "access": "package",
-      "version": "1.33.7"
+      "version": "1.33.7",
+      "keywords": "mp3 playback music player decoder command line"
     },
     {
       "id": "openmpt",
@@ -725,7 +801,8 @@
       "purpose": "Arrange samples and plug-ins on a tracker grid and render stems.",
       "url": "https://openmpt.org",
       "access": "package",
-      "version": "1.32.13.00"
+      "version": "1.32.13.00",
+      "keywords": "modplug tracker compose music samples module midi"
     },
     {
       "id": "opus-tools",
@@ -734,7 +811,8 @@
       "purpose": "Encode speech as Opus and inspect the resulting stream.",
       "url": "https://www.opus-codec.org/",
       "access": "package",
-      "version": "0.2-opus-1.3"
+      "version": "0.2-opus-1.3",
+      "keywords": "opus ogg audio encoder encode decoder convert voice podcast"
     },
     {
       "id": "r128gain",
@@ -743,7 +821,8 @@
       "purpose": "Measure playback loudness and write ReplayGain tags.",
       "url": "https://github.com/desbma/r128gain",
       "access": "package",
-      "version": "1.0.7"
+      "version": "1.0.7",
+      "keywords": "loudness lufs ebu replaygain normalize normalization volume levels music audio"
     },
     {
       "id": "rubberband",
@@ -752,7 +831,8 @@
       "purpose": "Change tempo and pitch independently on a local audio file.",
       "url": "https://breakfastquay.com/rubberband/",
       "access": "package",
-      "version": "4.0.0"
+      "version": "4.0.0",
+      "keywords": "rubber band pitch shift stretch speed slow down tempo time audio"
     },
     {
       "id": "sox-ng",
@@ -761,7 +841,8 @@
       "purpose": "Trim, fade, resample and inspect audio from a script.",
       "url": "https://codeberg.org/sox_ng/sox_ng",
       "access": "package",
-      "version": "14.9.0.2"
+      "version": "14.9.0.2",
+      "keywords": "sox sound exchange edit editor audio conversion effects processing trim silence resample waveform spectrogram"
     },
     {
       "id": "wavpack",
@@ -770,7 +851,8 @@
       "purpose": "Archive PCM audio losslessly and restore the original samples.",
       "url": "https://www.wavpack.com",
       "access": "package",
-      "version": "5.9.0"
+      "version": "5.9.0",
+      "keywords": "audio lossless compression wav music backup archive"
     },
     {
       "id": "oidn",
@@ -779,7 +861,8 @@
       "purpose": "Remove sampling noise from ray-traced frames.",
       "url": "https://www.openimagedenoise.org/",
       "access": "package",
-      "version": "2.5.1"
+      "version": "2.5.1",
+      "keywords": "intel open image denoise denoising cleanup noise reduction remove render 3d ray tracing"
     },
     {
       "id": "realcugan-ncnn-vulkan",
@@ -788,7 +871,8 @@
       "purpose": "Upscale illustrated frames and reduce compression noise on a Vulkan GPU.",
       "url": "https://github.com/nihui/realcugan-ncnn-vulkan",
       "access": "package",
-      "version": "20220728"
+      "version": "20220728",
+      "keywords": "real cugan anime animation ai gpu upscale upscaling enlarge denoise noise reduction super resolution 2x"
     },
     {
       "id": "realesrgan-ncnn-vulkan",
@@ -797,7 +881,8 @@
       "purpose": "Upscale stills with bundled models on a Vulkan GPU.",
       "url": "https://github.com/xinntao/Real-ESRGAN-ncnn-vulkan",
       "access": "package",
-      "version": "0.2.0"
+      "version": "0.2.0",
+      "keywords": "real esrgan ai gpu upscale upscaling image photo video frames enhance restoration super resolution 2x 4x"
     },
     {
       "id": "rife",
@@ -806,7 +891,8 @@
       "purpose": "Interpolate intermediate frames between two images on a Vulkan GPU.",
       "url": "https://github.com/nihui/rife-ncnn-vulkan",
       "access": "package",
-      "version": "20221029"
+      "version": "20221029",
+      "keywords": "slow motion frame interpolation smoothing fps frames 60fps 120fps 2x ai gpu"
     },
     {
       "id": "waifu2x-ncnn-vulkan",
@@ -815,7 +901,8 @@
       "purpose": "Denoise and enlarge line art, illustrations and photos.",
       "url": "https://github.com/nihui/waifu2x-ncnn-vulkan",
       "access": "package",
-      "version": "20250915"
+      "version": "20250915",
+      "keywords": "anime image upscale upscaling resize denoise reduce remove noise super resolution 2x illustration ai gpu"
     },
     {
       "id": "blender",
@@ -825,7 +912,8 @@
       "url": "https://www.blender.org/",
       "access": "package",
       "version": "5.3.1",
-      "discovery_source": "https://fmhy.net/video-tools"
+      "discovery_source": "https://fmhy.net/video-tools",
+      "keywords": "animation modeling modelling 3d render rendering sculpting motion graphics compositor vfx video editor editing rigging cycles"
     },
     {
       "id": "f3d",
@@ -835,7 +923,8 @@
       "url": "https://f3d.app",
       "access": "package",
       "version": "4.0.1",
-      "discovery_source": "https://fmhy.net/image-tools"
+      "discovery_source": "https://fmhy.net/image-tools",
+      "keywords": "model viewer preview mesh obj gltf glb stl 3d"
     },
     {
       "id": "fspy",
@@ -844,7 +933,8 @@
       "purpose": "Match a 3D camera to the perspective in a photograph.",
       "url": "https://github.com/stuffmatic/fSpy",
       "access": "package",
-      "version": "1.0.3"
+      "version": "1.0.3",
+      "keywords": "camera match perspective focal length photo calibration blender"
     },
     {
       "id": "laigter",
@@ -853,7 +943,8 @@
       "purpose": "Build normal and lighting maps from flat sprite art.",
       "url": "https://github.com/azagaya/laigter",
       "access": "package",
-      "version": "1.14.0"
+      "version": "1.14.0",
+      "keywords": "normal map textures sprite 2d lighting assets"
     },
     {
       "id": "material-maker",
@@ -862,7 +953,8 @@
       "purpose": "Build tileable surface materials with a node graph.",
       "url": "https://github.com/RodZill4/godot-procedural-textures",
       "access": "package",
-      "version": "1.8"
+      "version": "1.8",
+      "keywords": "procedural textures pbr shader maps nodes material game assets"
     },
     {
       "id": "meshlab",
@@ -871,7 +963,8 @@
       "purpose": "Clean scans, simplify dense meshes and check geometry.",
       "url": "https://www.meshlab.net",
       "access": "package",
-      "version": "2025.07"
+      "version": "2025.07",
+      "keywords": "mesh edit editor repair inspect cleanup scan point cloud models stl obj"
     },
     {
       "id": "openscad",
@@ -880,7 +973,8 @@
       "purpose": "Describe precise 3D parts in a script and export a mesh.",
       "url": "https://www.openscad.org/",
       "access": "package",
-      "version": "2021.01"
+      "version": "2021.01",
+      "keywords": "cad 3d printing modeling design parametric stl solid"
     },
     {
       "id": "solvespace",
@@ -889,7 +983,8 @@
       "purpose": "Constrain a sketch and extrude it into a model.",
       "url": "https://github.com/solvespace/solvespace",
       "access": "package",
-      "version": "3.3"
+      "version": "3.3",
+      "keywords": "cad mechanical 3d design constraints sketches parametric assembly"
     },
     {
       "id": "capframex",
@@ -899,7 +994,8 @@
       "url": "https://www.capframex.com/download",
       "discovery_source": "https://fmhy.net/gaming-tools",
       "version": "v1.9.3",
-      "access": "package"
+      "access": "package",
+      "keywords": "game benchmark frametime fps frame rate stutter performance monitor capture graph"
     },
     {
       "id": "godot",
@@ -908,7 +1004,8 @@
       "purpose": "Prototype interactive scenes and test 2D or 3D game assets.",
       "url": "https://godotengine.org/",
       "access": "package",
-      "version": "4.8"
+      "version": "4.8",
+      "keywords": "game engine development level design 2d 3d gdscript editor games"
     },
     {
       "id": "ludusavi",
@@ -917,7 +1014,8 @@
       "purpose": "Back up game saves before testing a new build.",
       "url": "https://github.com/mtkennerly/ludusavi",
       "access": "package",
-      "version": "0.32.2"
+      "version": "0.32.2",
+      "keywords": "game saves backup restore sync"
     },
     {
       "id": "presentmon",
@@ -926,7 +1024,8 @@
       "purpose": "Measure game frame times.",
       "url": "https://github.com/GameTechDev/PresentMon",
       "version": "v2.6.1",
-      "access": "package"
+      "access": "package",
+      "keywords": "intel fps overlay frame rate benchmark latency stutter game performance monitor capture"
     },
     {
       "id": "duckdb",
@@ -935,7 +1034,8 @@
       "purpose": "Query large CSV and Parquet files directly with SQL.",
       "url": "https://duckdb.org",
       "access": "package",
-      "version": "2.0.1"
+      "version": "2.0.1",
+      "keywords": "data analysis sql database query csv parquet analytics"
     },
     {
       "id": "ffprobe",
@@ -945,7 +1045,8 @@
       "url": "https://ffmpeg.org/ffprobe.html",
       "version": "9.1",
       "access": "included",
-      "package": "ffmpeg"
+      "package": "ffmpeg",
+      "keywords": "ffmpeg file info metadata codec bitrate resolution frame rate fps duration audio video inspect"
     },
     {
       "id": "gource",
@@ -954,7 +1055,8 @@
       "purpose": "Visualize how files in a Git project changed over time.",
       "url": "https://gource.io/",
       "access": "package",
-      "version": "0.53"
+      "version": "0.53",
+      "keywords": "git history animation visualize source code timeline"
     },
     {
       "id": "miller",
@@ -963,7 +1065,8 @@
       "purpose": "Filter and group CSV or JSON records in a pipeline.",
       "url": "https://miller.readthedocs.io",
       "access": "package",
-      "version": "6.25.0"
+      "version": "6.25.0",
+      "keywords": "mlr csv tsv json sort filter data table spreadsheet"
     },
     {
       "id": "sqlite",
@@ -972,7 +1075,8 @@
       "purpose": "Build a portable clip database and compare versions of it.",
       "url": "https://www.sqlite.org/",
       "access": "package",
-      "version": "3.55.0"
+      "version": "3.55.0",
+      "keywords": "database sql queries command line db"
     },
     {
       "id": "xan",
@@ -981,7 +1085,8 @@
       "purpose": "Explore a CSV of clip times and chart distributions in the terminal.",
       "url": "https://github.com/medialab/xan",
       "access": "package",
-      "version": "0.61.0"
+      "version": "0.61.0",
+      "keywords": "csv spreadsheet tabular data filter analysis tables"
     },
     {
       "id": "d2",
@@ -990,7 +1095,8 @@
       "purpose": "Turn a text outline into an editable architecture diagram.",
       "url": "https://d2lang.com",
       "access": "package",
-      "version": "0.12.2"
+      "version": "0.12.2",
+      "keywords": "diagram flowchart chart graph architecture documentation"
     },
     {
       "id": "hugo",
@@ -999,7 +1105,8 @@
       "purpose": "Preview and build a static portfolio or project site.",
       "url": "https://gohugo.io",
       "access": "package",
-      "version": "0.174.0"
+      "version": "0.174.0",
+      "keywords": "website static site generator blog markdown publish"
     },
     {
       "id": "mdbook",
@@ -1008,7 +1115,8 @@
       "purpose": "Publish a searchable local handbook from Markdown chapters.",
       "url": "https://rust-lang.github.io/mdBook/",
       "access": "package",
-      "version": "0.5.4"
+      "version": "0.5.4",
+      "keywords": "documentation book markdown publish static site"
     },
     {
       "id": "mupdf",
@@ -1017,7 +1125,8 @@
       "purpose": "Render PDF pages to images and extract embedded artwork.",
       "url": "https://mupdf.com",
       "access": "package",
-      "version": "1.28.5"
+      "version": "1.28.5",
+      "keywords": "pdf reader viewer convert render document text extract"
     },
     {
       "id": "notepadplusplus",
@@ -1026,7 +1135,8 @@
       "purpose": "Edit subtitles and scripts across tabs with regular expressions.",
       "url": "https://notepad-plus-plus.org",
       "access": "package",
-      "version": "8.9.9.1"
+      "version": "8.9.9.1",
+      "keywords": "notepad++ code text editor find replace"
     },
     {
       "id": "pandoc",
@@ -1035,7 +1145,8 @@
       "purpose": "Convert Markdown notes into documents, HTML or ebooks.",
       "url": "https://pandoc.org",
       "access": "package",
-      "version": "3.15"
+      "version": "3.15",
+      "keywords": "documents converter markdown docx html epub publish writing"
     },
     {
       "id": "pdfcpu",
@@ -1044,7 +1155,8 @@
       "purpose": "Validate, rearrange, watermark and merge PDF pages.",
       "url": "https://pdfcpu.io",
       "access": "package",
-      "version": "0.16.4"
+      "version": "0.16.4",
+      "keywords": "pdf split merge optimize rotate watermark pages compress"
     },
     {
       "id": "poppler",
@@ -1053,7 +1165,8 @@
       "purpose": "Inspect fonts, extract text and split a PDF into page images.",
       "url": "https://github.com/oschwartz10612/poppler-windows",
       "access": "package",
-      "version": "26.09.0-0"
+      "version": "26.09.0-0",
+      "keywords": "pdf text images fonts extract convert pages"
     },
     {
       "id": "sumatrapdf",
@@ -1062,7 +1175,8 @@
       "purpose": "Read PDF shot lists, ebooks and storyboard documents.",
       "url": "https://www.sumatrapdfreader.org/free-pdf-reader",
       "access": "package",
-      "version": "3.6.1"
+      "version": "3.6.1",
+      "keywords": "pdf viewer reader ebook epub comic cbz"
     },
     {
       "id": "typst",
@@ -1071,7 +1185,8 @@
       "purpose": "Typeset production notes and export a print-ready PDF.",
       "url": "https://typst.app",
       "access": "package",
-      "version": "0.15.1"
+      "version": "0.15.1",
+      "keywords": "typesetting document layout design publish pdf template"
     },
     {
       "id": "bat",
@@ -1080,7 +1195,8 @@
       "purpose": "Preview scripts and configuration files with syntax highlighting.",
       "url": "https://github.com/sharkdp/bat",
       "access": "package",
-      "version": "0.27.0"
+      "version": "0.27.0",
+      "keywords": "terminal syntax highlight text viewer preview code"
     },
     {
       "id": "brotli",
@@ -1089,7 +1205,8 @@
       "purpose": "Precompress text and static site assets for web delivery.",
       "url": "https://brotli.org/",
       "access": "package",
-      "version": "1.2.1"
+      "version": "1.2.1",
+      "keywords": "compress compression decompress web archive"
     },
     {
       "id": "czkawka",
@@ -1099,7 +1216,8 @@
       "url": "https://github.com/qarmin/czkawka",
       "discovery_source": "https://fmhy.net/image-tools",
       "version": "12.0.2",
-      "access": "package"
+      "access": "package",
+      "keywords": "cleanup remove duplicate files similar photos images disk space"
     },
     {
       "id": "duf",
@@ -1108,7 +1226,8 @@
       "purpose": "Check free space on each volume before a large export.",
       "url": "https://github.com/muesli/duf",
       "access": "package",
-      "version": "0.9.1"
+      "version": "0.9.1",
+      "keywords": "drive disk space usage free storage"
     },
     {
       "id": "dust",
@@ -1117,7 +1236,8 @@
       "purpose": "See which folders account for the most space in a project.",
       "url": "https://github.com/bootandy/dust",
       "access": "package",
-      "version": "1.2.8"
+      "version": "1.2.8",
+      "keywords": "disk storage usage size folders large files"
     },
     {
       "id": "everything",
@@ -1127,7 +1247,8 @@
       "url": "https://www.voidtools.com/downloads/",
       "discovery_source": "https://fmhy.net/file-tools",
       "version": "1.4.1.1032",
-      "access": "package"
+      "access": "package",
+      "keywords": "voidtools instant file search find folders windows index"
     },
     {
       "id": "fzf",
@@ -1136,7 +1257,8 @@
       "purpose": "Find a filename or clip title by typing a few characters.",
       "url": "https://junegunn.github.io/fzf/",
       "access": "package",
-      "version": "0.77.0"
+      "version": "0.77.0",
+      "keywords": "fuzzy finder search interactive file filter"
     },
     {
       "id": "localsend",
@@ -1146,7 +1268,8 @@
       "url": "https://github.com/localsend/localsend",
       "discovery_source": "https://fmhy.net/file-tools",
       "version": "v1.19.1",
-      "access": "package"
+      "access": "package",
+      "keywords": "transfer share send files phone android wifi local network"
     },
     {
       "id": "peazip",
@@ -1156,7 +1279,8 @@
       "url": "https://github.com/peazip/PeaZip",
       "discovery_source": "https://fmhy.net/file-tools",
       "version": "11.5.0",
-      "access": "package"
+      "access": "package",
+      "keywords": "7zip 7 zip rar archives unpack extract compression compress"
     },
     {
       "id": "qpdf",
@@ -1165,7 +1289,8 @@
       "purpose": "Inspect, merge, split, and repair PDFs.",
       "url": "https://github.com/qpdf/qpdf",
       "version": "v12.4.4",
-      "access": "package"
+      "access": "package",
+      "keywords": "pdf merge join split pages check optimize"
     },
     {
       "id": "rclone",
@@ -1175,7 +1300,8 @@
       "url": "https://github.com/rclone/rclone",
       "discovery_source": "https://fmhy.net/file-tools",
       "version": "v1.76.1",
-      "access": "package"
+      "access": "package",
+      "keywords": "cloud remote file sync backup storage copy transfer"
     },
     {
       "id": "restic",
@@ -1184,7 +1310,8 @@
       "purpose": "Back up project snapshots to a local drive and restore individual files.",
       "url": "https://restic.net/",
       "access": "package",
-      "version": "0.20.0"
+      "version": "0.20.0",
+      "keywords": "backup restore snapshot version history files"
     },
     {
       "id": "syncthing",
@@ -1193,7 +1320,8 @@
       "purpose": "Keep selected project folders synchronized across paired devices.",
       "url": "https://syncthing.net/",
       "access": "package",
-      "version": "2.2.0"
+      "version": "2.2.0",
+      "keywords": "folder sync synchronize transfer files network computers"
     },
     {
       "id": "winmerge",
@@ -1202,7 +1330,8 @@
       "purpose": "Compare project folders and merge changes between text files.",
       "url": "https://winmerge.org",
       "access": "package",
-      "version": "2.16.60.2"
+      "version": "2.16.60.2",
+      "keywords": "diff compare files folders code text merge changes"
     },
     {
       "id": "zstd",
@@ -1211,7 +1340,8 @@
       "purpose": "Compress large project data files into Zstandard archives.",
       "url": "https://facebook.github.io/zstd/",
       "access": "package",
-      "version": "1.6.0"
+      "version": "1.6.0",
+      "keywords": "zstandard compress compression decompress archive"
     },
     {
       "id": "biome",
@@ -1220,7 +1350,8 @@
       "purpose": "Format and check JavaScript and TypeScript for a web project.",
       "url": "https://biomejs.dev/",
       "access": "package",
-      "version": "2.6.12"
+      "version": "2.6.12",
+      "keywords": "format javascript typescript code lint json"
     },
     {
       "id": "delta",
@@ -1229,7 +1360,8 @@
       "purpose": "Review highlighted line changes in a Git diff.",
       "url": "https://dandavison.github.io/delta/",
       "access": "package",
-      "version": "0.26.3"
+      "version": "0.26.3",
+      "keywords": "git diff compare changes syntax code review"
     },
     {
       "id": "deno",
@@ -1238,7 +1370,8 @@
       "purpose": "JavaScript runtime used by yt-dlp and standalone tools.",
       "url": "https://github.com/denoland/deno",
       "version": "v2.9.10",
-      "access": "package"
+      "access": "package",
+      "keywords": "javascript typescript runtime js ts"
     },
     {
       "id": "fd",
@@ -1247,7 +1380,8 @@
       "purpose": "Fast file discovery.",
       "url": "https://github.com/sharkdp/fd",
       "version": "v10.5.2",
-      "access": "package"
+      "access": "package",
+      "keywords": "find search files folders path patterns"
     },
     {
       "id": "git",
@@ -1256,7 +1390,8 @@
       "purpose": "Track revisions and work with remote repositories from the command line.",
       "url": "https://git-scm.com/",
       "version": "v2.56.1.windows.2",
-      "access": "package"
+      "access": "package",
+      "keywords": "version control repository repos source code mingit clone"
     },
     {
       "id": "hyperfine",
@@ -1265,7 +1400,8 @@
       "purpose": "Benchmark repeated commands to compare export settings.",
       "url": "https://github.com/sharkdp/hyperfine",
       "access": "package",
-      "version": "2.0.0"
+      "version": "2.0.0",
+      "keywords": "benchmark performance time commands speed test"
     },
     {
       "id": "jq",
@@ -1274,7 +1410,8 @@
       "purpose": "Read, filter and transform JSON.",
       "url": "https://github.com/jqlang/jq",
       "version": "jq-1.8.2",
-      "access": "package"
+      "access": "package",
+      "keywords": "json format filter query parse command line"
     },
     {
       "id": "just",
@@ -1283,7 +1420,8 @@
       "purpose": "Save recurring render and build steps as named recipes.",
       "url": "https://just.systems",
       "access": "package",
-      "version": "1.60.0"
+      "version": "1.60.0",
+      "keywords": "build tasks automation command runner recipes"
     },
     {
       "id": "neovim",
@@ -1292,7 +1430,8 @@
       "purpose": "Edit code and plain text in a keyboard-driven terminal editor.",
       "url": "https://neovim.io/",
       "access": "package",
-      "version": "0.13.0"
+      "version": "0.13.0",
+      "keywords": "nvim vim code text editor terminal"
     },
     {
       "id": "node",
@@ -1301,7 +1440,8 @@
       "purpose": "Run JavaScript tools and build websites.",
       "url": "https://nodejs.org/",
       "version": "v26.15.1",
-      "access": "package"
+      "access": "package",
+      "keywords": "nodejs node js javascript typescript npm runtime"
     },
     {
       "id": "ripgrep",
@@ -1310,7 +1450,8 @@
       "purpose": "Search text across files.",
       "url": "https://github.com/BurntSushi/ripgrep",
       "version": "16.0.0",
-      "access": "package"
+      "access": "package",
+      "keywords": "rg search text find grep code pattern regex files"
     },
     {
       "id": "ruff",
@@ -1319,7 +1460,8 @@
       "purpose": "Check and format Python workflow scripts.",
       "url": "https://docs.astral.sh/ruff",
       "access": "package",
-      "version": "0.17.8"
+      "version": "0.17.8",
+      "keywords": "python formatter linter code style lint"
     },
     {
       "id": "sd",
@@ -1328,7 +1470,8 @@
       "purpose": "Replace patterns in text files from a script.",
       "url": "https://github.com/chmln/sd",
       "access": "package",
-      "version": "1.1.0"
+      "version": "1.1.0",
+      "keywords": "text edit search find replace regex"
     },
     {
       "id": "uv",
@@ -1338,7 +1481,8 @@
       "url": "https://github.com/astral-sh/uv",
       "discovery_source": "https://fmhy.net/developer-tools",
       "version": "0.14.0",
-      "access": "package"
+      "access": "package",
+      "keywords": "python package manager virtual environment venv pip dependencies"
     },
     {
       "id": "vscode",
@@ -1348,7 +1492,8 @@
       "url": "https://code.visualstudio.com/",
       "discovery_source": "https://fmhy.net/developer-tools",
       "version": "1.151.1",
-      "access": "package"
+      "access": "package",
+      "keywords": "visual studio code editor programming ide debugger"
     },
     {
       "id": "watchexec",
@@ -1357,7 +1502,8 @@
       "purpose": "Rerun a build when source files change.",
       "url": "https://watchexec.github.io",
       "access": "package",
-      "version": "2.10.0"
+      "version": "2.10.0",
+      "keywords": "watch files changes run rebuild command"
     },
     {
       "id": "yq",
@@ -1366,7 +1512,8 @@
       "purpose": "Read and edit YAML settings and structured manifests.",
       "url": "https://mikefarah.gitbook.io/yq/",
       "access": "package",
-      "version": "4.55.1"
+      "version": "4.55.1",
+      "keywords": "yaml json xml query process data"
     },
     {
       "id": "aria2",
@@ -1376,7 +1523,8 @@
       "url": "https://github.com/aria2/aria2",
       "discovery_source": "https://fmhy.net/file-tools",
       "version": "release-1.37.0",
-      "access": "package"
+      "access": "package",
+      "keywords": "download manager files parallel resume"
     },
     {
       "id": "croc",
@@ -1386,7 +1534,8 @@
       "url": "https://github.com/schollz/croc",
       "discovery_source": "https://fmhy.net/file-tools",
       "version": "v11.7.5",
-      "access": "package"
+      "access": "package",
+      "keywords": "send transfer share files devices"
     },
     {
       "id": "qalculate",
@@ -1396,7 +1545,8 @@
       "url": "https://github.com/Qalculate/qalculate-gtk",
       "discovery_source": "https://fmhy.net/educational",
       "version": "5.13.2",
-      "access": "package"
+      "access": "package",
+      "keywords": "calculator math units conversion"
     }
   ],
   "dependencies": [
@@ -1426,7 +1576,8 @@
       "category": "Video",
       "purpose": "Composite footage, animate titles and build motion graphics.",
       "url": "https://www.adobe.com/products/aftereffects.html",
-      "access": "separate"
+      "access": "separate",
+      "keywords": "after effects compositing video animation vfx motion graphics"
     },
     {
       "id": "premiere",
@@ -1434,7 +1585,8 @@
       "category": "Video",
       "purpose": "Edit and finish video timelines.",
       "url": "https://www.adobe.com/products/premiere.html",
-      "access": "separate"
+      "access": "separate",
+      "keywords": "video editor editing trim cut clips timeline montage"
     },
     {
       "id": "resolve",
@@ -1442,7 +1594,8 @@
       "category": "Video",
       "purpose": "Timeline editing and finishing.",
       "url": "https://www.blackmagicdesign.com/products/davinciresolve",
-      "access": "separate"
+      "access": "separate",
+      "keywords": "davinci video editor editing cut color grading audio"
     },
     {
       "id": "ffmpeg-legacy",
@@ -1458,7 +1611,8 @@
       "category": "Video",
       "purpose": "Glitch and datamosh effects.",
       "url": "https://moshpro.app/",
-      "access": "separate"
+      "access": "separate",
+      "keywords": "datamosh glitch video effects distort"
     },
     {
       "id": "pyav",
@@ -1467,7 +1621,8 @@
       "purpose": "Decode media from Python for timed transcription and frame analysis.",
       "url": "https://pyav.org/",
       "access": "python",
-      "version": "18.1.1"
+      "version": "18.1.1",
+      "keywords": "python ffmpeg decode video audio"
     },
     {
       "id": "shutter",
@@ -1476,7 +1631,8 @@
       "purpose": "Prepare proxies and transcode footage for an editing timeline.",
       "url": "https://www.shutterencoder.com/",
       "discovery_source": "https://fmhy.net/video-tools",
-      "access": "separate"
+      "access": "separate",
+      "keywords": "video converter transcode compression batch"
     },
     {
       "id": "coolors",
@@ -1502,7 +1658,8 @@
       "purpose": "Browser image editor for layered files and quick edits.",
       "url": "https://www.photopea.com/",
       "discovery_source": "https://fmhy.net/image-tools",
-      "access": "web"
+      "access": "web",
+      "keywords": "photoshop online image editor psd layers remove background"
     },
     {
       "id": "rembg",
@@ -1511,7 +1668,8 @@
       "purpose": "Remove a background locally and save the subject with transparency.",
       "url": "https://github.com/danielgatis/rembg",
       "discovery_source": "https://fmhy.net/image-tools",
-      "access": "separate"
+      "access": "separate",
+      "keywords": "cutout transparency image ai remove background removal transparent photo"
     },
     {
       "id": "squoosh",
@@ -1520,7 +1678,8 @@
       "purpose": "Interactive image compression and format comparison.",
       "url": "https://squoosh.app/",
       "discovery_source": "https://fmhy.net/image-tools",
-      "access": "web"
+      "access": "web",
+      "keywords": "image resize compress convert jpg png webp"
     },
     {
       "id": "ableton",
@@ -1528,7 +1687,8 @@
       "category": "Audio",
       "purpose": "Record, arrange, and mix music.",
       "url": "https://www.ableton.com/live/",
-      "access": "separate"
+      "access": "separate",
+      "keywords": "daw music production vocal recording audio editor"
     },
     {
       "id": "audiosep-python",
@@ -1536,7 +1696,8 @@
       "category": "Audio",
       "purpose": "Separate sounds from a recording using text descriptions.",
       "url": "https://github.com/Audio-AGI/AudioSep",
-      "access": "separate"
+      "access": "separate",
+      "keywords": "isolate separation vocals source stems sound extract audio"
     },
     {
       "id": "bandlab",
@@ -1544,7 +1705,8 @@
       "category": "Audio",
       "purpose": "Record vocal takes and compare mixes in a browser.",
       "url": "https://www.bandlab.com/",
-      "access": "web"
+      "access": "web",
+      "keywords": "daw music record vocals audio mix online"
     },
     {
       "id": "equalizerapo",
@@ -1552,7 +1714,8 @@
       "category": "Audio",
       "purpose": "Apply system-wide audio equalization on Windows.",
       "url": "https://sourceforge.net/projects/equalizerapo/",
-      "access": "separate"
+      "access": "separate",
+      "keywords": "equalizer eq audio filters"
     },
     {
       "id": "hydrogenaudio-knowledgebase",
@@ -1586,7 +1749,8 @@
       "category": "Audio",
       "purpose": "Suppress background noise in live speech.",
       "url": "https://github.com/xiph/rnnoise",
-      "access": "separate"
+      "access": "separate",
+      "keywords": "speech mic microphone voice audio cleanup noise removal reduce denoise suppression"
     },
     {
       "id": "motiv-mix",
@@ -1594,7 +1758,8 @@
       "category": "Audio",
       "purpose": "Microphone recording and input setup.",
       "url": "https://www.shure.com/en-US/products/software/motiv-mix",
-      "access": "separate"
+      "access": "separate",
+      "keywords": "shure microphone mic mv7 plus voice settings"
     },
     {
       "id": "soundfile",
@@ -1628,7 +1793,8 @@
       "category": "Restoration",
       "purpose": "Remove image blur and noise.",
       "url": "https://github.com/megvii-research/NAFNet",
-      "access": "separate"
+      "access": "separate",
+      "keywords": "photo image restoration denoising noise deblur"
     },
     {
       "id": "trt",
@@ -1671,7 +1837,8 @@
       "url": "https://github.com/xinntao/Real-ESRGAN",
       "version": "0.3.0",
       "release_url": "https://github.com/xinntao/Real-ESRGAN/releases/tag/v0.3.0",
-      "access": "separate"
+      "access": "separate",
+      "keywords": "real esrgan ai upscale upscaling 4x"
     },
     {
       "id": "restormer",
@@ -1679,7 +1846,8 @@
       "category": "Restoration",
       "purpose": "Restore images affected by blur, rain, or noise.",
       "url": "https://github.com/swz30/Restormer",
-      "access": "separate"
+      "access": "separate",
+      "keywords": "remove noise deblur denoise restoration image"
     },
     {
       "id": "rife-pytorch",
@@ -1689,7 +1857,8 @@
       "url": "https://github.com/hzwer/Practical-RIFE",
       "version": "4.26",
       "model_url": "https://github.com/hzwer/Practical-RIFE#model-list",
-      "access": "separate"
+      "access": "separate",
+      "keywords": "slow motion frame interpolation 60fps 120fps"
     },
     {
       "id": "upscayl",
@@ -1698,7 +1867,8 @@
       "purpose": "Test an upscaling model on a still or a folder of images.",
       "url": "https://upscayl.org/",
       "discovery_source": "https://fmhy.net/image-tools",
-      "access": "separate"
+      "access": "separate",
+      "keywords": "ai image upscale enlarge super resolution"
     },
     {
       "id": "tripo",
@@ -1708,7 +1878,8 @@
       "url": "https://studio.tripo3d.ai/cli",
       "version": "0.11.6",
       "guide": "optional/tripo/README.md",
-      "access": "separate"
+      "access": "separate",
+      "keywords": "ai 3d model mesh generator from image"
     },
     {
       "id": "ue",
@@ -1716,7 +1887,8 @@
       "category": "3D",
       "purpose": "Build gameplay, stage practice duels and capture in-engine footage.",
       "url": "https://www.unrealengine.com/",
-      "access": "separate"
+      "access": "separate",
+      "keywords": "unreal engine epic game development games"
     },
     {
       "id": "backloggd",
@@ -1759,7 +1931,8 @@
       "category": "Gaming",
       "purpose": "Monitor and tune graphics cards.",
       "url": "https://www.msi.com/Landing/afterburner/graphics-cards",
-      "access": "separate"
+      "access": "separate",
+      "keywords": "gpu fps overlay performance temperatures"
     },
     {
       "id": "opencritic",
@@ -1804,7 +1977,8 @@
       "purpose": "Process images and video with computer vision.",
       "url": "https://opencv.org/",
       "version": "5.1.0.95",
-      "access": "python"
+      "access": "python",
+      "keywords": "computer vision tracking image processing python cv2"
     },
     {
       "id": "pillow",
@@ -1813,7 +1987,8 @@
       "purpose": "Poster images and contact sheets.",
       "url": "https://python-pillow.github.io/",
       "version": "13.0.0",
-      "access": "python"
+      "access": "python",
+      "keywords": "pil image python resize edit"
     },
     {
       "id": "scipy",
@@ -1829,7 +2004,8 @@
       "category": "Analysis",
       "purpose": "Recognize text in images with the Windows OCR API.",
       "url": "https://learn.microsoft.com/en-us/uwp/api/windows.media.ocr.ocrengine",
-      "access": "separate"
+      "access": "separate",
+      "keywords": "text recognition image extract screenshot ocr"
     },
     {
       "id": "can-i-use",
@@ -1904,7 +2080,8 @@
       "category": "Developer",
       "purpose": "Run training notebooks on hosted GPUs.",
       "url": "https://colab.research.google.com/",
-      "access": "web"
+      "access": "web",
+      "keywords": "google cloud python notebook gpu"
     },
     {
       "id": "colab-cli",
@@ -1913,7 +2090,8 @@
       "purpose": "Manage remote notebook sessions from the command line.",
       "url": "https://github.com/googlecolab/google-colab-cli",
       "access": "separate",
-      "version": "0.8.1"
+      "version": "0.8.1",
+      "keywords": "google cloud python notebook gpu terminal"
     },
     {
       "id": "python",
@@ -1921,7 +2099,8 @@
       "category": "Developer",
       "purpose": "Run Python programs.",
       "url": "https://www.python.org/",
-      "access": "separate"
+      "access": "separate",
+      "keywords": "python3 scripts programming interpreter"
     },
     {
       "id": "regex101",
@@ -2054,7 +2233,8 @@
       "purpose": "Transcribe speech with word timestamps.",
       "url": "https://github.com/SYSTRAN/faster-whisper",
       "version": "1.2.1",
-      "access": "python"
+      "access": "python",
+      "keywords": "speech recognition automatic captions transcription transcribe audio to text subtitles voice local offline"
     }
   ],
   "original_workflows": [
@@ -2064,7 +2244,8 @@
       "guide": "tools/konr-wings/README.md",
       "source": "tools/konr-wings",
       "download": "downloads/konr-wings.zip",
-      "purpose": "Display a Rainbow or Deep Black crosshair on whichever monitor contains the center of the Overwatch window."
+      "purpose": "Display a Rainbow or Deep Black crosshair on whichever monitor contains the center of the Overwatch window.",
+      "keywords": "crosshair overlay aim overwatch"
     },
     {
       "name": "ILYFFMPEG",
@@ -2083,7 +2264,8 @@
       "author": "candlestick (yandleyick)",
       "guide": "docs/FREESTYLE.md",
       "source": "scripts/media.py",
-      "purpose": "Review passages from a recording, adjust clip boundaries, create captions, and export approved cuts."
+      "purpose": "Review passages from a recording, adjust clip boundaries, create captions, and export approved cuts.",
+      "keywords": "captions subtitles transcript cut clips playlist review video editor"
     },
     {
       "name": "Rate Freestyle",
@@ -2097,31 +2279,36 @@
       "author": "candlestick (yandleyick)",
       "guide": "docs/OVERWATCH.md",
       "source": "scripts/overwatch",
-      "purpose": "Reads the kill feed and groups possible Tracer final blows from the same life for review."
+      "purpose": "Reads the kill feed and groups possible Tracer final blows from the same life for review.",
+      "keywords": "potg highlights kill feed elimination ocr game capture"
     },
     {
       "name": "Restoration workflow",
       "author": "candlestick (yandleyick)",
       "guide": "docs/RESTORATION.md",
       "source": "scripts/restore_frames.py",
-      "purpose": "Recovers fine brightness detail in 8-bit and 16-bit PNG frames while preserving their dimensions and bit depth."
+      "purpose": "Recovers fine brightness detail in 8-bit and 16-bit PNG frames while preserving their dimensions and bit depth.",
+      "keywords": "sharpen restore cleanup old video frames enhance detail"
     }
   ],
   "related_projects": [
     {
       "name": "FPSSynthNetv5",
       "purpose": "Compare compressed gameplay with its 4K60 restoration in Valorant, Overwatch and Team Fortress 2.",
-      "url": "https://yandleyick.com/FPSSynthNetv5"
+      "url": "https://yandleyick.com/FPSSynthNetv5",
+      "keywords": "ow synth game video enhance restore 4k 60fps upscale ai"
     },
     {
       "name": "FRAME & movie night",
       "purpose": "Review a local video or watch in sync with someone else.",
-      "url": "https://yandleyick.com/movie-night/"
+      "url": "https://yandleyick.com/movie-night/",
+      "keywords": "watch together synchronized video player"
     },
     {
       "name": "Harmony",
       "purpose": "Share a screen and talk through a cut.",
-      "url": "https://yandleyick.com/harmony/"
+      "url": "https://yandleyick.com/harmony/",
+      "keywords": "voice chat screenshare calls"
     },
     {
       "name": "AIM GOD",

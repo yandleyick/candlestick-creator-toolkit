@@ -35,7 +35,7 @@ rem helpers and manifests when discovering a local copy outside this folder.
 echo Locating the verified offline installer on D: ...
 set "KIT="
 set "FILES=scripts/update_fmhy.py scripts/install_windows.py scripts/toolkit_runtime.py scripts/windows_shortcuts.py catalog/fmhy-package-lock.json catalog/restoration-downloads.json scripts/tool_list.py catalog/tools.json optional/tripo/package.json optional/tripo/package-lock.json"
-set "DIGEST=451953669a6cc0fa5e02c5cbed3863a77a2add9f5d885ae72f18837226d891c6"
+set "DIGEST=c11e81f8e1f719f51aef8c067d2640cc96e5dac1360254b07b2292c90b767ec1"
 for /d %%D in ("D:\CODEX\????-??-??") do (
     for /d %%W in ("%%~fD\*") do (
         if not defined KIT if exist "%%~fW\TOOLKIT\downloads\windows\ffmpeg-9.1-full_build.7z" (

@@ -4,6 +4,10 @@
 
 The Creator Toolkit now installs **150 Windows tools**. The previous release had 40 package downloads and counted web links and separate applications in its headline total. This release adds 110 downloads and puts the other 74 resources in a separate list. Each of the 150 tools has a distinct executable. The count includes ffplay and ffprobe from the FFmpeg archive and excludes the two .NET runtime downloads.
 
+## Search
+
+Use [the online index](https://yandleyick.com/creator-toolkit/#search) or open `index.html` from either extracted ZIP. Both versions search names, tasks, versions and executable names. The Windows tools filter excludes references and runtimes. Shared search links keep the search text and filters in the URL fragment. On a PC with the tools installed, expand a version in `apps\Start Here.html` for the file path.
+
 ## What changed
 
 | Component | Previous | January release |
