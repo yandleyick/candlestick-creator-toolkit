@@ -14,9 +14,21 @@ If you are upgrading from an earlier build, choose **Exit** from its system tray
 
 Konr Wings remembers the last color you selected.
 
+## If the wings are missing
+
+Hover over the tray icon to check the [overlay status](overlay.cpp).
+
+| Tray message | What to check |
+| --- | --- |
+| **Hidden** | Choose **Show wings** in the tray menu or press **Ctrl + Alt + H**. |
+| **Waiting for Overwatch** | Return to the game. The overlay follows the foreground window for `Overwatch.exe`. |
+| **Rainbow**, **HDR Rainbow** or **Deep Black** | The overlay has found the game. Try the other color against a light or dark background. |
+
+If a shortcut is unavailable, use the same action in the tray menu. To check monitor switching, move the game to the other screen and give it focus again.
+
 ## Build from source
 
-Run these commands in PowerShell from this directory with Zig 0.14.1 on your PATH and the .NET Framework C# compiler installed. The first two commands generate the texture and both PNGs. The last two build the Windows x64 executable.
+Run these commands in PowerShell from this directory with Zig 0.14.1 on your PATH and the .NET Framework C# compiler installed. The first two commands build and run the [reticle generator](MakeReticles.cs) to produce the texture and both PNGs. The last two compile the [Windows resources](overlay.rc) and build the Windows x64 executable.
 
 ```powershell
 & "$env:WINDIR\Microsoft.NET\Framework64\v4.0.30319\csc.exe" /nologo /r:System.Drawing.dll MakeReticles.cs

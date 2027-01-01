@@ -2,13 +2,27 @@
 
 [Browse the list](https://yandleyick.com/creator-toolkit/) · [Windows setup](docs/SETUP.md) · [Release notes](docs/RELEASE.md) · [Download the installer ZIP](https://github.com/yandleyick/candlestick-creator-toolkit/archive/refs/heads/main.zip)
 
-I’m [Julian McLendon (candlestick)](https://yandleyick.com/). These are the tools and references I use for montages, audio, restoration and software projects, along with new finds from [FMHY](https://fmhy.net/). I wrote the installer and the workflows at [^jUjU software](https://github.com/yandleyick/jUjU-software). Each third-party tool belongs to its authors.
+I’m [Julian McLendon (candlestick)](https://yandleyick.com/portfolio/). These are the tools and references I use for montages, audio, restoration and software projects, along with new finds from [FMHY](https://fmhy.net/). I wrote the installer and the workflows at [^jUjU software](https://github.com/yandleyick/jUjU-software). Each third-party tool belongs to its authors.
 
-**December 27, 2026** · 120 tools and resources · 40 portable Windows x64 packages
+**December 27, 2026 release** · [120 third-party tools and resources](catalog/tools.json) · [40 portable Windows x64 packages](catalog/fmhy-package-lock.json) · [7 original workflows](#made-by-candlestick-yandleyick)
 
-The ZIP includes the installer, scripts and guides. Setup downloads 2.13 GB from the projects listed in the [package records](catalog/fmhy-package-lock.json). Version numbers in the Windows rows identify the builds in this release. Websites, Python packages and separate apps have their own labels.
+## Start with one clip
 
-[Trim video](https://yandleyick.com/creator-toolkit/#trim) · [Extract audio](https://yandleyick.com/creator-toolkit/#audio) · [Make a contact sheet](https://yandleyick.com/creator-toolkit/#sheet)
+For compressed gameplay, [compare FPSSynthNetv5 with the original footage](https://yandleyick.com/FPSSynthNetv5#three-games). To try it on your own recording, [trim a short shot](https://yandleyick.com/creator-toolkit/#trim), then follow the [V5 setup guide](https://github.com/yandleyick/jUjU-software/tree/main/projects/fpssynthnet). Check the crosshair and kill feed before rendering a whole montage.
+
+For a quick review, [make a contact sheet](https://yandleyick.com/creator-toolkit/#sheet) to find the moment you want, [save a frame](https://yandleyick.com/creator-toolkit/#frame) or [extract the audio](https://yandleyick.com/creator-toolkit/#audio). Set your filenames in the guide and run the resulting command locally.
+
+## Install on Windows
+
+The ZIP includes the [installer](scripts/install_windows.py), scripts and guides. Extract it to a short path on 64-bit Windows. Open PowerShell there with Python 3.12 installed. Setup downloads **2.13 GB** for the 40 packages marked **Windows** and checks each file against its recorded size and SHA-256. Websites, Python packages and separate apps have their own labels.
+
+```powershell
+python scripts/install_windows.py
+python scripts/toolkit_runtime.py list
+python scripts/toolkit_runtime.py ffmpeg -version
+```
+
+Open `apps\Start Here.html` to search the installed list. Expand a version to see its path and command. The [setup guide](docs/SETUP.md) covers offline installs, optional restoration models and updating an existing FMHY launcher. [Package and launcher tests](tests/test_toolkit.py)
 
 ## Video
 
@@ -210,7 +224,7 @@ I made these tools and workflows. [Windows setup](docs/SETUP.md)
 - **[Freestyle editor](docs/FREESTYLE.md)** — **AI AGENT FOR FREESTYLE VISUALS** I use the transcript to pick a passage from a freestyle, cut it from the setup through the payoff, and export the video clip with editable captions. [Source](scripts/media.py)
 - **[Rate Freestyle](docs/RATE-FREESTYLE.md)** — **AI FREESTYLE GRADER** I use this on transcripts of long practice VODs. Each pick gives me start and end times and shows how the rhymes and ideas build from bar to bar, so I know what to listen back to. [Download plugin](https://raw.githubusercontent.com/yandleyick/candlestick-creator-toolkit/main/downloads/rate-freestyle-plugin.zip)
 - **[Overwatch scanner](docs/OVERWATCH.md)** — **KILLFEED SCANNER FOR OW VODS** I scan a VOD’s kill feed for possible final blows from the same life. I jump to those timestamps, watch the fight, and decide which plays make the cut. [Source](scripts/overwatch)
-- **[Restoration workflow](docs/RESTORATION.md)** — **BEST DENOISE + UPSCALE FOR OLD OW CLIPS** I clean up noise in old Overwatch clips, compare the result with the original, and upscale the footage when I need a higher-resolution cut for a montage. [Source](scripts/restore_frames.py)
+- **[Restoration workflow](docs/RESTORATION.md)** — The [frame recovery script](scripts/restore_frames.py) applies a brightness adjustment from Natural v3 to PNGs at their original size. For 2× gameplay restoration using five consecutive frames, try [FPSSynthNetv5](https://yandleyick.com/FPSSynthNetv5) separately.
 
 ## Related projects
 
