@@ -1,14 +1,14 @@
 # candlestick Creator Toolkit
 
-[Browse the list](https://yandleyick.com/creator-toolkit/?via=github-tools) · [Windows setup](docs/SETUP.md) · [Release notes](docs/RELEASE.md) · [Download the installer ZIP](https://github.com/yandleyick/candlestick-creator-toolkit/archive/refs/heads/main.zip)
+[Browse the list](https://yandleyick.com/creator-toolkit/) · [Windows setup](docs/SETUP.md) · [Release notes](docs/RELEASE.md) · [Download the installer ZIP](https://github.com/yandleyick/candlestick-creator-toolkit/archive/refs/heads/main.zip)
 
-I’m [Julian McLendon (candlestick)](https://yandleyick.com/?via=github-tools). These are the tools and references I use for montages, audio, restoration and software projects, along with new finds from [FMHY](https://fmhy.net/). I wrote the installer and the workflows at [^jUjU software](https://github.com/yandleyick/jUjU-software). Each third-party tool belongs to its authors.
+I’m [Julian McLendon (candlestick)](https://yandleyick.com/). These are the tools and references I use for montages, audio, restoration and software projects, along with new finds from [FMHY](https://fmhy.net/). I wrote the installer and the workflows at [^jUjU software](https://github.com/yandleyick/jUjU-software). Each third-party tool belongs to its authors.
 
 **December 27, 2026** · 120 tools and resources · 40 portable Windows x64 packages
 
 The ZIP includes the installer, scripts and guides. Setup downloads 2.13 GB from the projects listed in the [package records](catalog/fmhy-package-lock.json). Version numbers in the Windows rows identify the builds in this release. Websites, Python packages and separate apps have their own labels.
 
-[Trim video](https://yandleyick.com/creator-toolkit/?via=github-tools#trim) · [Extract audio](https://yandleyick.com/creator-toolkit/?via=github-tools#audio) · [Make a contact sheet](https://yandleyick.com/creator-toolkit/?via=github-tools#sheet)
+[Trim video](https://yandleyick.com/creator-toolkit/#trim) · [Extract audio](https://yandleyick.com/creator-toolkit/#audio) · [Make a contact sheet](https://yandleyick.com/creator-toolkit/#sheet)
 
 ## Video
 
@@ -214,7 +214,7 @@ I made these tools and workflows. [Windows setup](docs/SETUP.md)
 
 ## Related projects
 
-- [OW-Synth V4](https://yandleyick.com/OWSynthNetv4) — Restore compression damage in gameplay and compare original frames with the result.
+- [FPSSynthNetv5](https://yandleyick.com/FPSSynthNetv5) — Compare compressed gameplay with its 4K60 restoration in Valorant, Overwatch and Team Fortress 2.
 - [FRAME & movie night](https://yandleyick.com/movie-night/) — Review a local video or watch in sync with someone else.
 - [Harmony](https://yandleyick.com/harmony/) — Share a screen and talk through a cut.
 - [AIM GOD](https://yandleyick.com/aimgod/) — Practice aim and record first-person gameplay.

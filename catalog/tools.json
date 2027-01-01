@@ -1134,9 +1134,9 @@
   ],
   "related_projects": [
     {
-      "name": "OW-Synth V4",
-      "purpose": "Restore compression damage in gameplay and compare original frames with the result.",
-      "url": "https://yandleyick.com/OWSynthNetv4"
+      "name": "FPSSynthNetv5",
+      "purpose": "Compare compressed gameplay with its 4K60 restoration in Valorant, Overwatch and Team Fortress 2.",
+      "url": "https://yandleyick.com/FPSSynthNetv5"
     },
     {
       "name": "FRAME & movie night",
